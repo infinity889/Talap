@@ -1,0 +1,905 @@
+{
+  "version": "2b89e624e2abdc267b00edbdbff8110dfde0d39075ba435ea9cfb1cd3a99acf3",
+  "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "offsetUnit": "UTF-16",
+  "total": 24,
+  "results": [
+    {
+      "id": "vac-005",
+      "key": "34f7e74d8e1b5711f405f9cbba66edf881f6eb53a9a9cabd361e7592d3b3affc",
+      "skills": [
+        {
+          "a": "составление",
+          "o": "схем соединений",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "монтаж",
+          "o": "схем соединений",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "вычисление",
+          "o": "абсолютной погрешности",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "вычисление",
+          "o": "относительной погрешности",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130
+        }
+      ],
+      "status": "ok",
+      "checksum": "e4e8d6929f8c0137a8baf8a6d2d0dd60d15dbba276368b7c313a06f7efd13728",
+      "seconds": 32.372
+    },
+    {
+      "id": "vac-017",
+      "key": "383e1df557167ef0df060fb09f517250e9cca3e3f16c44ed2a9996c96fcabac2",
+      "skills": [
+        {
+          "a": "performs",
+          "o": "configuration",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "performs",
+          "o": "setup",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "performs",
+          "o": "calibration",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "performs",
+          "o": "diagnostics",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130
+        }
+      ],
+      "status": "ok",
+      "checksum": "e9642f16732ba8d6937eebf31341e28a3e65164df0e867375478bbbe94faea3a",
+      "seconds": 13.922
+    },
+    {
+      "id": "vac-013",
+      "key": "beb1e5e6a15e0b31ff72487914147a36688d04cfe563c3eee9454efe6d04b668",
+      "skills": [
+        {
+          "a": "experience",
+          "o": "PLC",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "a": "experience",
+          "o": "DCS",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "a": "experience",
+          "o": "SCADA",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "a": "experience",
+          "o": "Allen Bradley",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "a": "experience",
+          "o": "Hima Sella",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "a": "experience",
+          "o": "Honeywell",
+          "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+          "start": 0,
+          "end": 92
+        }
+      ],
+      "status": "ok",
+      "checksum": "d726bb4a53cd1432e5898b032389fe6780c1dba9ddeca3967a6d3dceed7963c1",
+      "seconds": 19.185
+    },
+    {
+      "id": "vac-001",
+      "key": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "skills": [
+        {
+          "a": "обслуживать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119
+        },
+        {
+          "a": "диагностировать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119
+        },
+        {
+          "a": "обеспечивать",
+          "o": "надежную и безопасную эксплуатацию систем АСУТП, ПЛК, SCADA и КИПиА",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119
+        }
+      ],
+      "recipe": "recovery",
+      "status": "ok",
+      "checksum": "2640f41f27efd06dc5dcb576295a158ed61c9c88b0fcd7625ea5b6607bf6fe02",
+      "seconds": 265.947,
+      "previousSeconds": 227.413
+    },
+    {
+      "id": "vac-002",
+      "key": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+      "skills": [
+        {
+          "a": "program",
+          "o": "Rockwell Automation Allen-Bradley",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "troubleshoot",
+          "o": "Rockwell Automation Allen-Bradley",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "configure",
+          "o": "Rockwell Automation Allen-Bradley",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "upgrade",
+          "o": "Rockwell Automation Allen-Bradley",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "program",
+          "o": "Siemens",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "troubleshoot",
+          "o": "Siemens",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "configure",
+          "o": "Siemens",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "upgrade",
+          "o": "Siemens",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "program",
+          "o": "HIMA",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "troubleshoot",
+          "o": "HIMA",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "configure",
+          "o": "HIMA",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "a": "upgrade",
+          "o": "HIMA",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100
+        }
+      ],
+      "status": "ok",
+      "checksum": "f6120e54dd76b0a2bd2ef69dce39b83a072961c8be014784663bed106e64bb7d",
+      "seconds": 39.361
+    },
+    {
+      "id": "vac-003",
+      "key": "0c71daafcf958525e4ef777f027556af73f2458eb787fc51bdca6a2767d3cf7e",
+      "skills": [
+        {
+          "a": "проверка",
+          "o": "средств автоматики",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "a": "обслуживание",
+          "o": "средств автоматики",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "a": "настройка",
+          "o": "средств автоматики",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "a": "освоение",
+          "o": "новых средств контроля",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "a": "внедрение",
+          "o": "средств автоматического регулирования",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175
+        }
+      ],
+      "status": "ok",
+      "checksum": "410d67bc4086f4b019e439f782853e7f81de1d4a918edc861d038415543c217f",
+      "seconds": 26.217
+    },
+    {
+      "id": "vac-004",
+      "key": "dfe3b64867383710780d440331e5894e464cb73431a014777964f3791f9f1fa8",
+      "skills": [
+        {
+          "a": "регулировка",
+          "o": "систем регуляторов",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "наладка",
+          "o": "процесс",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "корректировка",
+          "o": "показаний приборов",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194
+        }
+      ],
+      "status": "ok",
+      "checksum": "ae78596072ec1975a22be006cd21618e2b43ecac566082d44fa4901bdf1c3d29",
+      "seconds": 19.088
+    },
+    {
+      "id": "vac-006",
+      "key": "2921ffb7f582713bbc5ed738ef8f1186e744182b132629e1069f8f1076f643f2",
+      "skills": [
+        {
+          "a": "знание",
+          "o": "принципов передачи данных по интерфейсам 4-20 мА, HART, Modbus, Profibus",
+          "quote": "Промышленные протоколы: Знание принципов передачи данных по интерфейсам 4-20 мА, HART, Modbus, Profibus.",
+          "start": 0,
+          "end": 104
+        }
+      ],
+      "status": "ok",
+      "checksum": "f2350a0ea29b5c376e8fca0f9f873b3737f65b23a9e1fb01b579a9e8ae829f14",
+      "seconds": 15.735
+    },
+    {
+      "id": "vac-007",
+      "key": "bb4faa31110fbe0a780c626939b84e852e7cc23c312ad83a8b7d57544e778140",
+      "skills": [
+        {
+          "a": "корректировать",
+          "o": "неисправности",
+          "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "a": "корректировать",
+          "o": "нарушения",
+          "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "a": "корректировать",
+          "o": "каналы передачи информации",
+          "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "a": "корректировать",
+          "o": "техническое обеспечение",
+          "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "a": "корректировать",
+          "o": "программное обеспечение",
+          "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+          "start": 0,
+          "end": 141
+        }
+      ],
+      "status": "ok",
+      "checksum": "2ef88f98d3cb25748fcec281d97007aa162a399ba77dde80aaf6c911569000ff",
+      "seconds": 26.97
+    },
+    {
+      "id": "vac-008",
+      "key": "f65a8f3e63a626b126c47d25d628604416aaee35bc625c60158edd4027edb40d",
+      "skills": [
+        {
+          "a": "разработка",
+          "o": "проектов",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134
+        },
+        {
+          "a": "внедрение",
+          "o": "проектов",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134
+        },
+        {
+          "a": "разработка",
+          "o": "АСУТП",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134
+        },
+        {
+          "a": "внедрение",
+          "o": "АСУТП",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134
+        }
+      ],
+      "status": "ok",
+      "checksum": "ef53564593fc5602ce88b8dfc1f40adde290ef952e6a7c8af760889c0e93d053",
+      "seconds": 19.802
+    },
+    {
+      "id": "vac-009",
+      "key": "d1ebc6a59f87068c73649dd1f37ffd8f5ba9b98ed6f0f6d73bd3728226af8107",
+      "skills": [
+        {
+          "a": "монтаж",
+          "o": "средств измерений",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "пуско-наладка",
+          "o": "оборудования КИПиА",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "настройка",
+          "o": "программно-технических комплексов АСУ ТП",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "калибровка",
+          "o": "средств измерений",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "ремонт",
+          "o": "оборудования КИПиА",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        },
+        {
+          "a": "использование",
+          "o": "HART-коммуникатор",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194
+        }
+      ],
+      "status": "ok",
+      "checksum": "cf3ec7a78f63369d56df8dd8a7f14f5a097cdd0b0d11a84254c72b252545de1a",
+      "seconds": 36.628
+    },
+    {
+      "id": "vac-010",
+      "key": "86b83a55f9188ff34f6bc5b6c4ee904acb5b031245b673662693544091d3b07f",
+      "skills": [
+        {
+          "a": "участие",
+          "o": "приемке",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133
+        },
+        {
+          "a": "участие",
+          "o": "входном контроле",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133
+        },
+        {
+          "a": "участие",
+          "o": "монтаже",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133
+        },
+        {
+          "a": "участие",
+          "o": "наладке",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133
+        },
+        {
+          "a": "участие",
+          "o": "пусконаладочных работах",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133
+        }
+      ],
+      "status": "ok",
+      "checksum": "cccf5b8f69259ba9235d8b4492d034586fa1ecbe150471494f842251e38cb3ed",
+      "seconds": 22.091
+    },
+    {
+      "id": "vac-011",
+      "key": "569d657d8592f8cb689e821ae67eb95e0894d945978f4b61ad11e3883f6e3ea3",
+      "skills": [
+        {
+          "a": "работа",
+          "o": "контроллерами",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "датчиками",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "давления",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "расхода",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "плотности",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "температуры",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "a": "работа",
+          "o": "исполнительными механизмами",
+          "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+          "start": 0,
+          "end": 122
+        }
+      ],
+      "status": "ok",
+      "checksum": "16e6e369b87b531eb69f28d3db651ac89e85b9152e61281eee9a9ee5833899c9",
+      "seconds": 31.072
+    },
+    {
+      "id": "vac-012",
+      "key": "f167938506c49c92965e8fe2580819e9ea46cfe1a1788fe83028fae29f70f7d8",
+      "skills": [
+        {
+          "a": "предоставлять",
+          "o": "техническую поддержку",
+          "quote": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "a": "обеспечивать",
+          "o": "оптимальную работу",
+          "quote": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "a": "обеспечивать",
+          "o": "работу оборудования",
+          "quote": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "a": "обеспечивать",
+          "o": "работу средств КИПиА",
+          "quote": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+          "start": 0,
+          "end": 117
+        }
+      ],
+      "status": "ok",
+      "checksum": "0ed32b4b879d14bd72a58ff5e4f8f117d9c4fefe39f33b1615ae4475b928b5bd",
+      "seconds": 21.618
+    },
+    {
+      "id": "vac-014",
+      "key": "fece0f4ea4f7d1c329ba85540fa4e5cd0f6f6f2962fb9238e25551a3c2874011",
+      "skills": [
+        {
+          "a": "монтаж",
+          "o": "КИПиА",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "a": "демонтаж",
+          "o": "КИПиА",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "a": "наладка",
+          "o": "электро",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "a": "наладка",
+          "o": "механического",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68
+        }
+      ],
+      "status": "ok",
+      "checksum": "e76f8e8a29a50ff5f42eafbd6e84daf5c15c8cbd6de71e983ecd9f8572be4e1a",
+      "seconds": 20.367
+    },
+    {
+      "id": "vac-015",
+      "key": "c5387e5cfcaff52d8745e6d68d03081bd3524741400d41bd6912d9e35be7706a",
+      "skills": [
+        {
+          "a": "carries out",
+          "o": "checks",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "carries out",
+          "o": "repairs",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "carries out",
+          "o": "calibration",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "carries out",
+          "o": "analysis",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "a": "carries out",
+          "o": "correction",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130
+        }
+      ],
+      "status": "ok",
+      "checksum": "b3e8010c4c4afa5bb73b2493d2bb728f4acd31d5198fbccfb46f354b0dd12fd0",
+      "seconds": 18.037
+    },
+    {
+      "id": "vac-016",
+      "key": "8d674ed560b595a7ddab69917c14bffd418cb87150c84679e79726a6dc174e4d",
+      "skills": [
+        {
+          "a": "expertise",
+          "o": "Rosemount Smart Instrumentation",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "a": "expertise",
+          "o": "DVC Smart Positioners",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "a": "knowledge",
+          "o": "Temperature",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "a": "knowledge",
+          "o": "Pressure",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "a": "knowledge",
+          "o": "Flow",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "a": "knowledge",
+          "o": "Level",
+          "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+          "start": 0,
+          "end": 162
+        }
+      ],
+      "status": "ok",
+      "checksum": "3be71039dbb8e71268ac1da1b2a274c1e64d27d06c79caebd19b5442bd1f927f",
+      "seconds": 20.342
+    },
+    {
+      "id": "vac-018",
+      "key": "25669b60896b56dd329bf023fb032aef8fab21b7092e45cdf1add990579d2ffb",
+      "skills": [
+        {
+          "a": "мониторинг",
+          "o": "техническое состояние",
+          "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+          "start": 0,
+          "end": 201
+        },
+        {
+          "a": "эксплуатация",
+          "o": "поточные анализаторы",
+          "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+          "start": 0,
+          "end": 201
+        },
+        {
+          "a": "устранение",
+          "o": "неисправностей",
+          "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+          "start": 0,
+          "end": 201
+        }
+      ],
+      "status": "ok",
+      "checksum": "ee745fa528b54b2e969c8420aa34c19c384ee38385d15b69b86385aac84eb915",
+      "seconds": 19.102
+    },
+    {
+      "id": "vac-019",
+      "key": "b2dd4afde51688e9a4f8cbcfab2cdb5b395d4ab215892ac91fbd4d6bfdb32a50",
+      "skills": [
+        {
+          "a": "выполнять",
+          "o": "плановые задания",
+          "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+          "start": 0,
+          "end": 110
+        },
+        {
+          "a": "выполнять",
+          "o": "графики",
+          "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+          "start": 0,
+          "end": 110
+        },
+        {
+          "a": "выполнять",
+          "o": "калибровку оборудования",
+          "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+          "start": 0,
+          "end": 110
+        }
+      ],
+      "status": "ok",
+      "checksum": "6ae16757cff142b8160549455436e2aacd64fe2ad029c54c11a1359df8bd05f5",
+      "seconds": 14.896
+    },
+    {
+      "id": "vac-020",
+      "key": "16d2b5871c4057c483f52864b4a08c0f7db599c006f5b6218a5545226bd90b8b",
+      "skills": [
+        {
+          "a": "мониторинг",
+          "o": "состояния систем АСУТП",
+          "quote": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "a": "анализ",
+          "o": "состояния систем ИСУП",
+          "quote": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+          "start": 0,
+          "end": 123
+        }
+      ],
+      "status": "ok",
+      "checksum": "18574a765b3aaf22ca7a3df07deec6cc844764329eb5b970d975951124ef0fff",
+      "seconds": 14.311
+    },
+    {
+      "id": "vac-021",
+      "key": "14efabd2099f8d06aa2b316fe51c7b207cb381d7c3a22e19c9ea9e972b1fa02f",
+      "skills": [
+        {
+          "a": "диагностика",
+          "o": "логики ПЛК",
+          "quote": "При этом регулярно требуется диагностика на уровне проверки логики ПЛК.",
+          "start": 0,
+          "end": 71
+        }
+      ],
+      "status": "ok",
+      "checksum": "bfe74de01f7f5addedef3f977736b8929d9ce503742271d76f3487300be0df24",
+      "seconds": 8.672
+    },
+    {
+      "id": "review-1",
+      "key": "a43f65ae836f2d0c865f6431902ac69f0b6ac77b8b55de8c5675b477ed24fed8",
+      "skills": [
+        {
+          "a": "покажите",
+          "o": "расчёт",
+          "quote": "В отчёте о проверке прибора покажите расчёт абсолютной и относительной погрешностей.",
+          "start": 0,
+          "end": 84
+        }
+      ],
+      "status": "ok",
+      "checksum": "5fe97bc316ef4e8b6960df4faa0c9cf2941512bf7ed08226dda6536568705474",
+      "seconds": 7.649
+    },
+    {
+      "id": "review-2",
+      "key": "446fd05313dad21bc7313b38c27ad556833eba868d7f19687058a37132610ec8",
+      "skills": [
+        {
+          "a": "обоснуйте",
+          "o": "результат диагностики ПЛК",
+          "quote": "При разборе отказа на стенде обоснуйте результат диагностики ПЛК показаниями входов.",
+          "start": 0,
+          "end": 84
+        },
+        {
+          "a": "показаниями",
+          "o": "входов",
+          "quote": "При разборе отказа на стенде обоснуйте результат диагностики ПЛК показаниями входов.",
+          "start": 0,
+          "end": 84
+        }
+      ],
+      "status": "ok",
+      "checksum": "7f8703fd22ee387ad573a5ba81bdbbbefaacc96b17f99ce2569028b552589f71",
+      "seconds": 12.976
+    },
+    {
+      "id": "review-3",
+      "key": "f181ef82b4bbde2d759a5e91160b7b2ac9afbfe426d2cc0a3baa384323a8079f",
+      "skills": [
+        {
+          "a": "пояснить",
+          "o": "признаки",
+          "quote": "При проверке позиционера поясните, какие признаки указывают на неисправность клапана.",
+          "start": 0,
+          "end": 85
+        }
+      ],
+      "status": "ok",
+      "checksum": "62d5fa6493761410e47b2650439f015b2e974bbcc1abdf84e1894045129b48c9",
+      "seconds": 17.401
+    }
+  ]
+}
