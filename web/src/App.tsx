@@ -1,15 +1,15 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { DEMO_SNAPSHOT } from './data/demo-snapshot'
 import { parseUploadedSnapshot } from './lib/snapshot-adapter'
 import { I18nProvider } from './i18n/use-i18n'
-import { computeSkillDemandList, DEFAULT_DEMAND_FILTERS, pickPriorityRecommendation } from './lib/demand'
-import type { NavTab, TalapSnapshot } from './types/talap'
+import { pickPriorityRecommendation } from './lib/demand'
+import type { NavTab, TalapSnapshot, UserRole } from './types/talap'
 import { AppShell } from './components/layout/app-shell'
 import { SnapshotUploadDialog } from './components/layout/snapshot-upload-dialog'
-import { CurriculumView } from './components/views/curriculum-view'
+import { CurriculumEditView } from './components/views/curriculum-edit-view'
 import { DemandView } from './components/views/demand-view'
-import { OverviewView } from './components/views/overview-view'
-import { RecommendationView } from './components/views/recommendation-view'
+import { InstructorStandView } from './components/views/instructor-stand-view'
+import { MethodologistOverview } from './components/views/methodologist-overview'
 import { SourcesView } from './components/views/sources-view'
 
 function initialSnapshot() {
@@ -20,9 +20,24 @@ function initialSnapshot() {
   return result.snapshot
 }
 
+const DEFAULT_TAB_BY_ROLE: Record<UserRole, NavTab> = {
+  methodologist: 'gaps',
+  instructor: 'stand-tasks',
+  analyst: 'demand'
+}
+
+const ROLE_BY_TAB: Record<NavTab, UserRole> = {
+  gaps: 'methodologist',
+  'curriculum-edit': 'methodologist',
+  'stand-tasks': 'instructor',
+  demand: 'analyst',
+  sources: 'analyst'
+}
+
 function TalapWorkspace() {
   const [snapshot, setSnapshot] = useState<TalapSnapshot>(initialSnapshot)
-  const [activeTab, setActiveTab] = useState<NavTab>('overview')
+  const [activeRole, setActiveRole] = useState<UserRole>('methodologist')
+  const [activeTab, setActiveTab] = useState<NavTab>('gaps')
   const [selectedConceptId, setSelectedConceptId] = useState<string | null>(() =>
     pickPriorityRecommendation(snapshot)
   )
@@ -32,21 +47,25 @@ function TalapWorkspace() {
     if (typeof document !== 'undefined') {
       document.documentElement.scrollTop = 0
     }
-  }, [activeTab])
+  }, [activeRole, activeTab])
 
-  const skillCount = useMemo(
-    () => computeSkillDemandList(snapshot, DEFAULT_DEMAND_FILTERS).length,
-    [snapshot]
-  )
-
-  const handleInspectSkill = (conceptId: string) => {
-    setSelectedConceptId(conceptId)
-    setActiveTab('demand')
+  const handleSelectRole = (role: UserRole) => {
+    setActiveRole(role)
+    if (ROLE_BY_TAB[activeTab] !== role) {
+      setActiveTab(DEFAULT_TAB_BY_ROLE[role])
+    }
   }
 
-  const handleOpenRecommendation = (conceptId: string) => {
+  const handleOpenCurriculumEdit = (conceptId: string) => {
     setSelectedConceptId(conceptId)
-    setActiveTab('recommendation')
+    setActiveRole('methodologist')
+    setActiveTab('curriculum-edit')
+  }
+
+  const handleInspectInAnalyst = (conceptId: string) => {
+    setSelectedConceptId(conceptId)
+    setActiveRole('analyst')
+    setActiveTab('demand')
   }
 
   const handleSnapshotLoaded = (nextSnapshot: TalapSnapshot) => {
@@ -62,24 +81,35 @@ function TalapWorkspace() {
   return (
     <>
       <AppShell
-        activeTab={activeTab}
-        onSelectTab={setActiveTab}
+        activeRole={activeRole}
+        onSelectRole={handleSelectRole}
         profile={snapshot.profile}
-        counts={{
-          skills: skillCount,
-          modules: snapshot.modules.length,
-          recommendations: snapshot.recommendations.length,
-          sources: snapshot.vacancies.length + snapshot.reviews.length
-        }}
+        vacanciesCount={snapshot.vacancies.length}
         onOpenUpload={() => setUploadOpen(true)}
         onResetDemo={handleResetDemo}
       >
-        {activeTab === 'overview' && (
-          <OverviewView
+        {activeTab === 'gaps' && (
+          <MethodologistOverview
             snapshot={snapshot}
-            onNavigate={setActiveTab}
-            onInspectSkill={handleInspectSkill}
-            onOpenRecommendation={handleOpenRecommendation}
+            onOpenCurriculumEdit={handleOpenCurriculumEdit}
+            onInspectInAnalyst={handleInspectInAnalyst}
+          />
+        )}
+
+        {activeTab === 'curriculum-edit' && (
+          <CurriculumEditView
+            snapshot={snapshot}
+            selectedConceptId={selectedConceptId}
+            onSelectConcept={setSelectedConceptId}
+            onBack={() => setActiveTab('gaps')}
+          />
+        )}
+
+        {activeTab === 'stand-tasks' && (
+          <InstructorStandView
+            snapshot={snapshot}
+            selectedConceptId={selectedConceptId}
+            onSelectConcept={setSelectedConceptId}
           />
         )}
 
@@ -88,27 +118,14 @@ function TalapWorkspace() {
             snapshot={snapshot}
             selectedConceptId={selectedConceptId}
             onSelectConcept={setSelectedConceptId}
-            onOpenRecommendation={handleOpenRecommendation}
+            onOpenRecommendation={handleOpenCurriculumEdit}
+            onOpenSources={() => setActiveTab('sources')}
           />
         )}
 
-        {activeTab === 'curriculum' && (
-          <CurriculumView
-            snapshot={snapshot}
-            onInspectSkill={handleInspectSkill}
-            onOpenRecommendation={handleOpenRecommendation}
-          />
+        {activeTab === 'sources' && (
+          <SourcesView snapshot={snapshot} onBack={() => setActiveTab('demand')} />
         )}
-
-        {activeTab === 'recommendation' && (
-          <RecommendationView
-            snapshot={snapshot}
-            selectedConceptId={selectedConceptId}
-            onSelectConcept={setSelectedConceptId}
-          />
-        )}
-
-        {activeTab === 'sources' && <SourcesView snapshot={snapshot} />}
       </AppShell>
 
       <SnapshotUploadDialog

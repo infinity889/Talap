@@ -3,63 +3,69 @@ import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { App } from '../App'
 
-describe('Talap Web Frontend integration flows', () => {
+describe('Talap Web Frontend role-based flows', () => {
   beforeEach(() => {
     localStorage.clear()
     document.documentElement.classList.remove('dark')
     document.documentElement.lang = 'ru'
   })
 
-  it('walks through the full methodologist defense flow (Overview -> Demand -> Curriculum -> Recommendation -> Sources)', async () => {
+  it('walks through Methodologist -> Instructor -> Analyst role workflows cleanly', async () => {
     const user = userEvent.setup()
     render(<App />)
 
-    // Overview shows real profile & priority PLC diagnosis finding
-    expect(screen.getAllByText(/07140100/).length).toBeGreaterThanOrEqual(1)
+    // 1. Default role: Methodologist sees specialty, priority PLC gap, and modules
     expect(
       screen.getByRole('heading', { name: /Диагностика промышленных контроллеров \(ПЛК\)/i })
     ).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /Измерения в системах автоматизации/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /Промышленные контроллеры/i })).toBeInTheDocument()
 
-    // Go to Demand evidence directly from priority card
-    await user.click(screen.getByRole('button', { name: /Открыть цитаты и доказательства/i }))
+    // Open Curriculum Edit from priority card
+    await user.click(screen.getByRole('button', { name: /Открыть правку модуля/i }))
     expect(
-      screen.getByRole('heading', { level: 1, name: /Спрос работодателей по навыкам/i })
+      screen.getByRole('heading', { level: 1, name: /Правка модуля/i })
     ).toBeInTheDocument()
-    // Quotes from vac-001 and vac-002 + excluded vac-011/013/017 + separate review-2
-    expect(screen.getByText(/troubleshoot, configure and upgrade/i)).toBeInTheDocument()
-    expect(screen.getByText(/review-2/i)).toBeInTheDocument()
-    expect(screen.getByText(/Почему похожие упоминания не засчитаны/i)).toBeInTheDocument()
+    expect(screen.getByText(/Предлагаемое дополнение/i)).toBeInTheDocument()
 
-    // Navigate to Curriculum
-    const nav = screen.getAllByRole('navigation')[0]!
-    await user.click(within(nav).getByRole('button', { name: /Программа/i }))
+    // 2. Switch to Instructor role -> sees stand task & interactive checklist
+    const roleNav = screen.getByRole('navigation', { name: /Роль в системе/i })
+    await user.click(within(roleNav).getByRole('button', { name: /Преподаватель/i }))
     expect(
-      screen.getByRole('heading', { name: /Измерения в системах автоматизации/i })
+      screen.getByRole('heading', { level: 1, name: /Задания на стенде/i })
     ).toBeInTheDocument()
     expect(
-      screen.getByRole('heading', { name: /Промышленные контроллеры/i })
-    ).toBeInTheDocument()
-    expect(
-      screen.getByRole('heading', { name: /Диспетчеризация и регистрация событий/i })
+      screen.getByRole('heading', {
+        level: 2,
+        name: /Практическая проверка: диагностика отказа канала ПЛК/i
+      })
     ).toBeInTheDocument()
 
-    // Navigate to Recommendation & interact with checklist
-    await user.click(within(nav).getByRole('button', { name: /Рекомендация и стенд/i }))
-    expect(screen.getByText(/Практическая проверка: диагностика отказа канала ПЛК/i)).toBeInTheDocument()
     const checkboxes = screen.getAllByRole('checkbox')
     expect(checkboxes.length).toBeGreaterThanOrEqual(3)
     await user.click(checkboxes[0]!)
     expect(checkboxes[0]).toBeChecked()
-    expect(screen.getByText(/Отмечено критериев: 1\//i)).toBeInTheDocument()
+    expect(screen.getByText(/1\//)).toBeInTheDocument()
 
-    // Switch to another skill recommendation dynamically (not hardcoded to PLC only)
+    // Switch to SCADA stand task
+    const taskGroup = screen.getByRole('group', { name: /Выберите практическое задание/i })
+    await user.click(within(taskGroup).getByRole('button', { name: /SCADA/i }))
+    expect(screen.getAllByText(/потери связи/i).length).toBeGreaterThanOrEqual(1)
+
+    // 3. Switch to Analyst role -> sees Demand evidence & Sources audit
+    await user.click(within(roleNav).getByRole('button', { name: /Аналитик/i }))
+    expect(
+      screen.getByRole('heading', { level: 1, name: /Спрос по навыкам/i })
+    ).toBeInTheDocument()
     await user.click(
-      screen.getByRole('button', { name: /Мониторинг и устранение неисправностей АСУ ТП/i })
+      screen.getAllByText(/Диагностика промышленных контроллеров \(ПЛК\)/i)[0]!
     )
-    expect(screen.getByText(/диагностика потери связи и качества тегов в SCADA/i)).toBeInTheDocument()
+    expect(screen.getByText(/troubleshoot, configure and upgrade/i)).toBeInTheDocument()
+    expect(screen.getByText(/review-2/i)).toBeInTheDocument()
+    expect(screen.getByText(/Почему похожие упоминания не засчитаны/i)).toBeInTheDocument()
 
-    // Navigate to Sources and open audit dialog
-    await user.click(within(nav).getByRole('button', { name: /Источники/i }))
+    // Open Sources view and audit dialog
+    await user.click(screen.getByRole('button', { name: /Источники/i }))
     const openButtons = screen.getAllByRole('button', { name: /Открыть запись/i })
     await user.click(openButtons[0]!)
     expect(screen.getByText(/Оригинальный текст/i)).toBeInTheDocument()
@@ -69,14 +75,13 @@ describe('Talap Web Frontend integration flows', () => {
     const user = userEvent.setup()
     render(<App />)
 
-    await user.click(screen.getByRole('button', { name: /Открыть цитаты и доказательства/i }))
+    await user.click(screen.getByRole('button', { name: /Проверить в аналитике/i }))
     await user.click(screen.getByRole('button', { name: 'KZ' }))
 
     expect(
-      screen.getByRole('heading', { level: 1, name: /Дағдылар бойынша жұмыс берушілер сұранысы/i })
+      screen.getByRole('heading', { level: 1, name: /Дағдылар сұранысы/i })
     ).toBeInTheDocument()
     expect(document.documentElement.lang).toBe('kk')
-    // Original Russian and English quotes remain untouched verbatim
     expect(
       screen.getByText(/диагностика, обеспечение надежной и безопасной эксплуатации/i)
     ).toBeInTheDocument()
@@ -97,7 +102,6 @@ describe('Talap Web Frontend integration flows', () => {
     const user = userEvent.setup()
     render(<App />)
 
-    // Open upload dialog
     await user.click(screen.getByRole('button', { name: /Загрузить JSON/i }))
     const fileInput = screen.getByLabelText(/Выбрать файл \.json/i) as HTMLInputElement
 
@@ -139,11 +143,11 @@ describe('Talap Web Frontend integration flows', () => {
     fireEvent.change(fileInput, { target: { files: [goodFile] } })
 
     await waitFor(() => {
-      expect(screen.getByText(/Загруженный JSON/i)).toBeInTheDocument()
+      expect(screen.getByRole('button', { name: /Сбросить к демо/i })).toBeInTheDocument()
     })
 
-    const nav = screen.getAllByRole('navigation')[0]!
-    await user.click(within(nav).getByRole('button', { name: /Спрос/i }))
+    const roleNav = screen.getByRole('navigation', { name: /Роль в системе/i })
+    await user.click(within(roleNav).getByRole('button', { name: /Аналитик/i }))
     expect(
       screen.getAllByText(/<img src=x onerror=alert\(1\)>/i).length
     ).toBeGreaterThanOrEqual(1)

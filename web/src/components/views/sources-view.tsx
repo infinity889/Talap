@@ -1,4 +1,4 @@
-import { Database, ExternalLink, Search } from 'lucide-react'
+import { ArrowLeft, Database, ExternalLink, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useI18n } from '../../i18n/use-i18n'
 import { cn } from '../../lib/cn'
@@ -22,6 +22,7 @@ import { Badge, Button, Card, EmptyState, Input, SectionHeader } from '../ui/pri
 
 interface SourcesViewProps {
   readonly snapshot: TalapSnapshot
+  readonly onBack?: () => void
 }
 
 type SourceFilter = 'all' | 'vacancies' | 'reviews'
@@ -31,7 +32,7 @@ type SelectedItem =
   | { readonly type: 'review'; readonly record: ReviewRecord }
   | null
 
-export function SourcesView({ snapshot }: SourcesViewProps) {
+export function SourcesView({ snapshot, onBack }: SourcesViewProps) {
   const { locale, t } = useI18n()
   const [filter, setFilter] = useState<SourceFilter>('all')
   const [query, setQuery] = useState('')
@@ -68,6 +69,16 @@ export function SourcesView({ snapshot }: SourcesViewProps) {
 
   return (
     <div className="space-y-6">
+      {onBack && (
+        <button
+          type="button"
+          onClick={onBack}
+          className="no-print inline-flex items-center gap-1.5 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors cursor-pointer"
+        >
+          <ArrowLeft className="h-4 w-4" />
+          <span>{t.roles.tabDemand}</span>
+        </button>
+      )}
       <SectionHeader title={t.sources.title} subtitle={t.sources.subtitle} />
 
       {/* Clean Toolbar */}

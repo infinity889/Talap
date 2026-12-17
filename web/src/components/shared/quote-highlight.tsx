@@ -1,6 +1,5 @@
 import { splitQuoteSegments } from '../../lib/quote'
 import type { LanguageCode } from '../../types/talap'
-import { useI18n } from '../../i18n/use-i18n'
 
 interface QuoteHighlightProps {
   readonly fullText: string
@@ -16,18 +15,16 @@ export function QuoteHighlight({
   quote,
   start,
   end,
-  language,
   compact = false
 }: QuoteHighlightProps) {
-  const { t } = useI18n()
   const segments = splitQuoteSegments(fullText, start, end, quote)
 
   return (
-    <blockquote className="m-0 rounded-lg bg-[var(--surface-subtle)]/80 px-3.5 py-2.5">
+    <blockquote className="m-0 rounded-lg bg-[var(--surface-subtle)]/80 px-4 py-3">
       <p
         className={
           compact
-            ? 'text-[13px] leading-relaxed text-[var(--text-primary)] break-words'
+            ? 'text-sm leading-relaxed text-[var(--text-primary)] break-words'
             : 'text-sm leading-relaxed text-[var(--text-primary)] break-words'
         }
       >
@@ -43,16 +40,6 @@ export function QuoteHighlight({
           <span>{fullText}</span>
         )}
       </p>
-      <footer className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-[var(--text-muted)] font-mono-data">
-        <span>
-          {t.demand.quotePosition} [{start}..{end}]
-        </span>
-        {language && (
-          <span className="uppercase">
-            {t.demand.originalLang}: {language}
-          </span>
-        )}
-      </footer>
     </blockquote>
   )
 }

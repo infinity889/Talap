@@ -7,7 +7,8 @@ export type LanguageCode = 'ru' | 'en' | 'kk' | 'mixed' | 'und'
 export type CoverageStatus = 'covered' | 'partial' | 'gap' | 'unassessed'
 export type UiLocale = 'ru' | 'kk'
 export type ThemeMode = 'light' | 'dark'
-export type NavTab = 'overview' | 'demand' | 'curriculum' | 'recommendation' | 'sources'
+export type UserRole = 'methodologist' | 'instructor' | 'analyst'
+export type NavTab = 'gaps' | 'curriculum-edit' | 'stand-tasks' | 'demand' | 'sources'
 
 export interface BilingualText {
   readonly ru: string

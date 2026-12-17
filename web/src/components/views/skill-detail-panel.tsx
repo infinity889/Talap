@@ -47,11 +47,8 @@ export function SkillDetailPanel({
           <div className="min-w-0 space-y-1.5">
             <div className="flex flex-wrap items-center gap-2">
               <CoverageBadge status={demand.coverageStatus} />
-              <span className="text-xs text-[var(--text-muted)]">
+              <span className="text-sm text-[var(--text-muted)]">
                 {pick(demand.concept.category)}
-              </span>
-              <span className="text-xs font-mono-data text-[var(--text-muted)]">
-                · {demand.concept.conceptId}
               </span>
             </div>
             <h2 className="text-lg font-semibold tracking-[-0.02em] text-[var(--text-primary)]">
@@ -81,16 +78,16 @@ export function SkillDetailPanel({
             <span className="text-xl font-semibold font-mono-data tabular-nums text-[var(--text-primary)]">
               {demand.uniqueEmployers.length}
             </span>
-            <span className="text-xs text-[var(--text-secondary)]">
-              {t.demand.detailEmployersCount}
+            <span className="text-sm text-[var(--text-secondary)]">
+              {t.roles.companiesWord}
             </span>
           </div>
           <div className="flex items-baseline gap-1.5">
             <span className="text-xl font-semibold font-mono-data tabular-nums text-[var(--text-primary)]">
               {demand.uniqueVacancies.length}
             </span>
-            <span className="text-xs text-[var(--text-secondary)]">
-              {t.demand.detailVacanciesCount}
+            <span className="text-sm text-[var(--text-secondary)]">
+              {t.roles.vacanciesWord}
             </span>
           </div>
         </div>
