@@ -1,0 +1,6 @@
+/data/skill-evidence/partial*.json
+/data/skill-evidence/batch.log
+/data/skill-evidence/*.download
+*.tmp
+__pycache__/
+/output/skill-evidence/talap.html
