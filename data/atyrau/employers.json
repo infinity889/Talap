@@ -1,0 +1,62 @@
+[
+  {
+    "employer_id": "emp-iq",
+    "name": "iQ-SOLUTIONS",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-bol",
+    "name": "Bolashak",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-umg",
+    "name": "Филиал «Управление магистральных газопроводов «Атырау»",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-gpc",
+    "name": "ТОО «GPC Investment»",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-kpi",
+    "name": "ТОО «Kazakhstan Petrochemical Industries Inc.»",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-emg",
+    "name": "АО «Эмбамунайгаз»",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-kus",
+    "name": "ТОО «Karabatan Utility Solutions»",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-silleno",
+    "name": "Силлено",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-cis",
+    "name": "Caspian Integrated Services",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-sapsan",
+    "name": "SAPSAN",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-sgs",
+    "name": "Стамгазстрой",
+    "aliases": []
+  },
+  {
+    "employer_id": "emp-ists",
+    "name": "Инженерные Сети ТС",
+    "aliases": []
+  }
+]

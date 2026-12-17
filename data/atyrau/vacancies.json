@@ -1,0 +1,464 @@
+[
+  {
+    "id": "vac-001",
+    "origin": "published",
+    "employer_id": "emp-iq",
+    "employer": "iQ-SOLUTIONS",
+    "title": "Инженер КИПиА",
+    "region": "Атырауская область",
+    "location": "Айранколь, Жылыойский район",
+    "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+    "publishedOn": "2026-08-18",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Диагностика средств автоматизации на месторождении.",
+    "text": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+    "fragments": [
+      {
+        "id": "frag-vac-001",
+        "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+        "start": 0,
+        "end": 119,
+        "plcDiagnosisConfirmed": true
+      }
+    ]
+  },
+  {
+    "id": "vac-002",
+    "origin": "published",
+    "employer_id": "emp-bol",
+    "employer": "Bolashak",
+    "title": "Automation PLC Engineer",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+    "publishedOn": null,
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Поиск неисправностей ПЛК на проекте TCO. Подбор ведёт Bolashak.",
+    "text": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+    "fragments": [
+      {
+        "id": "frag-vac-002",
+        "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+        "start": 0,
+        "end": 100,
+        "plcDiagnosisConfirmed": true
+      }
+    ]
+  },
+  {
+    "id": "vac-003",
+    "origin": "published",
+    "employer_id": "emp-umg",
+    "employer": "Филиал «Управление магистральных газопроводов «Атырау»",
+    "title": "Приборист службы КИПиА Индерского ЛПУ филиала УМГ \"Атырау\"",
+    "region": "Атырауская область",
+    "location": "Индерборский",
+    "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+    "publishedOn": "2023-10-16",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Настройка автоматики на магистральном газопроводе.",
+    "text": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+    "fragments": [
+      {
+        "id": "frag-vac-003",
+        "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+        "start": 0,
+        "end": 175
+      }
+    ]
+  },
+  {
+    "id": "vac-004",
+    "origin": "published",
+    "employer_id": "emp-umg",
+    "employer": "Филиал «Управление магистральных газопроводов «Атырау»",
+    "title": "Приборист участка КИПиА ОПП \"Тайман\" филиала УМГ \"Атырау\"",
+    "region": "Атырауская область",
+    "location": "Макат, ОПП «Тайман»",
+    "sourceUrl": "https://qsamruk.kz/vacancy/12709",
+    "publishedOn": "2022-02-16",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Регулирование параметров газотранспортного оборудования.",
+    "text": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+    "fragments": [
+      {
+        "id": "frag-vac-004",
+        "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+        "start": 0,
+        "end": 194
+      }
+    ]
+  },
+  {
+    "id": "vac-005",
+    "origin": "published",
+    "employer_id": "emp-umg",
+    "employer": "Филиал «Управление магистральных газопроводов «Атырау»",
+    "title": "Слесарь по КИПиА службы КИПиА Редутского ЛПУ филиала УМГ \"Атырау\"",
+    "region": "Атырауская область",
+    "location": "Талдыколь",
+    "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+    "publishedOn": "2024-03-19",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Испытания приборов на объектах газотранспортной системы.",
+    "text": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+    "fragments": [
+      {
+        "id": "frag-vac-005",
+        "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+        "start": 0,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "id": "vac-006",
+    "origin": "published",
+    "employer_id": "emp-gpc",
+    "employer": "ТОО «GPC Investment»",
+    "title": "Инженера по контрольно-измерительным приборам и автоматике (КИПиА)",
+    "region": "Атырауская область",
+    "location": "УКПГ «Кашаган», ст. Искене",
+    "sourceUrl": "https://qsamruk.kz/vacancy/99734",
+    "publishedOn": "2026-06-18",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Промышленные интерфейсы на площадке подготовки газа.",
+    "text": "Промышленные протоколы: Знание принципов передачи данных по интерфейсам 4-20 мА, HART, Modbus, Profibus.",
+    "fragments": [
+      {
+        "id": "frag-vac-006",
+        "quote": "Промышленные протоколы: Знание принципов передачи данных по интерфейсам 4-20 мА, HART, Modbus, Profibus.",
+        "start": 0,
+        "end": 104
+      }
+    ]
+  },
+  {
+    "id": "vac-007",
+    "origin": "published",
+    "employer_id": "emp-kpi",
+    "employer": "ТОО «Kazakhstan Petrochemical Industries Inc.»",
+    "title": "Инженер АСУТП Департамента технического сопровождения",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/1827",
+    "publishedOn": "2020-03-05",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Устранение неполадок АСУ ТП в нефтехимии.",
+    "text": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+    "fragments": [
+      {
+        "id": "frag-vac-007",
+        "quote": "Оперативно корректировать неисправности или какие-либо нарушения каналов передачи информации, в техническом и программном обеспечении АСУ ТП.",
+        "start": 0,
+        "end": 141
+      }
+    ]
+  },
+  {
+    "id": "vac-008",
+    "origin": "published",
+    "employer_id": "emp-emg",
+    "employer": "АО «Эмбамунайгаз»",
+    "title": "Инженер–проектировщик отдела проектно-сметных работ департамента капитального строительства АУП АО «Эмбамунайгаз»",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/946",
+    "publishedOn": "2019-11-05",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Проектирование автоматизации добычи нефти.",
+    "text": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+    "fragments": [
+      {
+        "id": "frag-vac-008",
+        "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+        "start": 0,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "id": "vac-009",
+    "origin": "published",
+    "employer_id": "emp-kus",
+    "employer": "ТОО «Karabatan Utility Solutions»",
+    "title": "Инженер АСУТП и КИПиА",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+    "publishedOn": "2021-04-02",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Обслуживание КИПиА. В требованиях указан опыт в энергетике и нефтяных отраслях.",
+    "text": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+    "fragments": [
+      {
+        "id": "frag-vac-009",
+        "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+        "start": 0,
+        "end": 194
+      }
+    ]
+  },
+  {
+    "id": "vac-010",
+    "origin": "published",
+    "employer_id": "emp-silleno",
+    "employer": "Силлено",
+    "title": "Координатор по ЭМР и КИПиА",
+    "region": "Атырауская область",
+    "location": "Атырау, Карабатан",
+    "sourceUrl": "https://kz.joblum.com/job/koordinator-po-emr-i-kipia/2085768",
+    "publishedOn": "2026-12-07",
+    "capturedOn": "2026-12-17",
+    "status": "active",
+    "relevance": "Пусконаладка на газохимическом комплексе.",
+    "text": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+    "fragments": [
+      {
+        "id": "frag-vac-010",
+        "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+        "start": 0,
+        "end": 133
+      }
+    ]
+  },
+  {
+    "id": "vac-011",
+    "origin": "published",
+    "employer_id": "emp-cis",
+    "employer": "Caspian Integrated Services",
+    "title": "Инженер-электронщик по системам управления (АСУ) оборудования ГРП",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://kz.joblum.com/job/inzener-elektronsik-po-sistemam-upravlenia-asu/2077244",
+    "publishedOn": "2026-11-26",
+    "capturedOn": "2026-12-17",
+    "status": "active",
+    "relevance": "Контроллеры и датчики оборудования гидроразрыва пласта.",
+    "text": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+    "fragments": [
+      {
+        "id": "frag-vac-011",
+        "quote": "Работа с контроллерами (ПЛК), датчиками давления, расхода, плотности и температуры, а также с исполнительными механизмами.",
+        "start": 0,
+        "end": 122
+      }
+    ]
+  },
+  {
+    "id": "vac-012",
+    "origin": "published",
+    "employer_id": "emp-sapsan",
+    "employer": "SAPSAN",
+    "title": "Инженер КИПиА",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://kz.joblum.com/job/inzener-kipia/2018643",
+    "publishedOn": "2026-09-19",
+    "capturedOn": "2026-12-17",
+    "status": "active",
+    "relevance": "Обслуживание КИПиА. В условиях указана вахта на Тенгизе, в заголовке указан Актобе.",
+    "text": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+    "fragments": [
+      {
+        "id": "frag-vac-012",
+        "quote": "Предоставлять техническую поддержку, обеспечивать оптимальную работу оборудования и средств КИПиА по всему комплексу.",
+        "start": 0,
+        "end": 117
+      }
+    ]
+  },
+  {
+    "id": "vac-013",
+    "origin": "published",
+    "employer_id": "emp-sgs",
+    "employer": "Стамгазстрой",
+    "title": "Engineer, Process Control/Automation-II - III (DCS Engineer)",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://kz.joblum.com/job/engineer-process-control-automation-ii-iii/1963447",
+    "publishedOn": "2026-07-31",
+    "capturedOn": "2026-12-17",
+    "status": "active",
+    "relevance": "Обслуживание распределённых систем управления на Тенгизе.",
+    "text": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+    "fragments": [
+      {
+        "id": "frag-vac-013",
+        "quote": "Опыт работы с PLC, DCS, SCADA, таких производителей как Allen Bradley, Hima Sella, Honeywell",
+        "start": 0,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "id": "vac-014",
+    "origin": "published",
+    "employer_id": "emp-ists",
+    "employer": "Инженерные Сети ТС",
+    "title": "Техник КИП и А/Электрик/Механик",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://dreamjob.ru/employers/6125306/vakansii/140017539",
+    "publishedOn": "2026-12-01",
+    "capturedOn": "2026-12-17",
+    "status": "active",
+    "relevance": "Наладка оборудования на Тенгизе.",
+    "text": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+    "fragments": [
+      {
+        "id": "frag-vac-014",
+        "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+        "start": 0,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "id": "vac-015",
+    "origin": "published",
+    "employer_id": "emp-bol",
+    "employer": "Bolashak",
+    "title": "Automation Control System Engineer",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://www.bolashak.com/vacancies/6541?lang=en",
+    "publishedOn": null,
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Испытания и калибровка автоматических систем на Тенгизе.",
+    "text": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+    "fragments": [
+      {
+        "id": "frag-vac-015",
+        "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+        "start": 0,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "id": "vac-016",
+    "origin": "published",
+    "employer_id": "emp-bol",
+    "employer": "Bolashak",
+    "title": "Engineer, Process Control/Automation II-III (Instrument Engineer)",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://www.bolashak.com/vacancies/6907?lang=en",
+    "publishedOn": null,
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Измерения технологических параметров на нефтепромысле.",
+    "text": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+    "fragments": [
+      {
+        "id": "frag-vac-016",
+        "quote": "High level expertise in Rosemount Smart Instrumentation, DVC Smart Positioners. High level of knowledge in Temperature, Pressure, Flow, Level measurement methods.",
+        "start": 0,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "id": "vac-017",
+    "origin": "published",
+    "employer_id": "emp-bol",
+    "employer": "Bolashak",
+    "title": "Specialist, Maintenance Systems (AMS)",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://www.bolashak.com/vacancies/8213?lang=en",
+    "publishedOn": null,
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Диагностика позиционеров клапанов на Тенгизе.",
+    "text": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+    "fragments": [
+      {
+        "id": "frag-vac-017",
+        "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+        "start": 0,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "id": "vac-018",
+    "origin": "published",
+    "employer_id": "emp-bol",
+    "employer": "Bolashak",
+    "title": "Инженер по анализаторам I/II категории",
+    "region": "Атырауская область",
+    "location": "Тенгиз",
+    "sourceUrl": "https://www.bolashak.com/vacancies/7781",
+    "publishedOn": null,
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Контроль состояния анализаторов на Тенгизе.",
+    "text": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+    "fragments": [
+      {
+        "id": "frag-vac-018",
+        "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+        "start": 0,
+        "end": 201
+      }
+    ]
+  },
+  {
+    "id": "vac-019",
+    "origin": "published",
+    "employer_id": "emp-kpi",
+    "employer": "ТОО «Kazakhstan Petrochemical Industries Inc.»",
+    "title": "Приборист КИП",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/4901",
+    "publishedOn": "2021-02-02",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Калибровка приборов на нефтехимическом предприятии.",
+    "text": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+    "fragments": [
+      {
+        "id": "frag-vac-019",
+        "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+        "start": 0,
+        "end": 110
+      }
+    ]
+  },
+  {
+    "id": "vac-020",
+    "origin": "published",
+    "employer_id": "emp-emg",
+    "employer": "АО «Эмбамунайгаз»",
+    "title": "Инженер (АСУП) отдел автоматизации производства НГДУ «Жайыкмунайгаз» АО «Эмбамунайгаз»",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/9072",
+    "publishedOn": "2021-10-11",
+    "capturedOn": "2026-12-17",
+    "status": "archived",
+    "relevance": "Мониторинг систем автоматизации нефтепромысла.",
+    "text": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+    "fragments": [
+      {
+        "id": "frag-vac-020",
+        "quote": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+        "start": 0,
+        "end": 123
+      }
+    ]
+  }
+]
