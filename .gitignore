@@ -4,3 +4,7 @@
 *.tmp
 __pycache__/
 /output/skill-evidence/talap.html
+/data/curriculum-match/work/
+/output/curriculum-match/preview.json
+/output/employer-demand/preview.json
+/output/employer-demand/filtered.json

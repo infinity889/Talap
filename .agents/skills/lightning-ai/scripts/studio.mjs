@@ -20,11 +20,12 @@ function exec(bin, args, input) {
 
 const ssh = command => exec('ssh', [...flags, 'lightning', command])
 const sftp = lines => exec('sftp', [...flags, '-b', '-', 'lightning'], lines.join('\n') + '\n')
-const node = file => console.log(exec(process.execPath, [file]))
+const node = (file,...args) => console.log(exec(process.execPath, [file,...args]))
 const inDir = command => ssh('cd ' + folder + ' || exit 1; ' + command)
 
 function status() {
-  const info = inDir('if flock -n batch.lock true; then echo IDLE; else echo RUNNING; fi; tail -n 4 batch.log 2>/dev/null || true')
+  const info = inDir('if test -e ../talap-match/match.lock && ! flock -n ../talap-match/match.lock true; then echo MATCH; elif flock -n batch.lock true; then echo IDLE; else echo RUNNING; fi; tail -n 4 batch.log 2>/dev/null || true')
+  if (info.startsWith('MATCH')) throw Error('Curriculum match owns the CPU. Use match --status.')
   console.log(info)
   return info.split(/\r?\n/).includes('RUNNING')
 }
@@ -99,7 +100,12 @@ async function run() {
   }
 }
 
-const commands = { probe, status, logs: () => console.log(inDir('tail -n 35 batch.log')),
+async function match() {
+  const { runMatch } = await import('./match.mjs')
+  await runMatch({ssh,sftp,base,python,node},process.argv.slice(3))
+}
+
+const commands = { probe, status, match, logs: () => console.log(inDir('tail -n 35 batch.log')),
   sync, start, pull: () => pull(inDir('test -s control-results.json && echo yes || echo no') === 'yes'),
   import: integrate, run, resume: run }
 const cmd = process.argv[2]
