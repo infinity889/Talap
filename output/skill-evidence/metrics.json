@@ -1,0 +1,158 @@
+{
+  "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+  "inputHash": "f4a4351a4ad278ac122c2373ad49107fa17f3d1adf0c570a905bb1d049bc2fd2",
+  "responseHash": "10d6cb7e81d63d8bfc6c1a0fd42b609abb67fa2a3780fe4a6c2628131e3b644e",
+  "timing": {
+    "primary": {
+      "documents": 24,
+      "seconds": 743.761,
+      "averageSeconds": 30.99
+    },
+    "control": {
+      "documents": 40,
+      "seconds": 1220.11,
+      "averageSeconds": 30.503
+    },
+    "total": {
+      "documents": 64,
+      "seconds": 1963.871,
+      "averageSeconds": 30.685
+    }
+  },
+  "version": "2b89e624e2abdc267b00edbdbff8110dfde0d39075ba435ea9cfb1cd3a99acf3",
+  "labelStatus": "pending-human-review",
+  "realLabelStatus": "pending-human-review",
+  "referenceHash": "889c1b3e14d62568917ff96645fd0ca66768111ceae5cbd903e1d20e15793548",
+  "predictionsHash": "de72b8a5522795c6a2f3eae26900cac00c2e9f992824f04e41f74d9c4213f305",
+  "real": {
+    "ru": {
+      "documents": 5,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "pass": true
+    },
+    "en": {
+      "documents": 3,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "pass": true
+    },
+    "micro": {
+      "documents": 8,
+      "tp": 14,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1,
+      "recall": 0.9333333333333333,
+      "f1": 0.9655172413793104,
+      "pass": true
+    },
+    "mismatches": [
+      {
+        "id": "vac-014",
+        "language": "ru",
+        "expected": [
+          "install/instrumentation",
+          "remove/instrumentation",
+          "commission/instrumentation"
+        ],
+        "predicted": [
+          "install/instrumentation",
+          "remove/instrumentation"
+        ],
+        "wrongContext": []
+      }
+    ]
+  },
+  "synthetic": {
+    "ru": {
+      "documents": 20,
+      "tp": 17,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.9444444444444444,
+      "recall": 0.85,
+      "f1": 0.8947368421052632,
+      "pass": true
+    },
+    "en": {
+      "documents": 20,
+      "tp": 18,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "f1": 0.9230769230769231,
+      "pass": true
+    },
+    "micro": {
+      "documents": 40,
+      "tp": 35,
+      "fp": 2,
+      "fn": 5,
+      "precision": 0.9459459459459459,
+      "recall": 0.875,
+      "f1": 0.9090909090909091,
+      "pass": true
+    },
+    "mismatches": [
+      {
+        "id": "control-ru-03",
+        "language": "ru",
+        "expected": [
+          "back-up/project",
+          "restore/hmi-configuration"
+        ],
+        "predicted": [
+          "back-up/project",
+          "configure/hmi"
+        ],
+        "wrongContext": []
+      },
+      {
+        "id": "control-ru-09",
+        "language": "ru",
+        "expected": [
+          "diagnose/network",
+          "configure/gateway"
+        ],
+        "predicted": [
+          "diagnose/network"
+        ],
+        "wrongContext": []
+      },
+      {
+        "id": "control-ru-04",
+        "language": "ru",
+        "expected": [
+          "verify/alarm-circuit",
+          "diagnose/power-supply"
+        ],
+        "predicted": [
+          "verify/alarm-circuit"
+        ],
+        "wrongContext": []
+      },
+      {
+        "id": "control-en-07",
+        "language": "en",
+        "expected": [
+          "verify/instrument-loop",
+          "adjust/temperature-controller"
+        ],
+        "predicted": [
+          "verify/plc"
+        ],
+        "wrongContext": []
+      }
+    ]
+  }
+}

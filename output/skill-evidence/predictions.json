@@ -1,0 +1,1558 @@
+{
+  "real": [
+    {
+      "id": "vac-005",
+      "predicted": [
+        "assemble/connection-circuit",
+        "calculate/absolute-error",
+        "calculate/relative-error",
+        "draft/connection-circuit"
+      ],
+      "proof": [
+        {
+          "conceptId": "assemble/connection-circuit",
+          "fragmentId": "frag-vac-005",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "монтаж",
+              "o": "схем соединений"
+            }
+          ]
+        },
+        {
+          "conceptId": "draft/connection-circuit",
+          "fragmentId": "frag-vac-005",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "составление",
+              "o": "схем соединений"
+            }
+          ]
+        },
+        {
+          "conceptId": "calculate/relative-error",
+          "fragmentId": "frag-vac-005",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "вычисление",
+              "o": "относительной погрешности"
+            }
+          ]
+        },
+        {
+          "conceptId": "calculate/absolute-error",
+          "fragmentId": "frag-vac-005",
+          "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "вычисление",
+              "o": "абсолютной погрешности"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-017",
+      "predicted": [
+        "calibrate/digital-positioner",
+        "configure/digital-positioner",
+        "diagnose/digital-positioner"
+      ],
+      "proof": [
+        {
+          "conceptId": "configure/digital-positioner",
+          "fragmentId": "frag-vac-017",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "performs",
+              "o": "configuration"
+            },
+            {
+              "a": "performs",
+              "o": "setup"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/digital-positioner",
+          "fragmentId": "frag-vac-017",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "performs",
+              "o": "diagnostics"
+            }
+          ]
+        },
+        {
+          "conceptId": "calibrate/digital-positioner",
+          "fragmentId": "frag-vac-017",
+          "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "performs",
+              "o": "calibration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-013",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-001",
+      "predicted": [
+        "diagnose/instrumentation",
+        "diagnose/plc",
+        "diagnose/process-control",
+        "diagnose/scada",
+        "service/instrumentation",
+        "service/plc",
+        "service/process-control",
+        "service/scada"
+      ],
+      "proof": [
+        {
+          "conceptId": "service/scada",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "обслуживать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/process-control",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "диагностировать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/scada",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "диагностировать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "service/process-control",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "обслуживать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/instrumentation",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "диагностировать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/plc",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "диагностировать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "service/plc",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "обслуживать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "service/instrumentation",
+          "fragmentId": "frag-vac-001",
+          "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+          "start": 0,
+          "end": 119,
+          "originals": [
+            {
+              "a": "обслуживать",
+              "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-002",
+      "predicted": [
+        "configure/plc",
+        "diagnose/plc",
+        "program/plc",
+        "upgrade/plc"
+      ],
+      "proof": [
+        {
+          "conceptId": "upgrade/plc",
+          "fragmentId": "frag-vac-002",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100,
+          "originals": [
+            {
+              "a": "upgrade",
+              "o": "Rockwell Automation Allen-Bradley"
+            },
+            {
+              "a": "upgrade",
+              "o": "Siemens"
+            },
+            {
+              "a": "upgrade",
+              "o": "HIMA"
+            }
+          ]
+        },
+        {
+          "conceptId": "program/plc",
+          "fragmentId": "frag-vac-002",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100,
+          "originals": [
+            {
+              "a": "program",
+              "o": "Rockwell Automation Allen-Bradley"
+            },
+            {
+              "a": "program",
+              "o": "Siemens"
+            },
+            {
+              "a": "program",
+              "o": "HIMA"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/plc",
+          "fragmentId": "frag-vac-002",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100,
+          "originals": [
+            {
+              "a": "troubleshoot",
+              "o": "Rockwell Automation Allen-Bradley"
+            },
+            {
+              "a": "troubleshoot",
+              "o": "Siemens"
+            },
+            {
+              "a": "troubleshoot",
+              "o": "HIMA"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/plc",
+          "fragmentId": "frag-vac-002",
+          "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+          "start": 0,
+          "end": 100,
+          "originals": [
+            {
+              "a": "configure",
+              "o": "Rockwell Automation Allen-Bradley"
+            },
+            {
+              "a": "configure",
+              "o": "Siemens"
+            },
+            {
+              "a": "configure",
+              "o": "HIMA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-003",
+      "predicted": [
+        "configure/automation",
+        "deploy/automation",
+        "service/automation",
+        "verify/automation"
+      ],
+      "proof": [
+        {
+          "conceptId": "deploy/automation",
+          "fragmentId": "frag-vac-003",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175,
+          "originals": [
+            {
+              "a": "внедрение",
+              "o": "средств автоматического регулирования"
+            }
+          ]
+        },
+        {
+          "conceptId": "service/automation",
+          "fragmentId": "frag-vac-003",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175,
+          "originals": [
+            {
+              "a": "обслуживание",
+              "o": "средств автоматики"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/automation",
+          "fragmentId": "frag-vac-003",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175,
+          "originals": [
+            {
+              "a": "настройка",
+              "o": "средств автоматики"
+            }
+          ]
+        },
+        {
+          "conceptId": "verify/automation",
+          "fragmentId": "frag-vac-003",
+          "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+          "start": 0,
+          "end": 175,
+          "originals": [
+            {
+              "a": "проверка",
+              "o": "средств автоматики"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-004",
+      "predicted": [
+        "adjust/instrument",
+        "adjust/regulator"
+      ],
+      "proof": [
+        {
+          "conceptId": "adjust/regulator",
+          "fragmentId": "frag-vac-004",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "регулировка",
+              "o": "систем регуляторов"
+            }
+          ]
+        },
+        {
+          "conceptId": "adjust/instrument",
+          "fragmentId": "frag-vac-004",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "корректировка",
+              "o": "показаний приборов"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-006",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-007",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-008",
+      "predicted": [
+        "deploy/process-control",
+        "deploy/project",
+        "develop/project"
+      ],
+      "proof": [
+        {
+          "conceptId": "deploy/process-control",
+          "fragmentId": "frag-vac-008",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134,
+          "originals": [
+            {
+              "a": "внедрение",
+              "o": "АСУТП"
+            }
+          ]
+        },
+        {
+          "conceptId": "deploy/project",
+          "fragmentId": "frag-vac-008",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134,
+          "originals": [
+            {
+              "a": "внедрение",
+              "o": "проектов"
+            }
+          ]
+        },
+        {
+          "conceptId": "develop/project",
+          "fragmentId": "frag-vac-008",
+          "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+          "start": 0,
+          "end": 134,
+          "originals": [
+            {
+              "a": "разработка",
+              "o": "проектов"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-009",
+      "predicted": [
+        "calibrate/measuring-device",
+        "install/measuring-device",
+        "repair/instrumentation",
+        "use/communicator"
+      ],
+      "proof": [
+        {
+          "conceptId": "install/measuring-device",
+          "fragmentId": "frag-vac-009",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "монтаж",
+              "o": "средств измерений"
+            }
+          ]
+        },
+        {
+          "conceptId": "calibrate/measuring-device",
+          "fragmentId": "frag-vac-009",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "калибровка",
+              "o": "средств измерений"
+            }
+          ]
+        },
+        {
+          "conceptId": "use/communicator",
+          "fragmentId": "frag-vac-009",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "использование",
+              "o": "HART-коммуникатор"
+            }
+          ]
+        },
+        {
+          "conceptId": "repair/instrumentation",
+          "fragmentId": "frag-vac-009",
+          "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+          "start": 0,
+          "end": 194,
+          "originals": [
+            {
+              "a": "ремонт",
+              "o": "оборудования КИПиА"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-010",
+      "predicted": [
+        "commission/instrumentation"
+      ],
+      "proof": [
+        {
+          "conceptId": "commission/instrumentation",
+          "fragmentId": "frag-vac-010",
+          "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+          "start": 0,
+          "end": 133,
+          "originals": [
+            {
+              "a": "участие",
+              "o": "наладке"
+            },
+            {
+              "a": "участие",
+              "o": "пусконаладочных работах"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-011",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-012",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-014",
+      "predicted": [
+        "install/instrumentation",
+        "remove/instrumentation"
+      ],
+      "proof": [
+        {
+          "conceptId": "remove/instrumentation",
+          "fragmentId": "frag-vac-014",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68,
+          "originals": [
+            {
+              "a": "демонтаж",
+              "o": "КИПиА"
+            }
+          ]
+        },
+        {
+          "conceptId": "install/instrumentation",
+          "fragmentId": "frag-vac-014",
+          "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+          "start": 0,
+          "end": 68,
+          "originals": [
+            {
+              "a": "монтаж",
+              "o": "КИПиА"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-015",
+      "predicted": [
+        "calibrate/automation",
+        "repair/automation",
+        "verify/automation"
+      ],
+      "proof": [
+        {
+          "conceptId": "verify/automation",
+          "fragmentId": "frag-vac-015",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "carries out",
+              "o": "checks"
+            }
+          ]
+        },
+        {
+          "conceptId": "repair/automation",
+          "fragmentId": "frag-vac-015",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "carries out",
+              "o": "repairs"
+            }
+          ]
+        },
+        {
+          "conceptId": "calibrate/automation",
+          "fragmentId": "frag-vac-015",
+          "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+          "start": 0,
+          "end": 130,
+          "originals": [
+            {
+              "a": "carries out",
+              "o": "calibration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-016",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "vac-018",
+      "predicted": [
+        "operate/analysers"
+      ],
+      "proof": [
+        {
+          "conceptId": "operate/analysers",
+          "fragmentId": "frag-vac-018",
+          "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+          "start": 0,
+          "end": 201,
+          "originals": [
+            {
+              "a": "эксплуатация",
+              "o": "поточные анализаторы"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-019",
+      "predicted": [
+        "calibrate/equipment"
+      ],
+      "proof": [
+        {
+          "conceptId": "calibrate/equipment",
+          "fragmentId": "frag-vac-019",
+          "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+          "start": 0,
+          "end": 110,
+          "originals": [
+            {
+              "a": "выполнять",
+              "o": "калибровку оборудования"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-020",
+      "predicted": [
+        "monitor/process-control"
+      ],
+      "proof": [
+        {
+          "conceptId": "monitor/process-control",
+          "fragmentId": "frag-vac-020",
+          "quote": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+          "start": 0,
+          "end": 123,
+          "originals": [
+            {
+              "a": "мониторинг",
+              "o": "состояния систем АСУТП"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vac-021",
+      "predicted": [
+        "diagnose/plc-logic"
+      ],
+      "proof": [
+        {
+          "conceptId": "diagnose/plc-logic",
+          "fragmentId": "frag-vac-021",
+          "quote": "При этом регулярно требуется диагностика на уровне проверки логики ПЛК.",
+          "start": 0,
+          "end": 71,
+          "originals": [
+            {
+              "a": "диагностика",
+              "o": "логики ПЛК"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-1",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "review-2",
+      "predicted": [
+        "explain/plc"
+      ],
+      "proof": [
+        {
+          "conceptId": "explain/plc",
+          "fragmentId": "frag-review-2",
+          "quote": "При разборе отказа на стенде обоснуйте результат диагностики ПЛК показаниями входов.",
+          "start": 0,
+          "end": 84,
+          "originals": [
+            {
+              "a": "обоснуйте",
+              "o": "результат диагностики ПЛК"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-3",
+      "predicted": [],
+      "proof": []
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "control-ru-20",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-20",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-03",
+      "predicted": [
+        "back-up/project",
+        "configure/hmi"
+      ],
+      "proof": [
+        {
+          "conceptId": "back-up/project",
+          "fragmentId": "control-ru-03",
+          "quote": "От инженера ожидают резервного копирования проекта и восстановления конфигурации панели оператора.",
+          "start": 0,
+          "end": 98,
+          "originals": [
+            {
+              "a": "резервное копирование",
+              "o": "проекта"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/hmi",
+          "fragmentId": "control-ru-03",
+          "quote": "От инженера ожидают резервного копирования проекта и восстановления конфигурации панели оператора.",
+          "start": 0,
+          "end": 98,
+          "originals": [
+            {
+              "a": "конфигурации",
+              "o": "панели оператора"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-03",
+      "predicted": [
+        "configure/alarm-threshold",
+        "verify/alarm-threshold"
+      ],
+      "proof": [
+        {
+          "conceptId": "configure/alarm-threshold",
+          "fragmentId": "control-en-03",
+          "quote": "Configure and test alarm thresholds.",
+          "start": 0,
+          "end": 36,
+          "originals": [
+            {
+              "a": "configure",
+              "o": "alarm thresholds"
+            }
+          ]
+        },
+        {
+          "conceptId": "verify/alarm-threshold",
+          "fragmentId": "control-en-03",
+          "quote": "Configure and test alarm thresholds.",
+          "start": 0,
+          "end": 36,
+          "originals": [
+            {
+              "a": "test",
+              "o": "alarm thresholds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-06",
+      "predicted": [
+        "calibrate/valve-positioner",
+        "configure/valve-positioner"
+      ],
+      "proof": [
+        {
+          "conceptId": "calibrate/valve-positioner",
+          "fragmentId": "control-ru-06",
+          "quote": "Требуется калибровка и настройка позиционеров клапанов.",
+          "start": 0,
+          "end": 55,
+          "originals": [
+            {
+              "a": "калибровка",
+              "o": "позиционеров"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/valve-positioner",
+          "fragmentId": "control-ru-06",
+          "quote": "Требуется калибровка и настройка позиционеров клапанов.",
+          "start": 0,
+          "end": 55,
+          "originals": [
+            {
+              "a": "настройка",
+              "o": "позиционеров"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-06",
+      "predicted": [
+        "read/electrical-drawing",
+        "trace/signal-path"
+      ],
+      "proof": [
+        {
+          "conceptId": "read/electrical-drawing",
+          "fragmentId": "control-en-06",
+          "quote": "Read electrical drawings and trace signal paths.",
+          "start": 0,
+          "end": 48,
+          "originals": [
+            {
+              "a": "read",
+              "o": "electrical drawings"
+            }
+          ]
+        },
+        {
+          "conceptId": "trace/signal-path",
+          "fragmentId": "control-en-06",
+          "quote": "Read electrical drawings and trace signal paths.",
+          "start": 0,
+          "end": 48,
+          "originals": [
+            {
+              "a": "trace",
+              "o": "signal paths"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-09",
+      "predicted": [
+        "diagnose/network"
+      ],
+      "proof": [
+        {
+          "conceptId": "diagnose/network",
+          "fragmentId": "control-ru-09",
+          "quote": "На участке используются ПЛК. Требуется диагностировать сеть и настраивать шлюзы.",
+          "start": 0,
+          "end": 80,
+          "originals": [
+            {
+              "a": "диагностировать",
+              "o": "сеть"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-09",
+      "predicted": [
+        "label/instrument",
+        "prepare/calibration-record"
+      ],
+      "proof": [
+        {
+          "conceptId": "label/instrument",
+          "fragmentId": "control-en-09",
+          "quote": "No coding required. Prepare calibration records and label instruments.",
+          "start": 0,
+          "end": 70,
+          "originals": [
+            {
+              "a": "label",
+              "o": "instruments"
+            }
+          ]
+        },
+        {
+          "conceptId": "prepare/calibration-record",
+          "fragmentId": "control-en-09",
+          "quote": "No coding required. Prepare calibration records and label instruments.",
+          "start": 0,
+          "end": 70,
+          "originals": [
+            {
+              "a": "prepare",
+              "o": "calibration records"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-12",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-12",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-15",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-15",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-18",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-18",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-01",
+      "predicted": [
+        "calibrate/pressure-sensor",
+        "verify/flowmeter"
+      ],
+      "proof": [
+        {
+          "conceptId": "calibrate/pressure-sensor",
+          "fragmentId": "control-ru-01",
+          "quote": "Откалибровать датчик давления и проверить расходомер.",
+          "start": 0,
+          "end": 53,
+          "originals": [
+            {
+              "a": "откалибровать",
+              "o": "датчик давления"
+            }
+          ]
+        },
+        {
+          "conceptId": "verify/flowmeter",
+          "fragmentId": "control-ru-01",
+          "quote": "Откалибровать датчик давления и проверить расходомер.",
+          "start": 0,
+          "end": 53,
+          "originals": [
+            {
+              "a": "проверить",
+              "o": "расходомер"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-01",
+      "predicted": [
+        "calibrate/level-transmitter",
+        "document/test-results"
+      ],
+      "proof": [
+        {
+          "conceptId": "document/test-results",
+          "fragmentId": "control-en-01",
+          "quote": "Calibrate the level transmitter and document the test results.",
+          "start": 0,
+          "end": 62,
+          "originals": [
+            {
+              "a": "document",
+              "o": "test results"
+            }
+          ]
+        },
+        {
+          "conceptId": "calibrate/level-transmitter",
+          "fragmentId": "control-en-01",
+          "quote": "Calibrate the level transmitter and document the test results.",
+          "start": 0,
+          "end": 62,
+          "originals": [
+            {
+              "a": "calibrate",
+              "o": "level transmitter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-04",
+      "predicted": [
+        "verify/alarm-circuit"
+      ],
+      "proof": [
+        {
+          "conceptId": "verify/alarm-circuit",
+          "fragmentId": "control-ru-04",
+          "quote": "Проверять цепи сигнализации, выявлять неисправности блока питания.",
+          "start": 0,
+          "end": 66,
+          "originals": [
+            {
+              "a": "проверять",
+              "o": "цепи сигнализации"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-04",
+      "predicted": [
+        "inspect/control-valve",
+        "service/pneumatic-actuator"
+      ],
+      "proof": [
+        {
+          "conceptId": "inspect/control-valve",
+          "fragmentId": "control-en-04",
+          "quote": "Responsibilities include inspecting control valves and servicing pneumatic actuators.",
+          "start": 0,
+          "end": 85,
+          "originals": [
+            {
+              "a": "inspect",
+              "o": "control valves"
+            }
+          ]
+        },
+        {
+          "conceptId": "service/pneumatic-actuator",
+          "fragmentId": "control-en-04",
+          "quote": "Responsibilities include inspecting control valves and servicing pneumatic actuators.",
+          "start": 0,
+          "end": 85,
+          "originals": [
+            {
+              "a": "service",
+              "o": "pneumatic actuators"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-07",
+      "predicted": [
+        "install/thermocouple",
+        "measure/insulation-resistance"
+      ],
+      "proof": [
+        {
+          "conceptId": "install/thermocouple",
+          "fragmentId": "control-ru-07",
+          "quote": "Монтировать термопары и измерять сопротивление изоляции.",
+          "start": 0,
+          "end": 56,
+          "originals": [
+            {
+              "a": "монтировать",
+              "o": "термопары"
+            }
+          ]
+        },
+        {
+          "conceptId": "measure/insulation-resistance",
+          "fragmentId": "control-ru-07",
+          "quote": "Монтировать термопары и измерять сопротивление изоляции.",
+          "start": 0,
+          "end": 56,
+          "originals": [
+            {
+              "a": "измерять",
+              "o": "сопротивление изоляции"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-07",
+      "predicted": [
+        "verify/plc"
+      ],
+      "proof": [
+        {
+          "conceptId": "verify/plc",
+          "fragmentId": "control-en-07",
+          "quote": "The job covers loop testing and adjustment of temperature controllers.",
+          "start": 0,
+          "end": 70,
+          "originals": [
+            {
+              "a": "loop testing",
+              "o": "temperature controllers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-10",
+      "predicted": [
+        "replace/relay",
+        "verify/limit-switch"
+      ],
+      "proof": [
+        {
+          "conceptId": "replace/relay",
+          "fragmentId": "control-ru-10",
+          "quote": "Без ремонта приводов. В задачи входят проверка концевых выключателей и замена реле.",
+          "start": 0,
+          "end": 83,
+          "originals": [
+            {
+              "a": "замена",
+              "o": "реле"
+            }
+          ]
+        },
+        {
+          "conceptId": "verify/limit-switch",
+          "fragmentId": "control-ru-10",
+          "quote": "Без ремонта приводов. В задачи входят проверка концевых выключателей и замена реле.",
+          "start": 0,
+          "end": 83,
+          "originals": [
+            {
+              "a": "проверка",
+              "o": "концевых выключателей"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-10",
+      "predicted": [
+        "configure/hmi",
+        "program/plc"
+      ],
+      "proof": [
+        {
+          "conceptId": "program/plc",
+          "fragmentId": "control-en-10",
+          "quote": "The engineer is responsible for programming the PLC and configuring the operator panel.",
+          "start": 0,
+          "end": 87,
+          "originals": [
+            {
+              "a": "programming",
+              "o": "PLC"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/hmi",
+          "fragmentId": "control-en-10",
+          "quote": "The engineer is responsible for programming the PLC and configuring the operator panel.",
+          "start": 0,
+          "end": 87,
+          "originals": [
+            {
+              "a": "configuring",
+              "o": "operator panel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-13",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-13",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-16",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-16",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-19",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-19",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-02",
+      "predicted": [
+        "configure/frequency-drive",
+        "replace/encoder"
+      ],
+      "proof": [
+        {
+          "conceptId": "replace/encoder",
+          "fragmentId": "control-ru-02",
+          "quote": "Настройка частотного преобразователя и замена энкодера входят в обязанности техника.",
+          "start": 0,
+          "end": 84,
+          "originals": [
+            {
+              "a": "замена",
+              "o": "энкодера"
+            }
+          ]
+        },
+        {
+          "conceptId": "configure/frequency-drive",
+          "fragmentId": "control-ru-02",
+          "quote": "Настройка частотного преобразователя и замена энкодера входят в обязанности техника.",
+          "start": 0,
+          "end": 84,
+          "originals": [
+            {
+              "a": "настройка",
+              "o": "частотного преобразователя"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-02",
+      "predicted": [
+        "diagnose/motor-drive",
+        "replace/fuse"
+      ],
+      "proof": [
+        {
+          "conceptId": "replace/fuse",
+          "fragmentId": "control-en-02",
+          "quote": "The technician will troubleshoot the motor drive and replace faulty fuses.",
+          "start": 0,
+          "end": 74,
+          "originals": [
+            {
+              "a": "replace",
+              "o": "faulty fuses"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/motor-drive",
+          "fragmentId": "control-en-02",
+          "quote": "The technician will troubleshoot the motor drive and replace faulty fuses.",
+          "start": 0,
+          "end": 74,
+          "originals": [
+            {
+              "a": "troubleshoot",
+              "o": "motor drive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-05",
+      "predicted": [
+        "draft/wiring-diagram",
+        "maintain/fault-log"
+      ],
+      "proof": [
+        {
+          "conceptId": "draft/wiring-diagram",
+          "fragmentId": "control-ru-05",
+          "quote": "Составлять схемы подключения и вести журнал неисправностей.",
+          "start": 0,
+          "end": 59,
+          "originals": [
+            {
+              "a": "составлять",
+              "o": "схемы подключения"
+            }
+          ]
+        },
+        {
+          "conceptId": "maintain/fault-log",
+          "fragmentId": "control-ru-05",
+          "quote": "Составлять схемы подключения и вести журнал неисправностей.",
+          "start": 0,
+          "end": 59,
+          "originals": [
+            {
+              "a": "вести",
+              "o": "журнал неисправностей"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-05",
+      "predicted": [
+        "archive/trend-data",
+        "restore/historian-database"
+      ],
+      "proof": [
+        {
+          "conceptId": "archive/trend-data",
+          "fragmentId": "control-en-05",
+          "quote": "You will archive trend data and restore the historian database.",
+          "start": 0,
+          "end": 63,
+          "originals": [
+            {
+              "a": "archive",
+              "o": "trend data"
+            }
+          ]
+        },
+        {
+          "conceptId": "restore/historian-database",
+          "fragmentId": "control-en-05",
+          "quote": "You will archive trend data and restore the historian database.",
+          "start": 0,
+          "end": 63,
+          "originals": [
+            {
+              "a": "restore",
+              "o": "historian database"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-08",
+      "predicted": [
+        "analyse/pressure-trend",
+        "prepare/downtime-report"
+      ],
+      "proof": [
+        {
+          "conceptId": "analyse/pressure-trend",
+          "fragmentId": "control-ru-08",
+          "quote": "Специалист анализирует тренды давления и формирует отчёты о простоях.",
+          "start": 0,
+          "end": 69,
+          "originals": [
+            {
+              "a": "анализирует",
+              "o": "тренды давления"
+            }
+          ]
+        },
+        {
+          "conceptId": "prepare/downtime-report",
+          "fragmentId": "control-ru-08",
+          "quote": "Специалист анализирует тренды давления и формирует отчёты о простоях.",
+          "start": 0,
+          "end": 69,
+          "originals": [
+            {
+              "a": "формирует",
+              "o": "отчёты о простоях"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-en-08",
+      "predicted": [
+        "diagnose/power-supply",
+        "verify/wiring"
+      ],
+      "proof": [
+        {
+          "conceptId": "verify/wiring",
+          "fragmentId": "control-en-08",
+          "quote": "A PLC is installed on site. Diagnose faults in the power supply and check the wiring.",
+          "start": 0,
+          "end": 85,
+          "originals": [
+            {
+              "a": "check",
+              "o": "wiring"
+            }
+          ]
+        },
+        {
+          "conceptId": "diagnose/power-supply",
+          "fragmentId": "control-en-08",
+          "quote": "A PLC is installed on site. Diagnose faults in the power supply and check the wiring.",
+          "start": 0,
+          "end": 85,
+          "originals": [
+            {
+              "a": "diagnose",
+              "o": "faults in the power supply"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ru-11",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-11",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-14",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-14",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-ru-17",
+      "predicted": [],
+      "proof": []
+    },
+    {
+      "id": "control-en-17",
+      "predicted": [],
+      "proof": []
+    }
+  ]
+}
