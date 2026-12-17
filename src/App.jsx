@@ -193,6 +193,7 @@ export default function App() {
             analyticsState={analyticsState}
             dataSource={dataSource}
             onOpenSkill={handleOpenSkill}
+            onOpenModules={() => setActivePage('modules')}
           />
         ) : activePage === 'analysis' ? (
           <SkillAnalysisPage

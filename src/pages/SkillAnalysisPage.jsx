@@ -30,6 +30,9 @@ export default function SkillAnalysisPage({
           summaryPrefix: 'Кездеседі:',
           employersUnit: 'бірегей жұмыс берушіде',
           duplicatesUnit: 'дубль алынып тасталды',
+          metaModule: 'ОЖЖ модулі',
+          metaVacancies: 'Вакансия цитаталары',
+          metaReviews: 'Тәлімгер пікірлері',
           toProposalBtn: 'Модульді жаңартуды қарау',
           vacanciesColTitle: 'Вакансия үзінділері',
           reviewsColTitle: 'Тәжірибе тәлімгерлерінің пікірлері',
@@ -44,6 +47,9 @@ export default function SkillAnalysisPage({
           summaryPrefix: 'Встречается у',
           employersUnit: 'уникальных работодателей',
           duplicatesUnit: 'исключено дублей:',
+          metaModule: 'Модуль РУП',
+          metaVacancies: 'Цитат из вакансий',
+          metaReviews: 'Отзывов практики',
           toProposalBtn: 'Посмотреть обновление модуля',
           vacanciesColTitle: 'Фрагменты вакансий',
           reviewsColTitle: 'Отзывы наставников практики',
@@ -53,12 +59,12 @@ export default function SkillAnalysisPage({
         };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-5">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <button
           type="button"
           onClick={onBackHome}
-          className="inline-flex items-center gap-1.5 text-xs font-medium text-[#5A6472] hover:text-[#1E3A5F] cursor-pointer transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-[#5A6472] hover:text-[#1E3A5F] cursor-pointer"
         >
           <IconArrowLeft size={15} stroke={1.5} />
           <span>{t.back}</span>
@@ -86,11 +92,11 @@ export default function SkillAnalysisPage({
         </div>
       </div>
 
-      <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-5 space-y-3.5">
-        <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
-          <div className="space-y-2">
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <div className="lg:col-span-8 bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2.5">
             <div className="flex flex-wrap items-center gap-2.5">
-              <h1 className="text-lg font-semibold text-[#1A222C]">
+              <h1 className="text-xl font-semibold text-[#1A222C]">
                 {activeSkill.canonical_name}
               </h1>
               <StatusBadge status={activeSkill.coverage_status} lang={lang} />
@@ -121,6 +127,41 @@ export default function SkillAnalysisPage({
             </p>
           </div>
 
+          <div className="pt-3 border-t border-[#E6E9EE] flex flex-wrap items-center gap-1.5">
+            <span className="text-xs text-[#5A6472] mr-1">{t.synonymsLabel}</span>
+            {(activeSkill.synonyms_list || []).map((syn) => (
+              <span
+                key={syn}
+                className="px-2 py-0.5 text-xs bg-[#F4F5F7] border border-[#D9DDE3] text-[#1A222C] rounded-[2px]"
+              >
+                {syn}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <aside className="lg:col-span-4 bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-5 flex flex-col justify-between gap-4">
+          <dl className="divide-y divide-[#E6E9EE] text-xs">
+            <div className="pb-2.5 flex items-center justify-between gap-2">
+              <dt className="text-[#5A6472]">{t.metaModule}</dt>
+              <dd className="font-mono font-semibold text-[#1E3A5F]">
+                {activeSkill.moduleCode}
+              </dd>
+            </div>
+            <div className="py-2.5 flex items-center justify-between gap-2">
+              <dt className="text-[#5A6472]">{t.metaVacancies}</dt>
+              <dd className="font-mono font-semibold text-[#1A222C]">
+                {activeSkill.vacancyEvidence.length}
+              </dd>
+            </div>
+            <div className="pt-2.5 flex items-center justify-between gap-2">
+              <dt className="text-[#5A6472]">{t.metaReviews}</dt>
+              <dd className="font-mono font-semibold text-[#1A222C]">
+                {activeSkill.mentorEvidence.length}
+              </dd>
+            </div>
+          </dl>
+
           <button
             type="button"
             onClick={() =>
@@ -129,29 +170,17 @@ export default function SkillAnalysisPage({
                 activeSkill.id
               )
             }
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium bg-[#1E3A5F] text-[#FFFFFF] hover:bg-[#162C49] rounded-[2px] cursor-pointer transition-colors shrink-0"
+            className="w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs font-medium bg-[#1E3A5F] text-[#FFFFFF] hover:bg-[#162C49] rounded-[2px] cursor-pointer"
           >
             <span>{t.toProposalBtn}</span>
             <IconArrowRight size={15} stroke={1.5} />
           </button>
-        </div>
-
-        <div className="pt-2 border-t border-[#E6E9EE] flex flex-wrap items-center gap-1.5">
-          <span className="text-xs text-[#5A6472] mr-1">{t.synonymsLabel}</span>
-          {(activeSkill.synonyms_list || []).map((syn) => (
-            <span
-              key={syn}
-              className="px-2 py-0.5 text-xs bg-[#F4F5F7] border border-[#D9DDE3] text-[#1A222C] rounded-[2px]"
-            >
-              {syn}
-            </span>
-          ))}
-        </div>
+        </aside>
       </section>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
         <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px]">
-          <div className="px-4 py-3 border-b border-[#D9DDE3] bg-[#F4F5F7] flex items-center justify-between">
+          <div className="px-5 py-3.5 border-b border-[#D9DDE3] bg-[#F4F5F7] flex items-center justify-between">
             <div className="flex items-center gap-2 text-sm font-semibold text-[#1A222C]">
               <IconBriefcase size={16} stroke={1.5} className="text-[#1E3A5F]" />
               <h2>{t.vacanciesColTitle}</h2>
@@ -162,29 +191,31 @@ export default function SkillAnalysisPage({
           </div>
 
           {activeSkill.vacancyEvidence.length === 0 ? (
-            <p className="p-4 text-sm text-[#5A6472]">{t.noVacancies}</p>
+            <p className="p-5 text-sm text-[#5A6472]">{t.noVacancies}</p>
           ) : (
             <ul className="divide-y divide-[#E6E9EE]">
               {activeSkill.vacancyEvidence.map((item) => (
-                <li key={item.id} className="p-4 space-y-2">
+                <li key={item.id} className="p-5 space-y-2.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-xs font-semibold text-[#1A222C]">
-                      {item.companyName}
-                    </span>
+                    <div>
+                      <p className="text-xs font-semibold text-[#1A222C]">
+                        {item.companyName}
+                      </p>
+                      {item.title && (
+                        <p className="text-xs text-[#5A6472]">{item.title}</p>
+                      )}
+                    </div>
                     <a
                       href={item.url}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-1 font-mono text-xs text-[#1E3A5F] hover:underline"
+                      className="inline-flex items-center gap-1 font-mono text-xs text-[#1E3A5F] bg-[#F4F5F7] border border-[#D9DDE3] px-2 py-0.5 rounded-[2px] hover:bg-[#E6E9EE]"
                     >
                       <span>{item.source}</span>
-                      <IconExternalLink size={13} stroke={1.5} />
+                      <IconExternalLink size={12} stroke={1.5} />
                     </a>
                   </div>
-                  {item.title && (
-                    <p className="text-xs text-[#5A6472]">{item.title}</p>
-                  )}
-                  <blockquote className="text-sm text-[#1A222C] bg-[#F4F5F7] border border-[#D9DDE3] rounded-[2px] p-3 leading-relaxed">
+                  <blockquote className="text-sm text-[#1A222C] bg-[#F4F5F7] border border-[#D9DDE3] rounded-[2px] p-3.5 leading-relaxed">
                     "{item.excerpt}"
                   </blockquote>
                 </li>
@@ -194,7 +225,7 @@ export default function SkillAnalysisPage({
         </section>
 
         <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px]">
-          <div className="px-4 py-3 border-b border-[#D9DDE3] bg-[#F4F5F7] flex items-center justify-between">
+          <div className="px-5 py-3.5 border-b border-[#D9DDE3] bg-[#F4F5F7] flex items-center justify-between">
             <div className="flex items-center gap-2 text-sm font-semibold text-[#1A222C]">
               <IconMessageReport
                 size={16}
@@ -209,11 +240,11 @@ export default function SkillAnalysisPage({
           </div>
 
           {activeSkill.mentorEvidence.length === 0 ? (
-            <p className="p-4 text-sm text-[#5A6472]">{t.noReviews}</p>
+            <p className="p-5 text-sm text-[#5A6472]">{t.noReviews}</p>
           ) : (
             <ul className="divide-y divide-[#E6E9EE]">
               {activeSkill.mentorEvidence.map((item) => (
-                <li key={item.id} className="p-4 space-y-2">
+                <li key={item.id} className="p-5 space-y-2.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <p className="text-xs font-semibold text-[#1A222C]">
@@ -229,7 +260,7 @@ export default function SkillAnalysisPage({
                       </span>
                     )}
                   </div>
-                  <blockquote className="text-sm text-[#1A222C] bg-[#F4F5F7] border border-[#D9DDE3] rounded-[2px] p-3 leading-relaxed">
+                  <blockquote className="text-sm text-[#1A222C] bg-[#F4F5F7] border border-[#D9DDE3] rounded-[2px] p-3.5 leading-relaxed">
                     "{item.excerpt}"
                   </blockquote>
                 </li>

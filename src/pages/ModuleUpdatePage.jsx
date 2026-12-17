@@ -34,9 +34,9 @@ export default function ModuleUpdatePage({
           targetSkill: 'Мақсатты дағды:',
           wasTitle: 'ОЖЖ 2024-2025 бағдарламасында болғаны',
           addTitle: 'Қосу ұсынылады',
-          baseHours: 'Модульдің базалық көлемі:',
-          addedHours: 'Қосымша сағат:',
-          totalHours: 'Жаңартылған көлем:',
+          baseHours: 'Базалық көлем',
+          addedHours: 'Қосымша сағат',
+          totalHours: 'Жаңартылған көлем',
           hoursUnit: 'сағ.',
           taskTitle: 'Оқу стендіндегі тексеру тапсырмасы',
           criteriaTitle: 'Бағалау критерийлері',
@@ -49,16 +49,16 @@ export default function ModuleUpdatePage({
           targetSkill: 'Целевой навык:',
           wasTitle: 'Было в РУП 2024-2025',
           addTitle: 'Рекомендуется добавить',
-          baseHours: 'Базовый объем модуля:',
-          addedHours: 'Рекомендуемое добавление:',
-          totalHours: 'Итоговый объем после обновления:',
+          baseHours: 'Базовый объем',
+          addedHours: 'Рекомендуемое добавление',
+          totalHours: 'Итоговый объем',
           hoursUnit: 'ч.',
           taskTitle: 'Проверочное задание на учебном стенде',
           criteriaTitle: 'Критерии оценки',
         };
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-5">
       <div className="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
           <label
@@ -88,37 +88,60 @@ export default function ModuleUpdatePage({
         <button
           type="button"
           onClick={() => window.print()}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium bg-[#1E3A5F] text-[#FFFFFF] hover:bg-[#162C49] rounded-[2px] cursor-pointer transition-colors self-start sm:self-auto"
+          className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium bg-[#1E3A5F] text-[#FFFFFF] hover:bg-[#162C49] rounded-[2px] cursor-pointer self-start sm:self-auto"
         >
           <IconPrinter size={15} stroke={1.5} />
           <span>{t.printBtn}</span>
         </button>
       </div>
 
-      <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-5 space-y-2">
-        <p className="text-xs text-[#5A6472]">{t.specialtyHeader}</p>
-        <div className="flex flex-wrap items-center gap-2.5">
-          <span className="font-mono text-sm font-semibold text-[#1E3A5F] bg-[#F4F5F7] border border-[#D9DDE3] px-2 py-0.5 rounded-[2px]">
-            {activeModule ? activeModule.code : '-'}
-          </span>
-          <h1 className="text-lg font-semibold text-[#1A222C]">
-            {activeModule ? activeModule.name : '-'}
-          </h1>
-        </div>
-        {activeSkill && (
-          <p className="text-xs text-[#5A6472]">
-            {t.targetSkill}{' '}
-            <span className="font-medium text-[#1A222C]">
-              {activeSkill.canonical_name}
+      <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] overflow-hidden">
+        <div className="p-6 space-y-2.5">
+          <p className="text-xs text-[#5A6472]">{t.specialtyHeader}</p>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <span className="font-mono text-sm font-semibold text-[#1E3A5F] bg-[#F4F5F7] border border-[#D9DDE3] px-2.5 py-0.5 rounded-[2px]">
+              {activeModule ? activeModule.code : '-'}
             </span>
-          </p>
-        )}
+            <h1 className="text-lg font-semibold text-[#1A222C]">
+              {activeModule ? activeModule.name : '-'}
+            </h1>
+          </div>
+          {activeSkill && (
+            <p className="text-xs text-[#5A6472]">
+              {t.targetSkill}{' '}
+              <span className="font-medium text-[#1A222C]">
+                {activeSkill.canonical_name}
+              </span>
+            </p>
+          )}
+        </div>
+
+        <div className="border-t border-[#D9DDE3] bg-[#F4F5F7] grid grid-cols-3 divide-x divide-[#D9DDE3]">
+          <div className="px-5 py-3 flex items-baseline justify-between gap-2">
+            <span className="text-xs text-[#5A6472]">{t.baseHours}</span>
+            <span className="font-mono text-sm font-semibold text-[#1A222C]">
+              {activeModule ? activeModule.hours : 0} {t.hoursUnit}
+            </span>
+          </div>
+          <div className="px-5 py-3 flex items-baseline justify-between gap-2">
+            <span className="text-xs text-[#5A6472]">{t.addedHours}</span>
+            <span className="font-mono text-sm font-semibold text-[#2B6E4E]">
+              +{activeProposal.added_hours} {t.hoursUnit}
+            </span>
+          </div>
+          <div className="px-5 py-3 flex items-baseline justify-between gap-2">
+            <span className="text-xs text-[#5A6472]">{t.totalHours}</span>
+            <span className="font-mono text-sm font-semibold text-[#1E3A5F]">
+              {updatedHours} {t.hoursUnit}
+            </span>
+          </div>
+        </div>
       </section>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-5 flex flex-col justify-between gap-4">
-          <div className="space-y-2">
-            <h2 className="text-sm font-semibold text-[#5A6472] uppercase tracking-wide">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2.5">
+            <h2 className="text-xs font-semibold text-[#5A6472] uppercase tracking-wide">
               {t.wasTitle}
             </h2>
             <p className="text-sm text-[#1A222C] leading-relaxed">
@@ -133,33 +156,25 @@ export default function ModuleUpdatePage({
           </div>
         </section>
 
-        <section className="bg-[#FFFFFF] border border-[#1E3A5F] rounded-[2px] p-5 flex flex-col justify-between gap-4">
-          <div className="space-y-2">
-            <h2 className="text-sm font-semibold text-[#1E3A5F] uppercase tracking-wide">
+        <section className="bg-[#FFFFFF] border border-[#1E3A5F] rounded-[2px] p-6 flex flex-col justify-between gap-4">
+          <div className="space-y-2.5">
+            <h2 className="text-xs font-semibold text-[#1E3A5F] uppercase tracking-wide">
               {t.addTitle}
             </h2>
             <p className="text-sm text-[#1A222C] leading-relaxed">
               {activeProposal.proposed_addition}
             </p>
           </div>
-          <div className="pt-3 border-t border-[#E6E9EE] space-y-1.5 text-xs">
-            <div className="flex items-center justify-between">
-              <span className="text-[#5A6472]">{t.addedHours}</span>
-              <span className="font-mono font-semibold text-[#2B6E4E]">
-                +{activeProposal.added_hours} {t.hoursUnit}
-              </span>
-            </div>
-            <div className="flex items-center justify-between">
-              <span className="text-[#5A6472]">{t.totalHours}</span>
-              <span className="font-mono font-semibold text-[#1E3A5F]">
-                {updatedHours} {t.hoursUnit}
-              </span>
-            </div>
+          <div className="pt-3 border-t border-[#E6E9EE] flex items-center justify-between text-xs">
+            <span className="text-[#5A6472]">{t.addedHours}</span>
+            <span className="font-mono font-semibold text-[#2B6E4E]">
+              +{activeProposal.added_hours} {t.hoursUnit}
+            </span>
           </div>
         </section>
       </div>
 
-      <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-5 space-y-4">
+      <section className="bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] p-6 space-y-4">
         <div className="flex items-center gap-2 border-b border-[#E6E9EE] pb-3">
           <IconClipboardCheck
             size={18}
@@ -175,16 +190,13 @@ export default function ModuleUpdatePage({
           {activeProposal.assessment_task}
         </p>
 
-        <div className="space-y-2">
+        <div className="space-y-2.5">
           <h3 className="text-xs font-semibold uppercase tracking-wide text-[#5A6472]">
             {t.criteriaTitle}
           </h3>
-          <ul className="space-y-1.5 text-sm text-[#1A222C]">
+          <ul className="divide-y divide-[#E6E9EE] border border-[#D9DDE3] rounded-[2px]">
             {criteriaLines.map((line, idx) => (
-              <li
-                key={idx}
-                className="px-3 py-2 bg-[#FFFFFF] border border-[#E6E9EE] rounded-[2px]"
-              >
+              <li key={idx} className="px-4 py-2.5 text-sm text-[#1A222C]">
                 {line}
               </li>
             ))}
