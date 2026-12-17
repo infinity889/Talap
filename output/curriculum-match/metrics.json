@@ -1,0 +1,476 @@
+{
+  "version": "ef49ab870c27522096c9f61742fc28a1a91515b76698be0d6838960bae5235e6",
+  "analysisKey": "6996989e22ef4238f6f7f064201055da4c39a22b07d04b30888bd4c92fed05a8",
+  "referenceStatus": "pending-human-review",
+  "referenceHash": "b48aa6e757740c7da4aa5b931d3b8e611e02e648544189db6b8d9221665c1a8d",
+  "predictionHash": "08af130dfa4539805a8ddfb68624d022b9c9999df909edb424cde9f0d3b3b261",
+  "timing": {
+    "main": {
+      "pairs": 123,
+      "seconds": 1421.235,
+      "averageSeconds": 11.555
+    },
+    "control": {
+      "pairs": 8,
+      "seconds": 77.149,
+      "averageSeconds": 9.644
+    }
+  },
+  "real": {
+    "all": {
+      "count": 4,
+      "classes": {
+        "covered": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "partial": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "gap": {
+          "actual": 4,
+          "predicted": 4,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "review": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 4,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 1,
+      "mismatches": []
+    },
+    "ru": {
+      "count": 3,
+      "classes": {
+        "covered": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "partial": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "gap": {
+          "actual": 3,
+          "predicted": 3,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "review": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 3,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 1,
+      "mismatches": []
+    },
+    "en": {
+      "count": 1,
+      "classes": {
+        "covered": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "partial": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "gap": {
+          "actual": 1,
+          "predicted": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "review": {
+          "actual": 0,
+          "predicted": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 1,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 1,
+      "mismatches": []
+    }
+  },
+  "synthetic": {
+    "all": {
+      "count": 8,
+      "classes": {
+        "covered": {
+          "actual": 2,
+          "predicted": 4,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        "partial": {
+          "actual": 2,
+          "predicted": 1,
+          "precision": 1,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "gap": {
+          "actual": 2,
+          "predicted": 3,
+          "precision": 0.6666666666666666,
+          "recall": 1,
+          "f1": 0.8
+        },
+        "review": {
+          "actual": 2,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 2,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 1,
+          "gap": 1,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 2,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 2,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 0.625,
+      "mismatches": [
+        {
+          "id": "example-3",
+          "expected": "partial",
+          "basis": "Снятие проверено, установка отсутствует.",
+          "origin": "synthetic",
+          "language": "ru",
+          "predicted": "gap"
+        },
+        {
+          "id": "example-7",
+          "expected": "review",
+          "basis": "Содержание карты не представлено.",
+          "origin": "synthetic",
+          "language": "ru",
+          "predicted": "covered"
+        },
+        {
+          "id": "example-8",
+          "expected": "review",
+          "basis": "Неясно, входит ли блокировка в тест.",
+          "origin": "synthetic",
+          "language": "en",
+          "predicted": "covered"
+        }
+      ]
+    },
+    "ru": {
+      "count": 4,
+      "classes": {
+        "covered": {
+          "actual": 1,
+          "predicted": 2,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        "partial": {
+          "actual": 1,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        },
+        "gap": {
+          "actual": 1,
+          "predicted": 2,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        "review": {
+          "actual": 1,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 1,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 1,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 1,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 1,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 0.5,
+      "mismatches": [
+        {
+          "id": "example-3",
+          "expected": "partial",
+          "basis": "Снятие проверено, установка отсутствует.",
+          "origin": "synthetic",
+          "language": "ru",
+          "predicted": "gap"
+        },
+        {
+          "id": "example-7",
+          "expected": "review",
+          "basis": "Содержание карты не представлено.",
+          "origin": "synthetic",
+          "language": "ru",
+          "predicted": "covered"
+        }
+      ]
+    },
+    "en": {
+      "count": 4,
+      "classes": {
+        "covered": {
+          "actual": 1,
+          "predicted": 2,
+          "precision": 0.5,
+          "recall": 1,
+          "f1": 0.6666666666666666
+        },
+        "partial": {
+          "actual": 1,
+          "predicted": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "gap": {
+          "actual": 1,
+          "predicted": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "review": {
+          "actual": 1,
+          "predicted": 0,
+          "precision": null,
+          "recall": 0,
+          "f1": 0
+        }
+      },
+      "matrix": {
+        "covered": {
+          "covered": 1,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "partial": {
+          "covered": 0,
+          "partial": 1,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        },
+        "gap": {
+          "covered": 0,
+          "partial": 0,
+          "gap": 1,
+          "review": 0,
+          "pending": 0
+        },
+        "review": {
+          "covered": 1,
+          "partial": 0,
+          "gap": 0,
+          "review": 0,
+          "pending": 0
+        }
+      },
+      "reviewShare": 0,
+      "pending": 0,
+      "accuracy": 0.75,
+      "mismatches": [
+        {
+          "id": "example-8",
+          "expected": "review",
+          "basis": "Неясно, входит ли блокировка в тест.",
+          "origin": "synthetic",
+          "language": "en",
+          "predicted": "covered"
+        }
+      ]
+    }
+  }
+}
