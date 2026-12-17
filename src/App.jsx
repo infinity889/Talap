@@ -1,5 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
-import { IconBook, IconPlus, IconX } from '@tabler/icons-react';
+import {
+  IconAlertTriangle,
+  IconBook,
+  IconCheck,
+  IconPlus,
+  IconX,
+} from '@tabler/icons-react';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import LegalModal from './components/LegalModal';
@@ -50,6 +56,7 @@ export default function App() {
     requirements: '',
   });
   const [submittingVacancy, setSubmittingVacancy] = useState(false);
+  const [notice, setNotice] = useState(null);
 
   useEffect(() => {
     let active = true;
@@ -103,15 +110,29 @@ export default function App() {
     if (!vacancyForm.company.trim() || !vacancyForm.title.trim()) return;
     setSubmittingVacancy(true);
 
-    const { record } = await createVacancyRecord({
-      company: vacancyForm.company,
-      title: vacancyForm.title,
-      source: vacancyForm.source,
-      url: vacancyForm.url,
-      requirements: vacancyForm.requirements,
-    });
+    const { record, isDuplicate } = await createVacancyRecord(
+      {
+        company: vacancyForm.company,
+        title: vacancyForm.title,
+        source: vacancyForm.source,
+        url: vacancyForm.url,
+        requirements: vacancyForm.requirements,
+      },
+      vacancies
+    );
 
     setVacancies((prev) => [record, ...prev]);
+    setNotice(
+      isDuplicate
+        ? {
+            type: 'duplicate',
+            text: 'Обнаружен дубль, в статистику не добавлено',
+          }
+        : {
+            type: 'success',
+            text: 'Вакансия добавлена, показатели на странице обновлены',
+          }
+    );
     setVacancyForm({
       company: '',
       title: '',
@@ -137,6 +158,33 @@ export default function App() {
       />
 
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 py-6">
+        {notice && (
+          <div
+            role="status"
+            className={`no-print mb-4 px-4 py-3 border rounded-[2px] flex items-center justify-between gap-3 text-sm ${
+              notice.type === 'duplicate'
+                ? 'bg-[#FEF7EC] border-[#E5C799] text-[#8A5300]'
+                : 'bg-[#EDF6F1] border-[#B7DEC9] text-[#2B6E4E]'
+            }`}
+          >
+            <div className="flex items-center gap-2">
+              {notice.type === 'duplicate' ? (
+                <IconAlertTriangle size={17} stroke={1.5} />
+              ) : (
+                <IconCheck size={17} stroke={1.5} />
+              )}
+              <span className="font-medium">{notice.text}</span>
+            </div>
+            <button
+              type="button"
+              onClick={() => setNotice(null)}
+              aria-label="Закрыть уведомление"
+              className="p-1 hover:bg-[#1A222C]/5 rounded-[2px] cursor-pointer"
+            >
+              <IconX size={15} stroke={1.5} />
+            </button>
+          </div>
+        )}
         {loading ? (
           <Skeleton rows={5} />
         ) : activePage === 'home' ? (

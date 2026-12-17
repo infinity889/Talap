@@ -80,7 +80,74 @@ export async function fetchPortalData() {
   }
 }
 
-export async function createVacancyRecord(payload) {
+function normalizeText(value) {
+  return (value || '').trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+function normalizeUrl(value) {
+  return (value || '').trim().toLowerCase().replace(/\/+$/, '');
+}
+
+function areTitlesSimilar(a, b) {
+  const normA = normalizeText(a);
+  const normB = normalizeText(b);
+  if (!normA || !normB) return false;
+  if (normA === normB || normA.includes(normB) || normB.includes(normA)) {
+    return true;
+  }
+  const tokensA = new Set(normA.split(' ').filter((w) => w.length > 2));
+  const tokensB = new Set(normB.split(' ').filter((w) => w.length > 2));
+  if (tokensA.size === 0 || tokensB.size === 0) return false;
+  let overlap = 0;
+  tokensA.forEach((t) => {
+    if (tokensB.has(t)) overlap += 1;
+  });
+  const minSize = Math.min(tokensA.size, tokensB.size);
+  return overlap / minSize >= 0.6;
+}
+
+export function findDuplicateVacancy(vacancies, { company, title, url }) {
+  const normCompany = normalizeText(company);
+  const normUrl = normalizeUrl(url);
+
+  for (const vac of vacancies) {
+    const existingCompany = normalizeText(vac.company_name);
+    const existingUrl = normalizeUrl(vac.url);
+
+    if (normUrl && existingUrl && normUrl === existingUrl) {
+      return vac.is_duplicate_of || vac.id;
+    }
+
+    if (
+      normCompany &&
+      existingCompany === normCompany &&
+      areTitlesSimilar(title, vac.title)
+    ) {
+      return vac.is_duplicate_of || vac.id;
+    }
+  }
+
+  return null;
+}
+
+export async function createVacancyRecord(payload, existingVacancies = []) {
+  let pool = existingVacancies;
+
+  if (isSupabaseConfigured && supabase) {
+    const { data: remoteRows, error: fetchError } = await supabase
+      .from('vacancies')
+      .select('id, company_name, title, url, is_duplicate_of');
+    if (!fetchError && Array.isArray(remoteRows) && remoteRows.length > 0) {
+      pool = remoteRows;
+    }
+  }
+
+  const duplicateOfId = findDuplicateVacancy(pool, {
+    company: payload.company,
+    title: payload.title,
+    url: payload.url,
+  });
+
   const cleanRecord = {
     id: Date.now(),
     company_name: payload.company.trim(),
@@ -88,7 +155,7 @@ export async function createVacancyRecord(payload) {
     source: payload.source.trim() || 'enbek.kz',
     url: payload.url.trim() || 'https://www.enbek.kz/',
     requirements_text: payload.requirements.trim(),
-    is_duplicate_of: null,
+    is_duplicate_of: duplicateOfId,
     is_demo: false,
   };
 
@@ -102,7 +169,7 @@ export async function createVacancyRecord(payload) {
           source: cleanRecord.source,
           url: cleanRecord.url,
           requirements_text: cleanRecord.requirements_text,
-          is_duplicate_of: null,
+          is_duplicate_of: duplicateOfId,
           is_demo: false,
         },
       ])
@@ -110,11 +177,19 @@ export async function createVacancyRecord(payload) {
       .single();
 
     if (!error && data) {
-      return { record: data, persistedToDb: true };
+      return {
+        record: data,
+        persistedToDb: true,
+        isDuplicate: Boolean(duplicateOfId),
+      };
     }
   }
 
-  return { record: cleanRecord, persistedToDb: false };
+  return {
+    record: cleanRecord,
+    persistedToDb: false,
+    isDuplicate: Boolean(duplicateOfId),
+  };
 }
 
 function matchesSkillTerms(text, skill) {
