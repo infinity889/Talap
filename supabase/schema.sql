@@ -1,36 +1,55 @@
-create table if not exists vacancies (
-  id uuid primary key default gen_random_uuid(),
-  company text not null,
-  title text not null,
-  source text not null,
-  url text not null unique,
-  region text not null default 'Атырауская область',
-  requirements text not null default '',
-  skills text[] not null default '{}',
-  created_at timestamptz not null default now()
+CREATE TABLE IF NOT EXISTS modules (
+  id serial PRIMARY KEY,
+  code text NOT NULL UNIQUE,
+  name text NOT NULL,
+  hours integer NOT NULL DEFAULT 0,
+  learning_outcomes text NOT NULL DEFAULT '',
+  year_label text NOT NULL DEFAULT '2024-2025'
 );
 
-create table if not exists curriculum_modules (
-  id uuid primary key default gen_random_uuid(),
-  code text not null unique,
-  title_ru text not null,
-  title_kk text not null,
-  specialty_code text not null default '07140900',
-  specialty_name text not null default 'Автоматизация и управление (КИПиА)',
-  rup_year text not null default '2024-2025',
-  hours_total integer not null default 0,
-  covered_skills text[] not null default '{}',
-  status text not null default 'active',
-  updated_at timestamptz not null default now()
+CREATE TABLE IF NOT EXISTS vacancies (
+  id serial PRIMARY KEY,
+  company_name text NOT NULL,
+  title text NOT NULL,
+  source text NOT NULL,
+  url text NOT NULL,
+  requirements_text text NOT NULL DEFAULT '',
+  is_duplicate_of integer REFERENCES vacancies(id) ON DELETE SET NULL,
+  is_demo boolean NOT NULL DEFAULT false,
+  created_at timestamptz NOT NULL DEFAULT now()
 );
 
-create table if not exists module_update_proposals (
-  id uuid primary key default gen_random_uuid(),
-  module_code text not null references curriculum_modules(code) on delete cascade,
-  skill_name text not null,
-  deficit_rate integer not null default 0,
-  proposed_hours integer not null default 12,
-  proposal_text text not null,
-  status text not null default 'draft',
-  created_at timestamptz not null default now()
+CREATE TABLE IF NOT EXISTS mentor_reviews (
+  id serial PRIMARY KEY,
+  company_name text NOT NULL,
+  student_role text NOT NULL,
+  review_text text NOT NULL,
+  is_demo boolean NOT NULL DEFAULT true
+);
+
+CREATE TABLE IF NOT EXISTS skills (
+  id serial PRIMARY KEY,
+  canonical_name text NOT NULL UNIQUE,
+  synonyms_list text[] NOT NULL DEFAULT '{}',
+  covered_module_id integer REFERENCES modules(id) ON DELETE SET NULL,
+  coverage_status text NOT NULL CHECK (coverage_status IN ('missing', 'partial', 'covered'))
+);
+
+CREATE TABLE IF NOT EXISTS skill_evidence (
+  id serial PRIMARY KEY,
+  skill_id integer NOT NULL REFERENCES skills(id) ON DELETE CASCADE,
+  source_type text NOT NULL CHECK (source_type IN ('vacancy', 'mentor_review')),
+  source_id integer NOT NULL,
+  excerpt text NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS module_proposals (
+  id serial PRIMARY KEY,
+  skill_id integer NOT NULL REFERENCES skills(id) ON DELETE CASCADE,
+  module_id integer NOT NULL REFERENCES modules(id) ON DELETE CASCADE,
+  current_state text NOT NULL,
+  proposed_addition text NOT NULL,
+  added_hours integer NOT NULL DEFAULT 0,
+  assessment_task text NOT NULL,
+  evaluation_criteria text NOT NULL
 );
