@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "publisher": {
+    "employer_id": "emp-sba",
+    "name": "ЧУ «Samruk Business Academy»",
+    "aliases": []
+  },
+  "vacancy": {
+    "id": "vac-021",
+    "origin": "published",
+    "employer_id": "emp-sba",
+    "employer": "ЧУ «Samruk Business Academy»",
+    "title": "Старший сменный инженер",
+    "region": "Атырауская область",
+    "location": "Атырау",
+    "sourceUrl": "https://qsamruk.kz/vacancy/95374",
+    "publishedOn": "2026-03-19",
+    "capturedOn": "2026-12-17",
+    "status": "suspended",
+    "relevance": "Проверка логики контроллера упаковочного оборудования. Нефтегазовый профиль предприятия не подтверждён.",
+    "text": "При этом регулярно требуется диагностика на уровне проверки логики ПЛК.",
+    "fragments": [
+      {
+        "id": "frag-vac-021",
+        "quote": "При этом регулярно требуется диагностика на уровне проверки логики ПЛК.",
+        "start": 0,
+        "end": 71
+      }
+    ]
+  },
+  "provenance": {
+    "sourceId": "vac-021",
+    "sourceStatus": "Вакансия приостановлена",
+    "publisherRole": "unknown",
+    "verifiedEmployerId": null,
+    "sectorVerified": false,
+    "checkedOn": "2026-12-17",
+    "basis": "В карточке указано ЧУ «Samruk Business Academy». Конечный наниматель не назван."
+  },
+  "duplicateCheck": {
+    "comparedWith": "data/atyrau/vacancies.json",
+    "count": 20,
+    "checkedOn": "2026-12-17",
+    "decision": "no-match",
+    "basis": "Сверены номер и адрес, организация, должность, место работы, описание оборудования и текст требования. Совпадений, достаточных для объединения, нет."
+  }
+}

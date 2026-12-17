@@ -1,0 +1,137 @@
+[
+  {
+    "sourceId": "vac-002",
+    "publisherRole": "agency",
+    "verifiedEmployerId": null,
+    "sectorVerified": true,
+    "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+    "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-003",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-umg",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-004",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-umg",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/12709",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-005",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-umg",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-006",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-gpc",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/99734",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-007",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-kpi",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/1827",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-008",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-emg",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/946",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-009",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-kus",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-015",
+    "publisherRole": "agency",
+    "verifiedEmployerId": null,
+    "sectorVerified": true,
+    "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+    "sourceUrl": "https://www.bolashak.com/vacancies/6541?lang=en",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-016",
+    "publisherRole": "agency",
+    "verifiedEmployerId": null,
+    "sectorVerified": true,
+    "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+    "sourceUrl": "https://www.bolashak.com/vacancies/6907?lang=en",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-017",
+    "publisherRole": "agency",
+    "verifiedEmployerId": null,
+    "sectorVerified": true,
+    "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+    "sourceUrl": "https://www.bolashak.com/vacancies/8213?lang=en",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-018",
+    "publisherRole": "agency",
+    "verifiedEmployerId": null,
+    "sectorVerified": true,
+    "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+    "sourceUrl": "https://www.bolashak.com/vacancies/7781",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-019",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-kpi",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/4901",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-020",
+    "publisherRole": "direct",
+    "verifiedEmployerId": "emp-emg",
+    "sectorVerified": true,
+    "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+    "sourceUrl": "https://qsamruk.kz/vacancy/9072",
+    "checkedOn": "2026-12-17"
+  },
+  {
+    "sourceId": "vac-021",
+    "sourceStatus": "Вакансия приостановлена",
+    "publisherRole": "unknown",
+    "verifiedEmployerId": null,
+    "sectorVerified": false,
+    "checkedOn": "2026-12-17",
+    "basis": "В карточке указано ЧУ «Samruk Business Academy». Конечный наниматель не назван."
+  }
+]
