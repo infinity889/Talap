@@ -1,0 +1,321 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  /* Acadence + Ronas IT + Talap Visual System */
+  --surface-canvas: #f5f7fb;
+  --surface-sidebar: #ffffff;
+  --surface-card: #ffffff;
+  --surface-subtle: #eff3fa;
+  --surface-featured: #dcebff;
+  --surface-featured-end: #eef5ff;
+  --surface-sky: #dff2ff;
+  --surface-dark-card: #0d162c;
+  --surface-elevated: #ffffff;
+  --border-subtle: #eaeff7;
+  --border-strong: #d3ddec;
+  --text-primary: #0b1836;
+  --text-secondary: #43526e;
+  --text-muted: #596985;
+  --accent: #165dff;
+  --accent-hover: #0e4ad9;
+  --accent-soft: #e6efff;
+  --accent-foreground: #ffffff;
+  --ink-pill: #0d162c;
+  --ink-pill-foreground: #ffffff;
+  --mark-bg: #fef08a;
+  --mark-text: #0b1836;
+  --hatch-track-bg: #eef2f8;
+  --hatch-track-stripe: rgba(11, 24, 54, 0.1);
+  --hatch-active-a: #165dff;
+  --hatch-active-b: #4e86ff;
+  --status-covered-bg: #e7f7ee;
+  --status-covered-text: #136c3b;
+  --status-covered-dot: #18a957;
+  --status-partial-bg: #fff5df;
+  --status-partial-text: #9c4b0b;
+  --status-partial-dot: #e69516;
+  --status-gap-bg: #ffecee;
+  --status-gap-text: #b4232c;
+  --status-gap-dot: #e53945;
+  --status-archive-bg: #eef2f8;
+  --status-archive-text: #4a5974;
+  --status-agency-bg: #e4f1ff;
+  --status-agency-text: #0e54a8;
+  --status-example-bg: #f1ecff;
+  --status-example-text: #5b21b6;
+  --shadow-card: 0 2px 10px -2px rgba(11, 24, 54, 0.045), 0 1px 2px rgba(11, 24, 54, 0.03);
+  --shadow-active-nav: 0 8px 20px -6px rgba(22, 93, 255, 0.48);
+  --shadow-dialog: 0 28px 60px -12px rgba(11, 24, 54, 0.22);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+}
+
+:root.dark,
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  --surface-canvas: #090f1d;
+  --surface-sidebar: #0e1629;
+  --surface-card: #121c33;
+  --surface-subtle: #192643;
+  --surface-featured: #16274d;
+  --surface-featured-end: #132140;
+  --surface-sky: #16294f;
+  --surface-dark-card: #060a14;
+  --surface-elevated: #14203b;
+  --border-subtle: #202f50;
+  --border-strong: #314570;
+  --text-primary: #f2f6ff;
+  --text-secondary: #aab9d6;
+  --text-muted: #7c8fb3;
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --accent-foreground: #ffffff;
+  --ink-pill: #3b82f6;
+  --ink-pill-foreground: #ffffff;
+  --mark-bg: rgba(245, 158, 11, 0.28);
+  --mark-text: #fef3c7;
+  --hatch-track-bg: #182542;
+  --hatch-track-stripe: rgba(242, 246, 255, 0.11);
+  --hatch-active-a: #3b82f6;
+  --hatch-active-b: #6fa3ff;
+  --status-covered-bg: rgba(24, 169, 87, 0.15);
+  --status-covered-text: #86efac;
+  --status-covered-dot: #4ade80;
+  --status-partial-bg: rgba(230, 149, 22, 0.17);
+  --status-partial-text: #fcd34d;
+  --status-partial-dot: #fbbf24;
+  --status-gap-bg: rgba(229, 57, 69, 0.17);
+  --status-gap-text: #fca5a5;
+  --status-gap-dot: #f87171;
+  --status-archive-bg: #1a2745;
+  --status-archive-text: #b7c6e3;
+  --status-agency-bg: rgba(56, 189, 248, 0.15);
+  --status-agency-text: #7dd3fc;
+  --status-example-bg: rgba(167, 139, 250, 0.16);
+  --status-example-text: #d8b4fe;
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-active-nav: 0 8px 20px -6px rgba(59, 130, 246, 0.5);
+  --shadow-dialog: 0 28px 60px -12px rgba(0, 0, 0, 0.65);
+}
+
+@layer base {
+  html {
+    font-family:
+      'Onest',
+      -apple-system,
+      BlinkMacSystemFont,
+      'Segoe UI',
+      sans-serif;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    caret-color: var(--accent);
+    scrollbar-color: var(--border-strong) transparent;
+    scrollbar-width: thin;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--text-primary);
+  }
+
+  code,
+  pre,
+  .font-mono-data {
+    font-family:
+      'IBM Plex Mono',
+      'Cascadia Mono',
+      'Consolas',
+      ui-monospace,
+      monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* Signature Ronas IT hatched progress track */
+.talap-hatched-track {
+  background-color: var(--hatch-track-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 5px,
+    var(--hatch-track-stripe) 5px,
+    var(--hatch-track-stripe) 7px
+  );
+}
+
+/* Signature Acadence diagonal-striped active chart bar */
+.talap-hatched-bar-active {
+  background-color: var(--hatch-active-a);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--hatch-active-a),
+    var(--hatch-active-a) 5px,
+    var(--hatch-active-b) 5px,
+    var(--hatch-active-b) 9px
+  );
+}
+
+/* Acadence soft sky-blue bento hero surface */
+.talap-hero-surface {
+  background: linear-gradient(155deg, var(--surface-featured) 0%, var(--surface-featured-end) 100%);
+}
+
+/* Responsive data table with sticky header and container-query stacked mobile view */
+.talap-table-region {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.talap-responsive-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.talap-responsive-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background-color: var(--surface-card);
+}
+
+@container (width < 640px) {
+  .talap-responsive-table,
+  .talap-responsive-table thead,
+  .talap-responsive-table tbody,
+  .talap-responsive-table tr,
+  .talap-responsive-table th,
+  .talap-responsive-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .talap-responsive-table thead {
+    display: none;
+  }
+
+  .talap-responsive-table tbody tr {
+    margin-block-end: 0.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.875rem 0.75rem;
+    background-color: var(--surface-card);
+  }
+
+  .talap-responsive-table tbody th {
+    padding: 0 0 0.5rem 0;
+  }
+
+  .talap-responsive-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.3rem 0;
+    border: none;
+  }
+
+  .talap-responsive-table tbody td::before {
+    content: attr(data-label);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    flex-shrink: 0;
+  }
+}
+
+.talap-dialog-surface {
+  overscroll-behavior: contain;
+  box-shadow: var(--shadow-dialog);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  :root,
+  :root.dark {
+    color-scheme: light !important;
+    --surface-canvas: #ffffff !important;
+    --surface-sidebar: #ffffff !important;
+    --surface-card: #ffffff !important;
+    --surface-subtle: #f4f7fc !important;
+    --surface-featured: #eef5ff !important;
+    --surface-dark-card: #0d162c !important;
+    --text-primary: #0b1836 !important;
+    --text-secondary: #334155 !important;
+    --text-muted: #55637a !important;
+    --border-subtle: #cbd5e1 !important;
+    --mark-bg: #fef08a !important;
+    --mark-text: #0b1836 !important;
+    --shadow-card: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0b1836 !important;
+  }
+
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    break-inside: avoid;
+  }
+}
