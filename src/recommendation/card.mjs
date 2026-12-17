@@ -1,9 +1,17 @@
-import {proof} from './proof.mjs'
+import {proof,reviewsFor} from './proof.mjs'
 import {target} from './target.mjs'
 import {exercise} from './material.mjs'
 
 export function card(ctx,conceptId,{materials,keys},{moduleId,mode='automatic'}={}){
   const skill=ctx.concepts.get(conceptId)
+  if(!skill && mode==='inspection'){
+    const item=ctx.program.byConcept.find(p=>!p.market && p.conceptId===conceptId)
+    if(item) return {conceptId,label:item.label,coverage:item.status,mode:'example',rank:null,
+      status:'review',reason:'Только педагогические основания. Рыночный спрос не установлен.',
+      place:target(ctx,{...item,coverage:item.status}),
+      evidence:{quotes:[],reviews:reviewsFor(ctx,conceptId),
+        counts:{publications:0,groups:0,publishers:0,verifiedEmployers:0,activeEmployers:0}}}
+  }
   if(!skill) throw Error('Неизвестный навык '+conceptId)
   const evidence=proof(ctx,conceptId)
   const place=target(ctx,skill,moduleId)

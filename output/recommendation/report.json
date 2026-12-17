@@ -1,0 +1,1405 @@
+{
+  "meta": {
+    "profile": {
+      "region": "Атырауская область",
+      "industry": "Нефтегазовая промышленность",
+      "specialtyCode": "07140100",
+      "qualificationCode": "4S07140102"
+    },
+    "analysisKey": "6996989e22ef4238f6f7f064201055da4c39a22b07d04b30888bd4c92fed05a8",
+    "factsKey": "f59d7e9379699fe7ff7e4e00fcbcdbeb0da75fdb5194b2aa9d513f0aa56ae84a",
+    "capturedOn": "2026-12-17",
+    "pending": [],
+    "complete": true,
+    "demandKey": "1bd019ad16f0175bbaccac8e64e1d69a0fd3a740fd321b022a3cc6934ba65414",
+    "curriculumKey": "5454c5b9daf003d12f26ca75645f2a89b89ec26d854577996596bb3e83123db0",
+    "resultKey": "f7b1927588205ee92a8b15585b26d879ef119336abd5d705733dca3b469497c2",
+    "analysisSchema": "talap-analysis-1",
+    "schemaVersion": "talap-recommendation-1",
+    "rulesVersion": "1.0.0",
+    "basisKey": "a4bef685b53b5dc037267ba7bbba85978ca7c1a64811b43b159b6bd8fdba0657",
+    "sources": {
+      "publications": 21,
+      "groups": 21,
+      "publishers": 13,
+      "direct": 5,
+      "byStatus": {
+        "active": 5,
+        "archived": 15,
+        "suspended": 1
+      }
+    },
+    "modules": 3,
+    "reviews": 3,
+    "comparisons": 123,
+    "concepts": 40,
+    "defenseKey": "be59a4c1f2fa691a4271f999b5cf3152a4dec37fa1768241b5981af7dd042151",
+    "recommendationKey": "3ec7591e692901135aced4f28c9d35e66507730f89822593a4b7a2e882bf36f7"
+  },
+  "selection": {
+    "status": "selected",
+    "conceptId": "adjust/instrument",
+    "rank": 2,
+    "considered": [
+      {
+        "conceptId": "verify/automation",
+        "label": "Проверка средств автоматики",
+        "rank": 1,
+        "counts": {
+          "publications": 2,
+          "groups": 2,
+          "publishers": 2,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "review",
+        "holds": [
+          "Нужна проверка методиста"
+        ],
+        "reasons": [
+          "Нужна проверка методиста"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "adjust/instrument",
+        "label": "Регулировка приборов",
+        "rank": 2,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [],
+        "reasons": [],
+        "eligible": true
+      },
+      {
+        "conceptId": "adjust/regulator",
+        "label": "Регулировка регуляторов",
+        "rank": 3,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "assemble/connection-circuit",
+        "label": "Монтаж схем соединений",
+        "rank": 4,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calculate/absolute-error",
+        "label": "Расчёт абсолютной погрешности",
+        "rank": 5,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "covered",
+        "holds": [
+          "Покрыто программой"
+        ],
+        "reasons": [
+          "Действие уже проверяется"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calculate/relative-error",
+        "label": "Расчёт относительной погрешности",
+        "rank": 6,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "covered",
+        "holds": [
+          "Покрыто программой"
+        ],
+        "reasons": [
+          "Действие уже проверяется"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calibrate/equipment",
+        "label": "Калибровка оборудования",
+        "rank": 7,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calibrate/measuring-device",
+        "label": "Калибровка средств измерений",
+        "rank": 8,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "configure/automation",
+        "label": "Настройка средств автоматики",
+        "rank": 9,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "review",
+        "holds": [
+          "Нужна проверка методиста"
+        ],
+        "reasons": [
+          "Нужна проверка методиста"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "deploy/automation",
+        "label": "Внедрение средств автоматики",
+        "rank": 10,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "deploy/process-control",
+        "label": "Внедрение АСУ ТП",
+        "rank": 11,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "deploy/project",
+        "label": "Внедрение проекта",
+        "rank": 12,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "develop/project",
+        "label": "Разработка проекта",
+        "rank": 13,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "draft/connection-circuit",
+        "label": "Составление схем соединений",
+        "rank": 14,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "install/measuring-device",
+        "label": "Монтаж средств измерений",
+        "rank": 15,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "monitor/process-control",
+        "label": "Мониторинг АСУ ТП",
+        "rank": 16,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "repair/instrumentation",
+        "label": "Ремонт КИПиА",
+        "rank": 17,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "service/automation",
+        "label": "Обслуживание средств автоматики",
+        "rank": 18,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "review",
+        "holds": [
+          "Нужна проверка методиста"
+        ],
+        "reasons": [
+          "Нужна проверка методиста"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "use/communicator",
+        "label": "Применение коммуникатора",
+        "rank": 19,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 1,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/plc",
+        "label": "Диагностика ПЛК",
+        "rank": 20,
+        "counts": {
+          "publications": 2,
+          "groups": 2,
+          "publishers": 2,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calibrate/automation",
+        "label": "Калибровка средств автоматики",
+        "rank": 21,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "calibrate/digital-positioner",
+        "label": "Калибровка цифровых позиционеров",
+        "rank": 22,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "commission/instrumentation",
+        "label": "Наладка КИПиА",
+        "rank": 23,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "review",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нужна проверка методиста"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нужна проверка методиста"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "configure/digital-positioner",
+        "label": "Настройка цифровых позиционеров",
+        "rank": 24,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "configure/plc",
+        "label": "Настройка ПЛК",
+        "rank": 25,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/digital-positioner",
+        "label": "Диагностика цифровых позиционеров",
+        "rank": 26,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/instrumentation",
+        "label": "Диагностика КИПиА",
+        "rank": 27,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/process-control",
+        "label": "Диагностика АСУ ТП",
+        "rank": 28,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/scada",
+        "label": "Диагностика SCADA",
+        "rank": 29,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "review",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нужна проверка методиста"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нужна проверка методиста"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "install/instrumentation",
+        "label": "Монтаж КИПиА",
+        "rank": 30,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "operate/analysers",
+        "label": "Эксплуатация анализаторов",
+        "rank": 31,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "program/plc",
+        "label": "Программирование ПЛК",
+        "rank": 32,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "remove/instrumentation",
+        "label": "Демонтаж КИПиА",
+        "rank": 33,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "repair/automation",
+        "label": "Ремонт средств автоматики",
+        "rank": 34,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "service/instrumentation",
+        "label": "Обслуживание КИПиА",
+        "rank": 35,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "service/plc",
+        "label": "Обслуживание ПЛК",
+        "rank": 36,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "service/process-control",
+        "label": "Обслуживание АСУ ТП",
+        "rank": 37,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "service/scada",
+        "label": "Обслуживание SCADA",
+        "rank": 38,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "upgrade/plc",
+        "label": "Модернизация ПЛК",
+        "rank": 39,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "reasons": [
+          "Нет подтверждённого прямого нанимателя"
+        ],
+        "eligible": false
+      },
+      {
+        "conceptId": "diagnose/plc-logic",
+        "label": "Диагностика логики ПЛК",
+        "rank": null,
+        "counts": {
+          "publications": 1,
+          "groups": 1,
+          "publishers": 1,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "coverage": "gap",
+        "holds": [
+          "Нет активных или архивных оснований",
+          "Нет подтверждённого прямого нанимателя",
+          "Нет обоснованного модуля"
+        ],
+        "reasons": [
+          "Нет активной или архивной вакансии",
+          "Нет подтверждённого прямого нанимателя",
+          "Целевой модуль не определён"
+        ],
+        "eligible": false
+      }
+    ],
+    "reason": "Первый допустимый навык по рейтингу спроса"
+  },
+  "card": {
+    "conceptId": "adjust/instrument",
+    "label": "Регулировка приборов",
+    "mode": "automatic",
+    "rank": 2,
+    "coverage": "gap",
+    "holds": [],
+    "evidence": {
+      "conceptId": "adjust/instrument",
+      "label": "Регулировка приборов",
+      "publications": [
+        "vac-004"
+      ],
+      "evidenceIds": [
+        "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2"
+      ],
+      "groups": [
+        "vac-004"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-004"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-004"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 2,
+      "note": "Прямые подтверждения только в архиве",
+      "quotes": [
+        {
+          "evidenceId": "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2",
+          "sourceType": "vacancy",
+          "sourceId": "vac-004",
+          "fragmentId": "frag-vac-004",
+          "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+          "start": 0,
+          "end": 194,
+          "language": "ru",
+          "kind": "action",
+          "action": "корректировка",
+          "object": "показаний приборов",
+          "qualifiers": [],
+          "originals": [
+            {
+              "a": "корректировка",
+              "o": "показаний приборов"
+            }
+          ],
+          "conceptId": "adjust/instrument",
+          "canonicalLabel": "Регулировка приборов",
+          "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+          "origin": "published",
+          "sourceUrl": "https://qsamruk.kz/vacancy/12709",
+          "capturedOn": "2026-12-17",
+          "publishedOn": "2022-02-16",
+          "primaryId": "vac-004",
+          "employer_id": "emp-umg",
+          "status": "archived",
+          "publisherRole": "direct",
+          "verifiedEmployerId": "emp-umg",
+          "sectorVerified": true,
+          "decision": "accepted",
+          "reason": null,
+          "reviewKey": "caa5694f6b9c17a28c3846f2600c9cceb49a0b456afa2db972f4e0eaf91368ab",
+          "extractionKey": "dfe3b64867383710780d440331e5894e464cb73431a014777964f3791f9f1fa8",
+          "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+          "checkedOn": "2026-12-17",
+          "exclusion": null,
+          "employer": "Филиал «Управление магистральных газопроводов «Атырау»",
+          "title": "Приборист участка КИПиА ОПП \"Тайман\" филиала УМГ \"Атырау\""
+        }
+      ],
+      "reviews": [],
+      "historicalOnly": true
+    },
+    "place": {
+      "status": "selected",
+      "moduleId": "module-1",
+      "options": [
+        {
+          "moduleId": "module-1",
+          "basis": [
+            {
+              "outcomeId": "outcome-1",
+              "pairId": "081696d9104c36fa931b8f9e7700253f92b0568fbd6fb9ab4f30fdfc48eae9c6",
+              "reason": "Общий объект в результате обучения — Рассчитать абсолютную и относительную погрешности прибора по результатам поверки."
+            }
+          ]
+        }
+      ],
+      "before": [
+        {
+          "moduleId": "module-1",
+          "title": "Измерения в системах автоматизации",
+          "origin": "example",
+          "outcome": {
+            "id": "outcome-1",
+            "text": "Рассчитать абсолютную и относительную погрешности прибора по результатам поверки.",
+            "action": "Рассчитать",
+            "object": "Погрешность измерения",
+            "criterion": "Для каждой контрольной точки указаны обе погрешности, результаты совпадают с эталонным расчётом."
+          },
+          "pairId": "081696d9104c36fa931b8f9e7700253f92b0568fbd6fb9ab4f30fdfc48eae9c6",
+          "status": "gap",
+          "reason": "Требуется «Регулировка приборов». Проверяется «Рассчитать абсолютную и относительную погрешности прибора по результатам поверки.». Объект совпадает, требуемая операция не проверяется.",
+          "demonstrated": null,
+          "checkedBy": null,
+          "missing": "Регулировка приборов"
+        }
+      ],
+      "retained": [],
+      "reason": "Единственное обоснованное место изменения"
+    },
+    "limitation": "Подтверждено только в архиве",
+    "status": "ready",
+    "materialId": "correction",
+    "version": 1,
+    "variant": "offset",
+    "evidenceId": "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2",
+    "excerpt": "Корректировка показаний приборов в рабочих условиях",
+    "addition": {
+      "outcome": "Скорректировать показания прибора на учебном имитаторе при постоянном смещении и повторить измерения в трёх точках.",
+      "criterion": "Поправка компенсирует смещение, знак объяснён. После коррекции абсолютное отклонение в каждой из трёх точек не превышает 0,1 условной единицы."
+    },
+    "student": {
+      "goal": "Скорректировать показания прибора на учебном имитаторе при постоянном смещении и повторить измерения в трёх точках.",
+      "equipment": [
+        "Имитатор прибора с вводом добавочной поправки",
+        "Таблица контрольных точек"
+      ],
+      "initial": "Эталоны 10, 20 и 30 условных единиц. Допуск ±0,1 включительно.",
+      "steps": [
+        "Запишите показания в каждой точке до коррекции.",
+        "Определите смещение и объясните знак выбранной поправки. Введите её в имитатор.",
+        "Повторите измерения, вычислите остаточные погрешности и сопоставьте с допуском."
+      ],
+      "deliverable": "Таблица «эталон — до — после — остаточная погрешность» и обоснование поправки.",
+      "criterion": "Поправка компенсирует смещение, знак объяснён. После коррекции абсолютное отклонение в каждой из трёх точек не превышает 0,1 условной единицы.",
+      "pass": "Зачёт требует выполнения всех шагов и соблюдения критерия."
+    },
+    "origin": "Учебное предложение. Параметры и оснащение заданы для упражнения.",
+    "reason": "Единственное обоснованное место изменения"
+  },
+  "manual": null,
+  "defense": {
+    "conceptId": "diagnose/plc",
+    "status": "insufficient",
+    "reason": "Для защиты нужны минимум два разных подтверждённых прямых нанимателя. Условие не выполнено.",
+    "card": {
+      "conceptId": "diagnose/plc",
+      "label": "Диагностика ПЛК",
+      "mode": "example",
+      "rank": 20,
+      "coverage": "gap",
+      "holds": [
+        "Нет подтверждённого прямого нанимателя"
+      ],
+      "evidence": {
+        "conceptId": "diagnose/plc",
+        "label": "Диагностика ПЛК",
+        "publications": [
+          "vac-001",
+          "vac-002"
+        ],
+        "evidenceIds": [
+          "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d",
+          "c0701f5cb93e703e1ee3cec10d7c2b90c26e149bd4adc09a67bd95d17a414bb9"
+        ],
+        "groups": [
+          "vac-001",
+          "vac-002"
+        ],
+        "publishers": [
+          "emp-bol",
+          "emp-iq"
+        ],
+        "verifiedEmployers": [],
+        "verifiedByStatus": {
+          "active": [],
+          "archived": []
+        },
+        "byStatus": {
+          "active": [],
+          "archived": [
+            "vac-001",
+            "vac-002"
+          ],
+          "suspended": []
+        },
+        "byRole": {
+          "direct": [],
+          "agency": [
+            "emp-bol"
+          ],
+          "unknown": [
+            "emp-iq"
+          ]
+        },
+        "activeEmployers": [],
+        "eligibleGroups": [
+          "vac-001",
+          "vac-002"
+        ],
+        "counts": {
+          "publications": 2,
+          "groups": 2,
+          "publishers": 2,
+          "verifiedEmployers": 0,
+          "activeEmployers": 0
+        },
+        "score": [
+          0,
+          0,
+          2
+        ],
+        "rank": 20,
+        "note": "Прямых нанимателей не подтверждено",
+        "quotes": [
+          {
+            "evidenceId": "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d",
+            "sourceType": "vacancy",
+            "sourceId": "vac-001",
+            "fragmentId": "frag-vac-001",
+            "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+            "start": 0,
+            "end": 119,
+            "language": "mixed",
+            "kind": "action",
+            "action": "диагностировать",
+            "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+            "qualifiers": [],
+            "originals": [
+              {
+                "a": "диагностировать",
+                "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+              }
+            ],
+            "conceptId": "diagnose/plc",
+            "canonicalLabel": "Диагностика ПЛК",
+            "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+            "origin": "published",
+            "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+            "capturedOn": "2026-12-17",
+            "publishedOn": "2026-08-18",
+            "primaryId": "vac-001",
+            "employer_id": "emp-iq",
+            "status": "archived",
+            "publisherRole": "unknown",
+            "verifiedEmployerId": null,
+            "sectorVerified": false,
+            "decision": "accepted",
+            "reason": null,
+            "reviewKey": "5a1a432e0ceb07079d55b656bc74f8688abd985f0cc2a9ef855b252fc84eab29",
+            "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+            "basis": null,
+            "checkedOn": null,
+            "exclusion": "Нет однозначного подтверждения роли",
+            "employer": "iQ-SOLUTIONS",
+            "title": "Инженер КИПиА"
+          },
+          {
+            "evidenceId": "c0701f5cb93e703e1ee3cec10d7c2b90c26e149bd4adc09a67bd95d17a414bb9",
+            "sourceType": "vacancy",
+            "sourceId": "vac-002",
+            "fragmentId": "frag-vac-002",
+            "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+            "start": 0,
+            "end": 100,
+            "language": "en",
+            "kind": "action",
+            "action": "troubleshoot",
+            "object": "Rockwell Automation Allen-Bradley",
+            "qualifiers": [],
+            "originals": [
+              {
+                "a": "troubleshoot",
+                "o": "Rockwell Automation Allen-Bradley"
+              },
+              {
+                "a": "troubleshoot",
+                "o": "Siemens"
+              },
+              {
+                "a": "troubleshoot",
+                "o": "HIMA"
+              }
+            ],
+            "conceptId": "diagnose/plc",
+            "canonicalLabel": "Диагностика ПЛК",
+            "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+            "origin": "published",
+            "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+            "capturedOn": "2026-12-17",
+            "publishedOn": null,
+            "primaryId": "vac-002",
+            "employer_id": "emp-bol",
+            "status": "archived",
+            "publisherRole": "agency",
+            "verifiedEmployerId": null,
+            "sectorVerified": true,
+            "decision": "accepted",
+            "reason": null,
+            "reviewKey": "8268115a763d8c820bf79b67d54c1301489b5c5972cbfbfd1e16b204904f981d",
+            "extractionKey": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+            "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+            "checkedOn": "2026-12-17",
+            "exclusion": "Подбор через посредника",
+            "employer": "Bolashak",
+            "title": "Automation PLC Engineer"
+          }
+        ],
+        "reviews": [
+          {
+            "evidenceId": "b671b84c543772c64d5616eb82362213bf7211cc19b19d6c989e304c3a36d4eb",
+            "sourceType": "review",
+            "sourceId": "review-2",
+            "fragmentId": "frag-review-2",
+            "quote": "При разборе отказа на стенде обоснуйте результат диагностики ПЛК показаниями входов.",
+            "start": 0,
+            "end": 84,
+            "language": "ru",
+            "kind": "action",
+            "action": "обоснуйте",
+            "object": "результат диагностики ПЛК",
+            "qualifiers": [],
+            "originals": [
+              {
+                "a": "обоснуйте",
+                "o": "результат диагностики ПЛК"
+              }
+            ],
+            "conceptId": "explain/plc",
+            "canonicalLabel": "Объяснение ПЛК",
+            "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+            "origin": "example",
+            "sourceUrl": null,
+            "capturedOn": null,
+            "publishedOn": null,
+            "primaryId": null,
+            "employer_id": null,
+            "status": null,
+            "publisherRole": null,
+            "verifiedEmployerId": null,
+            "sectorVerified": false,
+            "decision": "accepted",
+            "reason": null,
+            "reviewKey": "0ae0f6b91c94d095202722a5fa7fcf9a824d27c60d5bee88ccf029d226fe756f",
+            "extractionKey": "446fd05313dad21bc7313b38c27ad556833eba868d7f19687058a37132610ec8",
+            "employer": null,
+            "title": null,
+            "relation": "topic",
+            "use": "Дополнительный ориентир для проверки действия «обоснуйте результат диагностики ПЛК». Не учитывается в спросе."
+          }
+        ],
+        "historicalOnly": false
+      },
+      "place": {
+        "status": "selected",
+        "moduleId": "module-2",
+        "options": [
+          {
+            "moduleId": "module-2",
+            "basis": [
+              {
+                "outcomeId": "outcome-2",
+                "pairId": "1aeccd739487d0718fabe5cecbba6759d4f6d422d4c3c3b9d64890bf1a2d2152",
+                "reason": "Общий объект в результате обучения — Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда."
+              }
+            ]
+          }
+        ],
+        "before": [
+          {
+            "moduleId": "module-2",
+            "title": "Промышленные контроллеры",
+            "origin": "example",
+            "outcome": {
+              "id": "outcome-2",
+              "text": "Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.",
+              "action": "Сопоставить",
+              "object": "Сигналы датчиков и адреса входов ПЛК",
+              "criterion": "Каждому датчику поставлен в соответствие правильный адрес из таблицы входов."
+            },
+            "pairId": "1aeccd739487d0718fabe5cecbba6759d4f6d422d4c3c3b9d64890bf1a2d2152",
+            "status": "gap",
+            "reason": "Требуется «Диагностика ПЛК». Проверяется «Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.». Объект совпадает, требуемая операция не проверяется.",
+            "demonstrated": null,
+            "checkedBy": null,
+            "missing": "Диагностика ПЛК"
+          }
+        ],
+        "retained": [],
+        "reason": "Единственное обоснованное место изменения"
+      },
+      "limitation": "Учебный пример. Прямой спрос не подтверждён.",
+      "status": "ready",
+      "materialId": "bench",
+      "version": 1,
+      "variant": "stuck-low",
+      "evidenceId": "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d",
+      "excerpt": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА",
+      "addition": {
+        "outcome": "Локализовать имитированный отказ входного канала ПЛК на учебном стенде и отличить его от отсутствия сигнала источника по двум наблюдениям.",
+        "criterion": "Верно указан канал, обе строки наблюдений совпадают со стендом, проверен исправный вход и по показаниям обосновано исключение отсутствия сигнала на источнике."
+      },
+      "student": {
+        "goal": "Локализовать имитированный отказ входного канала ПЛК на учебном стенде и отличить его от отсутствия сигнала источника по двум наблюдениям.",
+        "equipment": [
+          "Учебный стенд с ПЛК и схемой адресов",
+          "Имитатор двух датчиков с индикацией сигналов до входа",
+          "Монитор входов ПЛК"
+        ],
+        "initial": "Преподаватель загружает скрытый сценарий и выдаёт две комбинации сигналов в порядке A, B. Используйте только штатную имитацию.",
+        "steps": [
+          "Сверьте адреса входов со схемой.",
+          "Задайте обе комбинации по порядку. Для каждой запишите состояния индикаторов источников и показания входов ПЛК.",
+          "Проверьте реакцию исправного канала. Локализуйте несоответствие и объясните, какую причину исключают наблюдения."
+        ],
+        "deliverable": "Таблица двух наблюдений «источники → входы ПЛК», схема с отмеченным каналом и обоснованный вывод.",
+        "criterion": "Верно указан канал, обе строки наблюдений совпадают со стендом, проверен исправный вход и по показаниям обосновано исключение отсутствия сигнала на источнике.",
+        "pass": "Зачёт требует выполнения всех шагов и соблюдения критерия."
+      },
+      "origin": "Учебное предложение. Параметры и оснащение заданы для упражнения.",
+      "reason": "Единственное обоснованное место изменения"
+    }
+  },
+  "teacher": {
+    "defense": {
+      "variant": "stuck-low",
+      "version": 1,
+      "operation": "Локализовать имитированный отказ входного канала ПЛК",
+      "criterion": "Верно указан канал, обе строки наблюдений совпадают со стендом, проверен исправный вход и по показаниям обосновано исключение отсутствия сигнала на источнике.",
+      "setup": "Имитировать постоянный ноль на входе B. Выдать студенту комбинации 11 и 01. Порядок каналов A, B.",
+      "solution": "11→10, 01→00. Канал B остаётся в нуле при наличии единицы на источнике. Второй канал следует переключению. Данных для вывода о конкретной детали недостаточно.",
+      "failure": "Адрес без двух наблюдений или угаданный канал без обоснования не дают зачёта.",
+      "checks": [
+        {
+          "field": "channel",
+          "expected": "B",
+          "rule": "На схеме отмечен верный канал"
+        },
+        {
+          "field": "observations",
+          "expected": [
+            "11→10",
+            "01→00"
+          ],
+          "rule": "Две строки в порядке задания"
+        },
+        {
+          "field": "referenceChecked",
+          "expected": true,
+          "rule": "Проверено переключение исправного канала"
+        },
+        {
+          "field": "sourceConfirmed",
+          "expected": true,
+          "rule": "Вывод подтверждён сигналами источника"
+        }
+      ],
+      "pass": "Все критерии обязательны. Проверить таблицу и обоснование."
+    },
+    "automatic": {
+      "variant": "offset",
+      "operation": "Скорректировать показания прибора",
+      "criterion": "Поправка компенсирует смещение, знак объяснён. После коррекции абсолютное отклонение в каждой из трёх точек не превышает 0,1 условной единицы.",
+      "version": 1,
+      "setup": "Задать показания 10,4, 20,4 и 30,4. Эталоны 10, 20 и 30.",
+      "solution": "Смещение +0,4 компенсирует добавочная поправка −0,4. Ожидаются 10,0, 20,0 и 30,0. Сверить исходную таблицу и расчёт погрешностей.",
+      "failure": "Повторное показание 20,2 при эталоне 20 не проходит допуск.",
+      "checks": [
+        {
+          "field": "correction",
+          "expected": -0.4,
+          "rule": "Поправка равна −0,4"
+        },
+        {
+          "field": "after",
+          "expected": [
+            10,
+            20,
+            30
+          ],
+          "toleranceTenths": 1,
+          "rule": "Есть три повторных показания в допуске ±0,1"
+        },
+        {
+          "field": "signExplained",
+          "expected": true,
+          "rule": "Студент объяснил знак поправки"
+        }
+      ],
+      "pass": "Все критерии обязательны. Проверить таблицу и обоснование."
+    }
+  }
+}

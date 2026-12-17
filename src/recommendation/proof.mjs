@@ -9,6 +9,14 @@ function cite(ctx,e){
   return {...e,employer:s.employer??null,title:s.title??null}
 }
 
+export function reviewsFor(ctx,conceptId){
+  return ctx.input.pedagogy.filter(e=>e.conceptId.split('/')[1]===conceptId.split('/')[1])
+    .sort((a,b)=>compare(a.evidenceId,b.evidenceId)).map(e=>({
+      ...cite(ctx,e),relation:e.conceptId===conceptId?'action':'topic',
+      use:'Дополнительный ориентир для проверки действия «'+e.action+' '+e.object+'». Не учитывается в спросе.'
+    }))
+}
+
 export function proof(ctx,conceptId){
   const row=ctx.rows.get(conceptId)
   if(!row) throw Error('Неизвестный навык '+conceptId)
@@ -22,10 +30,6 @@ export function proof(ctx,conceptId){
       e.sectorVerified && ['active','archived'].includes(e.status)))
       throw Error('Нет прямой цитаты '+employer+' '+conceptId)
   }
-  const reviews=ctx.input.pedagogy.filter(e=>e.conceptId.split('/')[1]===conceptId.split('/')[1])
-    .sort((a,b)=>compare(a.evidenceId,b.evidenceId)).map(e=>({
-      ...cite(ctx,e),relation:e.conceptId===conceptId?'action':'topic',
-      use:'Дополнительный ориентир для проверки действия «'+e.action+' '+e.object+'». Не учитывается в спросе.'
-    }))
+  const reviews=reviewsFor(ctx,conceptId)
   return {...row,quotes,reviews,historicalOnly:row.counts.verifiedEmployers>0 && !row.counts.activeEmployers}
 }

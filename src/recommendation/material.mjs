@@ -26,6 +26,7 @@ export function exercise(skill,place,evidence,materials,keys){
   for(const field of ['equipment','steps'])
     if(!Array.isArray(m[field]) || !m[field].length || !m[field].every(text)) return review('Проверьте '+field)
   const e=evidence.quotes.find(q=>q.action===m.sourceAction && q.object===m.sourceObject &&
+    isDeepStrictEqual(q.qualifiers,m.qualifiers??[]) &&
     q.quote.includes(m.excerpt) && q.status!=='suspended' &&
     (!evidence.counts.verifiedEmployers || (!q.exclusion && q.verifiedEmployerId)))
   if(!e || /^(ознаком|знать|изуч|поним)/iu.test(m.action))

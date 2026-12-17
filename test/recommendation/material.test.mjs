@@ -29,3 +29,9 @@ test('REC-12 correct sign, repeat measurements and tolerance inclusive',()=>{
     assert.ok(checkExample(key,{...work,...change}).length)
   }
 })
+
+test('REC-11 changed source constraints must not silently reuse a task',()=>{
+  const market=proof(ctx,id)
+  market.quotes[0].qualifiers=['только по инструкции изготовителя']
+  assert.equal(exercise(s,target(ctx,s),market,materials,keys).status,'review')
+})
