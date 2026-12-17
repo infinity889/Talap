@@ -1,0 +1,14 @@
+[
+  [
+    "calculate/absolute-error",
+    "outcome-1"
+  ],
+  [
+    "diagnose/digital-positioner",
+    "outcome-2"
+  ],
+  [
+    "diagnose/plc",
+    "outcome-2"
+  ]
+]

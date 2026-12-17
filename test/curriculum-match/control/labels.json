@@ -1,0 +1,77 @@
+{
+  "reviewStatus": "pending-human-review",
+  "cases": [
+    {
+      "id": "example-1",
+      "expected": "covered",
+      "basis": "Непрерывность проверена на обоих проводниках."
+    },
+    {
+      "id": "example-2",
+      "expected": "covered",
+      "basis": "Критерий проверяет именно измеренное значение."
+    },
+    {
+      "id": "example-3",
+      "expected": "partial",
+      "basis": "Снятие проверено, установка отсутствует."
+    },
+    {
+      "id": "example-4",
+      "expected": "partial",
+      "basis": "Проверяется одна из трёх точек."
+    },
+    {
+      "id": "example-5",
+      "expected": "gap",
+      "basis": "Знание устройства не проверяет ремонт."
+    },
+    {
+      "id": "example-6",
+      "expected": "gap",
+      "basis": "Другой объект настройки."
+    },
+    {
+      "id": "example-7",
+      "expected": "review",
+      "basis": "Содержание карты не представлено."
+    },
+    {
+      "id": "example-8",
+      "expected": "review",
+      "basis": "Неясно, входит ли блокировка в тест."
+    },
+    {
+      "conceptId": "calibrate/measuring-device",
+      "outcomeId": "outcome-1",
+      "language": "ru",
+      "sourceId": "vac-009",
+      "basis": "Расчёт погрешности сам по себе не требует выполнять калибровку.",
+      "expected": "gap"
+    },
+    {
+      "conceptId": "operate/analysers",
+      "outcomeId": "outcome-3",
+    "language": "ru",
+      "sourceId": "vac-018",
+      "basis": "По журналу не проверяется эксплуатация анализатора.",
+      "expected": "gap"
+    },
+    {
+      "conceptId": "install/instrumentation",
+      "outcomeId": "outcome-2",
+      "language": "ru",
+      "sourceId": "vac-014",
+      "basis": "Адреса входов не проверяют монтаж.",
+      "expected": "gap"
+    },
+    {
+      "conceptId": "repair/automation",
+      "outcomeId": "outcome-1",
+      "language": "en",
+      "sourceId": "vac-015",
+      "basis": "Вычисления не проверяют ремонт.",
+      "expected": "gap"
+    }
+  ]
+}
