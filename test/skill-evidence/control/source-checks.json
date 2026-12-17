@@ -1,0 +1,82 @@
+{
+  "scope": "development-only",
+  "reviewStatus": "pending-human-review",
+  "cases": [
+    {
+      "sourceId": "vac-005",
+      "language": "ru",
+      "fragmentId": "frag-vac-005",
+      "expectedConcepts": [
+        "assemble/connection-circuit",
+        "calculate/absolute-error",
+        "calculate/relative-error",
+        "draft/connection-circuit"
+      ],
+      "note": "Монтаж и составление схем соединений, расчёт двух типов погрешности."
+    },
+    {
+      "sourceId": "vac-011",
+      "language": "ru",
+      "fragmentId": "frag-vac-011",
+      "expectedConcepts": [],
+      "note": "Общий опыт с контроллерами и датчиками. Конкретное действие над ними не названо."
+    },
+    {
+      "sourceId": "vac-013",
+      "language": "ru",
+      "fragmentId": "frag-vac-013",
+      "expectedConcepts": [],
+      "note": "Требование опыта с PLC, DCS и SCADA. Перечень производителей не задаёт действие."
+    },
+    {
+      "sourceId": "vac-014",
+      "language": "ru",
+      "fragmentId": "frag-vac-014",
+      "expectedConcepts": [
+        "install/instrumentation",
+        "remove/instrumentation",
+        "commission/instrumentation"
+      ],
+      "note": "Оценивать только действия над КИПиА. Остальное оборудование за пределами данной проверки."
+    },
+    {
+      "sourceId": "vac-002",
+      "language": "en",
+      "fragmentId": "frag-vac-002",
+      "expectedConcepts": [
+        "program/plc",
+        "diagnose/plc",
+        "configure/plc",
+        "upgrade/plc"
+      ],
+      "note": "Четыре разных действия над одним классом оборудования. Производители не порождают копии действий."
+    },
+    {
+      "sourceId": "vac-016",
+      "language": "en",
+      "fragmentId": "frag-vac-016",
+      "expectedConcepts": [],
+      "note": "Знания и опыт без наблюдаемой операции."
+    },
+    {
+      "sourceId": "vac-017",
+      "language": "en",
+      "fragmentId": "frag-vac-017",
+      "expectedConcepts": [
+        "configure/digital-positioner",
+        "calibrate/digital-positioner",
+        "diagnose/digital-positioner"
+      ],
+      "note": "Configuration и setup обозначают настройку. Диагностируется позиционер."
+    },
+    {
+      "sourceId": "vac-021",
+      "language": "ru",
+      "fragmentId": "frag-vac-021",
+      "expectedConcepts": [
+        "diagnose/plc-logic"
+      ],
+      "note": "Проверка логики ПЛК подтверждается. Статус и отрасль исключают карточку из активного подтверждённого спроса."
+    }
+  ]
+}
