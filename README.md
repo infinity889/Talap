@@ -1,5 +1,19 @@
 # Talap
 
+## От спроса к учебной программе
+
+[Сводка по 40 навыкам](output/analysis.json) · [Спрос](output/employer-demand/report.json) · [Матрица сопоставления](output/curriculum-match/report.json) · [Очередь методиста](output/curriculum-match/review.json) · [Протокол проверки](docs/analysis-acceptance.md)
+
+Для автономного пересчёта аналитики выполните команды из корня проекта на Node.js 24. Установка пакетов и подключение к Studio не требуются.
+
+```powershell
+node src/employer-demand/check.mjs --offline --strict
+node src/curriculum-match/check.mjs --offline --strict
+node src/check-analysis.mjs --offline --strict
+```
+
+В переданных учебных примерах по 40 рыночным навыкам подтверждены 2 полных совпадения, 33 пробела и 5 случаев для проверки. Ещё одно понятие из отзыва учитывается только в педагогическом срезе. [Сведения о проверке качества](docs/curriculum-match.md) приведены отдельно от результатов извлечения. Новые отчёты доступны в JSON. Текущая веб-демонстрация ниже использует прежнюю версию данных.
+
 ## Анализ навыков · Атырауская область
 
 **[Открыть автономную демонстрацию](output/skill-evidence/talap.html)** · [Готовый JSON](skill-evidence.json) · [Результаты, ограничения и тесты](docs/skill-evidence.md) · [План](tasks/plan.md)
