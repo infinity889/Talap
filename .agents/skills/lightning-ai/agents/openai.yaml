@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lightning AI · Talap"
+  short_description: "Run and resume Talap CPU extraction over SSH and SFTP"
