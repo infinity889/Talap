@@ -1,0 +1,375 @@
+{
+  "version": 1,
+  "actions": {
+    "diagnose": [
+      "Диагностика",
+      "диагност|поиск.{0,16}неисправ|выяв.{0,18}неисправ|troubleshoot|diagnos|fault finding"
+    ],
+    "calibrate": [
+      "Калибровка",
+      "калибр|calibrat"
+    ],
+    "commission": [
+      "Наладка",
+      "налад|commission"
+    ],
+    "configure": [
+      "Настройка",
+      "настро|конфигур|configur|setup|set up"
+    ],
+    "program": [
+      "Программирование",
+      "программир|programming|\\bprogram\\b"
+    ],
+    "upgrade": [
+      "Модернизация",
+      "модерниз|обновл|upgrad|updat"
+    ],
+    "remove": [
+      "Демонтаж",
+      "демонт|dismantl|remov"
+    ],
+    "install": [
+      "Монтаж",
+      "(?<![а-я])монтаж|монтир|install|mount"
+    ],
+    "assemble": [
+      "Сборка",
+      "сборк|assembl"
+    ],
+    "calculate": [
+      "Расчёт",
+      "вычисл|расч[её]т|рассчит|calculat|comput"
+    ],
+    "draft": [
+      "Составление",
+      "состав|draft|design"
+    ],
+    "verify": [
+      "Проверка",
+      "провер|поверк|испыт|verif|check|test"
+    ],
+    "inspect": [
+      "Осмотр",
+      "осмотр|inspect"
+    ],
+    "service": [
+      "Обслуживание",
+      "обслужив|servic|maintenance"
+    ],
+    "repair": [
+      "Ремонт",
+      "ремонт|repair"
+    ],
+    "correct": [
+      "Устранение неисправностей",
+      "устран|correct|rectif|fix"
+    ],
+    "monitor": [
+      "Мониторинг",
+      "монитор|monitor"
+    ],
+    "analyse": [
+      "Анализ",
+      "анализ|analy[sz]"
+    ],
+    "measure": [
+      "Измерение",
+      "измеря|измерить|measur"
+    ],
+    "replace": [
+      "Замена",
+      "замен|replac"
+    ],
+    "adjust": [
+      "Регулировка",
+      "регулир|коррект|adjust"
+    ],
+    "develop": [
+      "Разработка",
+      "разраб|develop"
+    ],
+    "deploy": [
+      "Внедрение",
+      "внедр|deploy|implement"
+    ],
+    "operate": [
+      "Эксплуатация",
+      "эксплуат|operat"
+    ],
+    "maintain": [
+      "Ведение",
+      "вести|веден|maintain"
+    ],
+    "document": [
+      "Документирование",
+      "документир|document"
+    ],
+    "prepare": [
+      "Подготовка",
+      "подгот|формир|prepar"
+    ],
+    "back-up": [
+      "Резервное копирование",
+      "резервн|копир|backup|back up"
+    ],
+    "restore": [
+      "Восстановление",
+      "восстанов|restor"
+    ],
+    "archive": [
+      "Архивирование",
+      "архив|archiv"
+    ],
+    "read": [
+      "Чтение",
+      "чтени|читат|read"
+    ],
+    "trace": [
+      "Трассировка",
+      "трассир|trac"
+    ],
+    "label": [
+      "Маркировка",
+      "маркиров|label"
+    ],
+    "support": [
+      "Поддержка",
+      "поддерж|support|предоставля"
+    ],
+    "use": [
+      "Применение",
+      "использ|примен|^use$"
+    ],
+    "explain": [
+      "Объяснение",
+      "поясн|обосну|покаж|explain|justify"
+    ]
+  },
+  "objects": {
+    "plc-logic": [
+      "логики ПЛК",
+      "логик.{0,12}(плк|контроллер)|plc logic"
+    ],
+    "plc": [
+      "ПЛК",
+      "плк|контроллер|\\bplcs?\\b|programmable logic controller|controllers?"
+    ],
+    "digital-positioner": [
+      "цифровых позиционеров",
+      "digital positioner|цифров.{0,6} позиционер"
+    ],
+    "valve-positioner": [
+      "позиционеров клапанов",
+      "позиционер|positioner"
+    ],
+    "pressure-sensor": [
+      "датчика давления",
+      "pressure sensor|датчик.{0,5} давлен"
+    ],
+    "level-transmitter": [
+      "преобразователя уровня",
+      "level transmitter|преобразовател.{0,5} уровн"
+    ],
+    "flowmeter": [
+      "расходомера",
+      "расходомер|flow ?meter"
+    ],
+    "thermocouple": [
+      "термопары",
+      "термопар|thermocouple"
+    ],
+    "temperature-controller": [
+      "регулятора температуры",
+      "temperature controller|регулятор.{0,6} температур"
+    ],
+    "regulator": [
+      "регуляторов",
+      "регулятор|regulator"
+    ],
+    "frequency-drive": [
+      "частотного преобразователя",
+      "частотн|variable frequency|vfd"
+    ],
+    "motor-drive": [
+      "электропривода",
+      "motor drive|электропривод"
+    ],
+    "encoder": [
+      "энкодера",
+      "энкодер|encoder"
+    ],
+    "power-supply": [
+      "блока питания",
+      "блок.{0,4} питан|power suppl"
+    ],
+    "control-valve": [
+      "регулирующих клапанов",
+      "control valve|регулирующ.{0,4} клапан"
+    ],
+    "pneumatic-actuator": [
+      "пневмопривода",
+      "pneumatic actuator|пневмопривод"
+    ],
+    "connection-circuit": [
+      "схем соединений",
+      "схем.{0,6} соединен|connection (diagram|circuit)"
+    ],
+    "wiring-diagram": [
+      "схем подключения",
+      "схем.{0,6} подключен|wiring diagram"
+    ],
+    "electrical-drawing": [
+      "электрических схем",
+      "electrical drawing|электрическ.{0,6} схем"
+    ],
+    "wiring": [
+      "проводки",
+      "wiring|проводк"
+    ],
+    "instrument-loop": [
+      "измерительной цепи",
+      "loop|измерительн.{0,6} цеп"
+    ],
+    "signal-path": [
+      "пути сигнала",
+      "signal path|пут.{0,4} сигнал"
+    ],
+    "alarm-threshold": [
+      "порогов сигнализации",
+      "alarm threshold|порог.{0,5} сигн"
+    ],
+    "alarm-circuit": [
+      "цепей сигнализации",
+      "цеп.{0,5} сигнализац|alarm circuit"
+    ],
+    "absolute-error": [
+      "абсолютной погрешности",
+      "абсолютн|absolute error"
+    ],
+    "relative-error": [
+      "относительной погрешности",
+      "относительн|relative error"
+    ],
+    "insulation-resistance": [
+      "сопротивления изоляции",
+      "сопротивл|insulation resistance"
+    ],
+    "instrumentation": [
+      "КИПиА",
+      "кипиа|контрольно-измеритель|instrumentation"
+    ],
+    "measuring-device": [
+      "средств измерений",
+      "средств.{0,5} измерени|measuring (instrument|device)"
+    ],
+    "instrument": [
+      "приборов",
+      "прибор|instrument"
+    ],
+    "sensor": [
+      "датчиков",
+      "датчик|sensor"
+    ],
+    "network": [
+      "сети",
+      "сет[ьи]|network"
+    ],
+    "gateway": [
+      "шлюза",
+      "шлюз|gateway"
+    ],
+    "limit-switch": [
+      "концевого выключателя",
+      "концев|limit switch"
+    ],
+    "relay": [
+      "реле",
+      "реле|relay"
+    ],
+    "fuse": [
+      "предохранителя",
+      "предохранител|fuse"
+    ],
+    "hmi-configuration": [
+      "конфигурации панели",
+      "конфигурац.{0,15} панел|hmi config"
+    ],
+    "hmi": [
+      "панели оператора",
+      "панел|hmi|operator panel"
+    ],
+    "historian-database": [
+      "базы исторических данных",
+      "historian|баз.{0,3} данн"
+    ],
+    "pressure-trend": [
+      "трендов давления",
+      "тренд.{0,5} давлен|pressure trend"
+    ],
+    "trend-data": [
+      "данных трендов",
+      "trend data|данн.{0,5} тренд"
+    ],
+    "fault-log": [
+      "журнала неисправностей",
+      "журнал|fault log"
+    ],
+    "downtime-report": [
+      "отчётов о простоях",
+      "простоя|downtime"
+    ],
+    "test-results": [
+      "результатов испытаний",
+      "test results|результат.{0,6} испытан"
+    ],
+    "calibration-record": [
+      "документации о калибровке",
+      "calibration record|протокол.{0,6} калибровк"
+    ],
+    "project": [
+      "проекта",
+      "проект|project"
+    ],
+    "process-control": [
+      "АСУ ТП",
+      "асу\\s?тп|process control"
+    ],
+    "automation": [
+      "средств автоматики",
+      "автоматик|автоматическ|automatic systems|automation system"
+    ],
+    "control-equipment": [
+      "средств контроля",
+      "средств.{0,4} контрол"
+    ],
+    "scada": [
+      "SCADA",
+      "scada"
+    ],
+    "dcs": [
+      "РСУ",
+      "\\bdcs\\b|рсу"
+    ],
+    "analysers": [
+      "анализаторов",
+      "анализатор|analy[sz]er"
+    ],
+    "equipment": [
+      "оборудования",
+      "оборудован|equipment"
+    ],
+    "readings": [
+      "показаний приборов",
+      "показани|readings"
+    ],
+    "protocols": [
+      "промышленных протоколов",
+      "интерфейс|протокол|interface|modbus|profibus"
+    ],
+    "communicator": [
+      "коммуникатора",
+      "коммуникатор|communicator"
+    ]
+  }
+}
