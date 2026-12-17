@@ -1,0 +1,209 @@
+[
+  {
+    "id": "248ab6d7318bc8fec0347c9f14c12dde31b655bb4a963aa9ea11439688343d3c",
+    "key": "2b78e0a1853ef5ff7dc3f5521b59f3c53059ab82bdb54d56a2bfedb3c14a1e7b",
+    "conceptId": "commission/instrumentation",
+    "moduleId": "module-2",
+    "outcomeId": "outcome-2",
+    "origin": "example",
+    "market": true,
+    "manual": null,
+    "request": {
+      "skill": "Наладка КИПиА",
+      "qualifiers": [],
+      "sources": [
+        "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA"
+      ],
+      "module": "Промышленные контроллеры",
+      "outcome": "Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.",
+      "action": "Сопоставить",
+      "object": "Сигналы датчиков и адреса входов ПЛК",
+      "criterion": "Каждому датчику поставлен в соответствие правильный адрес из таблицы входов."
+    },
+    "evidenceIds": [
+      "12dcf5e0782d667c2b54085929df050c41d3c03a9cc31e391841cb9dd0dcfbc9"
+    ],
+    "reviewIds": [],
+    "reviewKey": "3bf920ee64efcfd3137ca6136a22e193e94dbd106babe14c805345fc2308346d",
+    "automatic": "review",
+    "status": "review",
+    "comparison": {
+      "action": "same",
+      "object": "same",
+      "test": "full",
+      "reason": "verified"
+    },
+    "objectMatch": false,
+    "actionMatch": false,
+    "reason": "Нужно уточнить, проверяет ли критерий действие «Наладка КИПиА» в указанных условиях.",
+    "demonstrated": null,
+    "checkedBy": null,
+    "missing": null
+  },
+  {
+    "id": "9e046837fb5f733ff2f68c2644772ff50b0faee3b8146dde23c3a18b6fff4b5a",
+    "key": "aa473c286ea24884b29e6a854954f4f5984cac5ed720321e3825617b88717b32",
+    "conceptId": "service/automation",
+    "moduleId": "module-2",
+    "outcomeId": "outcome-2",
+    "origin": "example",
+    "market": true,
+    "manual": null,
+    "request": {
+      "skill": "Обслуживание средств автоматики",
+      "qualifiers": [],
+      "sources": [
+        "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования."
+      ],
+      "module": "Промышленные контроллеры",
+      "outcome": "Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.",
+      "action": "Сопоставить",
+      "object": "Сигналы датчиков и адреса входов ПЛК",
+      "criterion": "Каждому датчику поставлен в соответствие правильный адрес из таблицы входов."
+    },
+    "evidenceIds": [
+      "2adcd7cd05cc78d4483290af1f1beeea1d2ee4f807c0e2857f64e351c26f8c1f"
+    ],
+    "reviewIds": [],
+    "reviewKey": "981cc829e8439abc22943605187489373474a727f0fb9daa8377f1b3f5129c75",
+    "automatic": "review",
+    "status": "review",
+    "comparison": {
+      "action": "same",
+      "object": "same",
+      "test": "full",
+      "reason": "verified"
+    },
+    "objectMatch": false,
+    "actionMatch": false,
+    "reason": "Нужно уточнить, проверяет ли критерий действие «Обслуживание средств автоматики» в указанных условиях.",
+    "demonstrated": null,
+    "checkedBy": null,
+    "missing": null
+  },
+  {
+    "id": "a35c2316d5c5e0d0b5a4864380953cb8c7cc693cb5067ab8737ff6e175fb344b",
+    "key": "2e3d790a7434b139eacc032b9282749c09b146003d5e2a8d5577c3cd3ff88e2f",
+    "conceptId": "verify/automation",
+    "moduleId": "module-2",
+    "outcomeId": "outcome-2",
+    "origin": "example",
+    "market": true,
+    "manual": null,
+    "request": {
+      "skill": "Проверка средств автоматики",
+      "qualifiers": [],
+      "sources": [
+        "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+        "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования."
+      ],
+      "module": "Промышленные контроллеры",
+      "outcome": "Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.",
+      "action": "Сопоставить",
+      "object": "Сигналы датчиков и адреса входов ПЛК",
+      "criterion": "Каждому датчику поставлен в соответствие правильный адрес из таблицы входов."
+    },
+    "evidenceIds": [
+      "600e0478735d6fcf8f4812663e1ca8e333d3c8c7a124835e8d50a9a2ee73fab4",
+      "8c8d13c5758cb71ee1d0283b3c1fdc790e243d8403688195b4695e4ce78fb656"
+    ],
+    "reviewIds": [],
+    "reviewKey": "cb32b595e7ae311392416af425868fe09ac9fbb29c7572c552860298083135c8",
+    "automatic": "review",
+    "status": "review",
+    "comparison": {
+      "action": "same",
+      "object": "same",
+      "test": "full",
+      "reason": "verified"
+    },
+    "objectMatch": false,
+    "actionMatch": false,
+    "reason": "Нужно уточнить, проверяет ли критерий действие «Проверка средств автоматики» в указанных условиях.",
+    "demonstrated": null,
+    "checkedBy": null,
+    "missing": null
+  },
+  {
+    "id": "a3e59657e89f3d9e71d0fc063511e3e46958ee4daf873525c2be5ea5577b0493",
+    "key": "725eb1d20e49959d6fed7b27f067939e4de833f54c6930913b5affe8428d1a4a",
+    "conceptId": "diagnose/scada",
+    "moduleId": "module-3",
+    "outcomeId": "outcome-3",
+    "origin": "example",
+    "market": true,
+    "manual": null,
+    "request": {
+      "skill": "Диагностика SCADA",
+      "qualifiers": [],
+      "sources": [
+        "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА."
+      ],
+      "module": "Диспетчеризация и регистрация событий",
+      "outcome": "Восстановить последовательность событий по журналу SCADA.",
+      "action": "Восстановить",
+      "object": "Последовательность событий в SCADA",
+      "criterion": "В отчёте верно указаны источник первого сигнала, его время и порядок последующих событий."
+    },
+    "evidenceIds": [
+      "4b4a75bfcd0b8aa306c356137bddd67ccd6cfcdef088b64758d4ef3f296cd7fa"
+    ],
+    "reviewIds": [],
+    "reviewKey": "e5bd8a31c140937c1f5c4a0f8a62e2145aa758bdd840a8c65b2a62bba09eaa8a",
+    "automatic": "review",
+    "status": "review",
+    "comparison": {
+      "action": "same",
+      "object": "same",
+      "test": "full",
+      "reason": "verified"
+    },
+    "objectMatch": true,
+    "actionMatch": false,
+    "reason": "Нужно уточнить, проверяет ли критерий действие «Диагностика SCADA» в указанных условиях.",
+    "demonstrated": null,
+    "checkedBy": null,
+    "missing": null
+  },
+  {
+    "id": "b190050761c64b05f4cdb4f4a508fe0436c1013d871c7e83fe527189ffc92f0d",
+    "key": "842a68835c2c07948b94b8794e1f6f0781ac0c70895be84d022c9149b68ab370",
+    "conceptId": "configure/automation",
+    "moduleId": "module-2",
+    "outcomeId": "outcome-2",
+    "origin": "example",
+    "market": true,
+    "manual": null,
+    "request": {
+      "skill": "Настройка средств автоматики",
+      "qualifiers": [],
+      "sources": [
+        "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования."
+      ],
+      "module": "Промышленные контроллеры",
+      "outcome": "Сопоставить сигналы датчиков с входами ПЛК по схеме учебного стенда.",
+      "action": "Сопоставить",
+      "object": "Сигналы датчиков и адреса входов ПЛК",
+      "criterion": "Каждому датчику поставлен в соответствие правильный адрес из таблицы входов."
+    },
+    "evidenceIds": [
+      "5cfd1045a6f7e3b8693eda2d00ba2459c9db0463391822007c995787918bf7a9"
+    ],
+    "reviewIds": [],
+    "reviewKey": "6bb6b1a61484f679996fbc830efc7dfff4d88537cee97eaed1f69dae523232ea",
+    "automatic": "review",
+    "status": "review",
+    "comparison": {
+      "action": "same",
+      "object": "same",
+      "test": "full",
+      "reason": "verified"
+    },
+    "objectMatch": false,
+    "actionMatch": false,
+    "reason": "Нужно уточнить, проверяет ли критерий действие «Настройка средств автоматики» в указанных условиях.",
+    "demonstrated": null,
+    "checkedBy": null,
+    "missing": null
+  }
+]
