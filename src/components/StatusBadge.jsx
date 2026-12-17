@@ -2,14 +2,26 @@ import { IconAlertTriangle, IconCheck, IconClock } from '@tabler/icons-react';
 
 const STATUS_MAP = {
   covered: {
-    ru: 'Покрыто в программе',
-    kk: 'Бағдарламада қамтылған',
+    ru: 'Покрыто',
+    kk: 'Қамтылған',
     classes: 'bg-[#EDF6F1] text-[#2B6E4E] border-[#B7DEC9]',
     Icon: IconCheck,
   },
+  partial: {
+    ru: 'Частично',
+    kk: 'Ішінара',
+    classes: 'bg-[#FEF7EC] text-[#8A5300] border-[#E5C799]',
+    Icon: IconClock,
+  },
+  missing: {
+    ru: 'Дефицит',
+    kk: 'Тапшылық',
+    classes: 'bg-[#FDF2F0] text-[#B44332] border-[#E9B9B2]',
+    Icon: IconAlertTriangle,
+  },
   deficit: {
-    ru: 'Дефицит навыка',
-    kk: 'Дағды тапшылығы',
+    ru: 'Дефицит',
+    kk: 'Тапшылық',
     classes: 'bg-[#FDF2F0] text-[#B44332] border-[#E9B9B2]',
     Icon: IconAlertTriangle,
   },
@@ -24,18 +36,6 @@ const STATUS_MAP = {
     kk: 'Жоба',
     classes: 'bg-[#F4F5F7] text-[#5A6472] border-[#D9DDE3]',
     Icon: IconClock,
-  },
-  review: {
-    ru: 'На рассмотрении',
-    kk: 'Қарауда',
-    classes: 'bg-[#EEF2F7] text-[#1E3A5F] border-[#C2CFDF]',
-    Icon: IconClock,
-  },
-  approved: {
-    ru: 'Утверждено',
-    kk: 'Бекітілді',
-    classes: 'bg-[#EDF6F1] text-[#2B6E4E] border-[#B7DEC9]',
-    Icon: IconCheck,
   },
 };
 

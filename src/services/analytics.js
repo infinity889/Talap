@@ -1,133 +1,95 @@
-import parsedVacancies from '../data/parsed_vacancies.json';
 import {
+  INITIAL_MENTOR_REVIEWS,
   INITIAL_MODULES,
-  INITIAL_UPDATE_PROPOSALS,
+  INITIAL_MODULE_PROPOSALS,
+  INITIAL_SKILLS,
+  INITIAL_SKILL_EVIDENCE,
   INITIAL_VACANCIES,
-  SKILL_MODULE_MAP,
 } from '../data/mockData';
 import { isSupabaseConfigured, supabase } from './supabase';
 
-export async function fetchPortalData() {
-  const localVacancies =
-    Array.isArray(parsedVacancies) && parsedVacancies.length > 0
-      ? parsedVacancies
-      : INITIAL_VACANCIES;
+function buildFallbackPayload() {
+  return {
+    modules: INITIAL_MODULES,
+    vacancies: INITIAL_VACANCIES,
+    mentorReviews: INITIAL_MENTOR_REVIEWS,
+    skills: INITIAL_SKILLS,
+    skillEvidence: INITIAL_SKILL_EVIDENCE,
+    proposals: INITIAL_MODULE_PROPOSALS,
+    dataSource: 'mock',
+  };
+}
 
+export async function fetchPortalData() {
   if (!isSupabaseConfigured || !supabase) {
-    return {
-      vacancies: localVacancies,
-      modules: INITIAL_MODULES,
-      proposals: INITIAL_UPDATE_PROPOSALS,
-      dataSource: 'local',
-    };
+    return buildFallbackPayload();
   }
 
   try {
-    const [vacanciesRes, modulesRes, skillsRes, proposalsRes] = await Promise.all([
-      supabase.from('vacancies').select('*').order('created_at', { ascending: false }),
+    const [
+      modulesRes,
+      vacanciesRes,
+      reviewsRes,
+      skillsRes,
+      evidenceRes,
+      proposalsRes,
+    ] = await Promise.all([
       supabase.from('modules').select('*').order('code', { ascending: true }),
+      supabase.from('vacancies').select('*').order('id', { ascending: true }),
+      supabase.from('mentor_reviews').select('*').order('id', { ascending: true }),
       supabase.from('skills').select('*').order('id', { ascending: true }),
-      supabase.from('module_proposals').select('*').order('id', { ascending: false }),
+      supabase.from('skill_evidence').select('*').order('id', { ascending: true }),
+      supabase.from('module_proposals').select('*').order('id', { ascending: true }),
     ]);
 
-    const rawSkills = !skillsRes.error && Array.isArray(skillsRes.data) ? skillsRes.data : [];
+    const hasError =
+      modulesRes.error ||
+      vacanciesRes.error ||
+      reviewsRes.error ||
+      skillsRes.error ||
+      evidenceRes.error ||
+      proposalsRes.error;
 
-    const vacancies =
-      !vacanciesRes.error && Array.isArray(vacanciesRes.data) && vacanciesRes.data.length > 0
-        ? vacanciesRes.data
-            .filter((v) => !v.is_duplicate_of)
-            .map((v) => {
-              const reqText = (v.requirements_text || '').toLowerCase();
-              const matchedSkills = rawSkills
-                .filter((s) => {
-                  const candidates = [s.canonical_name, ...(s.synonyms_list || [])];
-                  return candidates.some((term) => reqText.includes(term.toLowerCase()));
-                })
-                .map((s) => s.canonical_name);
-              return {
-                id: v.id,
-                company: v.company_name,
-                title: v.title,
-                source: v.source,
-                url: v.url,
-                requirements: v.requirements_text,
-                isDuplicateOf: v.is_duplicate_of,
-                isDemo: v.is_demo,
-                skills: matchedSkills,
-              };
-            })
-        : localVacancies;
-
-    const moduleIdToCode = new Map();
-    if (!modulesRes.error && Array.isArray(modulesRes.data)) {
-      modulesRes.data.forEach((m) => moduleIdToCode.set(m.id, m.code));
+    if (hasError) {
+      return buildFallbackPayload();
     }
 
-    const modules =
-      !modulesRes.error && Array.isArray(modulesRes.data) && modulesRes.data.length > 0
-        ? modulesRes.data.map((m) => {
-            const moduleSkills = rawSkills.filter((s) => s.covered_module_id === m.id);
-            const coveredSkills = moduleSkills
-              .filter((s) => s.coverage_status === 'covered')
-              .map((s) => s.canonical_name);
-            const hasGap = moduleSkills.some((s) => s.coverage_status !== 'covered');
-            return {
-              code: m.code,
-              titleRu: m.name,
-              titleKk: m.name,
-              hoursTotal: m.hours,
-              learningOutcomes: m.learning_outcomes,
-              coveredSkills,
-              status: hasGap ? 'update_required' : 'covered',
-            };
-          })
-        : INITIAL_MODULES;
+    const hasCoreData =
+      Array.isArray(modulesRes.data) &&
+      modulesRes.data.length > 0 &&
+      Array.isArray(vacanciesRes.data) &&
+      vacanciesRes.data.length > 0 &&
+      Array.isArray(skillsRes.data) &&
+      skillsRes.data.length > 0;
 
-    const skillIdToName = new Map();
-    rawSkills.forEach((s) => skillIdToName.set(s.id, s.canonical_name));
-
-    const proposals =
-      !proposalsRes.error && Array.isArray(proposalsRes.data) && proposalsRes.data.length > 0
-        ? proposalsRes.data.map((p) => ({
-            id: p.id,
-            moduleCode: moduleIdToCode.get(p.module_id) || 'ПМ 03',
-            skillName: skillIdToName.get(p.skill_id) || 'Диагностика промышленных контроллеров (ПЛК / PLC)',
-            recommendedHours: p.added_hours,
-            proposalText: p.proposed_addition,
-            assessmentTask: p.assessment_task,
-            evaluationCriteria: p.evaluation_criteria,
-            status: 'draft',
-          }))
-        : INITIAL_UPDATE_PROPOSALS;
+    if (!hasCoreData) {
+      return buildFallbackPayload();
+    }
 
     return {
-      vacancies,
-      modules,
-      proposals,
-      dataSource:
-        !vacanciesRes.error && Array.isArray(vacanciesRes.data) && vacanciesRes.data.length > 0
-          ? 'supabase'
-          : 'local',
+      modules: modulesRes.data,
+      vacancies: vacanciesRes.data,
+      mentorReviews: reviewsRes.data || [],
+      skills: skillsRes.data,
+      skillEvidence: evidenceRes.data || [],
+      proposals: proposalsRes.data || [],
+      dataSource: 'supabase',
     };
   } catch {
-    return {
-      vacancies: localVacancies,
-      modules: INITIAL_MODULES,
-      proposals: INITIAL_UPDATE_PROPOSALS,
-      dataSource: 'local',
-    };
+    return buildFallbackPayload();
   }
 }
 
 export async function createVacancyRecord(payload) {
   const cleanRecord = {
-    id: `vac-${Date.now()}`,
-    company: payload.company.trim(),
+    id: Date.now(),
+    company_name: payload.company.trim(),
     title: payload.title.trim(),
     source: payload.source.trim() || 'enbek.kz',
-    url: payload.url.trim(),
-    requirements: payload.requirements.trim(),
-    skills: payload.skills,
+    url: payload.url.trim() || 'https://www.enbek.kz/',
+    requirements_text: payload.requirements.trim(),
+    is_duplicate_of: null,
+    is_demo: false,
   };
 
   if (isSupabaseConfigured && supabase) {
@@ -135,11 +97,12 @@ export async function createVacancyRecord(payload) {
       .from('vacancies')
       .insert([
         {
-          company_name: cleanRecord.company,
+          company_name: cleanRecord.company_name,
           title: cleanRecord.title,
           source: cleanRecord.source,
           url: cleanRecord.url,
-          requirements_text: cleanRecord.requirements,
+          requirements_text: cleanRecord.requirements_text,
+          is_duplicate_of: null,
           is_demo: false,
         },
       ])
@@ -147,81 +110,134 @@ export async function createVacancyRecord(payload) {
       .single();
 
     if (!error && data) {
-      return {
-        record: {
-          ...cleanRecord,
-          id: data.id,
-        },
-        persistedToDb: true,
-      };
+      return { record: data, persistedToDb: true };
     }
   }
 
   return { record: cleanRecord, persistedToDb: false };
 }
 
-export function analyzeSkillMatrix(vacancies, modules) {
-  const coveredMap = new Map();
-  modules.forEach((mod) => {
-    (mod.coveredSkills || []).forEach((skill) => {
-      coveredMap.set(skill.toLowerCase(), mod.code);
-    });
+function matchesSkillTerms(text, skill) {
+  const haystack = (text || '').toLowerCase();
+  if (!haystack) return false;
+  const terms = [skill.canonical_name, ...(skill.synonyms_list || [])];
+  return terms.some((term) => term && haystack.includes(term.toLowerCase()));
+}
+
+export function buildAnalyticsState({
+  modules,
+  vacancies,
+  mentorReviews,
+  skills,
+  skillEvidence,
+  proposals,
+}) {
+  const moduleById = new Map(modules.map((m) => [m.id, m]));
+  const vacancyById = new Map(vacancies.map((v) => [v.id, v]));
+  const reviewById = new Map(mentorReviews.map((r) => [r.id, r]));
+
+  const primaryVacancies = vacancies.filter(
+    (v) => v.is_duplicate_of === null || v.is_duplicate_of === undefined
+  );
+  const duplicateVacancies = vacancies.filter(
+    (v) => v.is_duplicate_of !== null && v.is_duplicate_of !== undefined
+  );
+
+  const uniqueEmployerSet = new Set(
+    primaryVacancies.map((v) => (v.company_name || '').trim()).filter(Boolean)
+  );
+
+  const evidenceBySkillId = new Map();
+  skillEvidence.forEach((ev) => {
+    const bucket = evidenceBySkillId.get(ev.skill_id) || {
+      vacancies: [],
+      mentorReviews: [],
+    };
+    if (ev.source_type === 'vacancy') {
+      const vac = vacancyById.get(ev.source_id);
+      bucket.vacancies.push({
+        id: ev.id,
+        excerpt: ev.excerpt,
+        companyName: vac ? vac.company_name : 'Работодатель Атырауской области',
+        title: vac ? vac.title : '',
+        source: vac ? vac.source : 'enbek.kz',
+        url: vac ? vac.url : '#',
+        isDemo: vac ? Boolean(vac.is_demo) : false,
+      });
+    } else if (ev.source_type === 'mentor_review') {
+      const rev = reviewById.get(ev.source_id);
+      bucket.mentorReviews.push({
+        id: ev.id,
+        excerpt: ev.excerpt,
+        companyName: rev ? rev.company_name : 'База практики',
+        studentRole: rev ? rev.student_role : 'Практикант',
+        isDemo: rev ? Boolean(rev.is_demo) : true,
+      });
+    }
+    evidenceBySkillId.set(ev.skill_id, bucket);
   });
 
-  const frequencyMap = new Map();
-  vacancies.forEach((vacancy) => {
-    const list = Array.isArray(vacancy.skills) ? vacancy.skills : [];
-    list.forEach((rawSkill) => {
-      const normalized = rawSkill.trim();
-      if (!normalized) return;
-      const key = normalized.toLowerCase();
-      const existing = frequencyMap.get(key) || {
-        name: normalized,
-        count: 0,
-        sources: new Set(),
-      };
-      existing.count += 1;
-      if (vacancy.source) {
-        existing.sources.add(vacancy.source);
+  const enrichedSkills = skills.map((skill) => {
+    const mod = moduleById.get(skill.covered_module_id) || null;
+    const grouped = evidenceBySkillId.get(skill.id) || {
+      vacancies: [],
+      mentorReviews: [],
+    };
+
+    const matchedPrimaryEmployers = new Set(
+      grouped.vacancies.map((v) => v.companyName).filter(Boolean)
+    );
+    primaryVacancies.forEach((vac) => {
+      if (matchesSkillTerms(vac.requirements_text, skill)) {
+        matchedPrimaryEmployers.add(vac.company_name);
       }
-      frequencyMap.set(key, existing);
     });
-  });
 
-  const totalVacancies = Math.max(vacancies.length, 1);
+    const excludedDuplicatesCount = duplicateVacancies.filter((vac) =>
+      matchesSkillTerms(vac.requirements_text, skill)
+    ).length;
 
-  const items = Array.from(frequencyMap.entries()).map(([key, entry]) => {
-    const coveredModule = coveredMap.get(key) || null;
-    const targetModule = coveredModule || SKILL_MODULE_MAP[entry.name] || 'ПМ 03';
-    const demandPercent = Math.round((entry.count / totalVacancies) * 100);
     return {
-      name: entry.name,
-      count: entry.count,
-      demandPercent,
-      covered: Boolean(coveredModule),
-      moduleCode: targetModule,
-      sources: Array.from(entry.sources),
+      ...skill,
+      moduleCode: mod ? mod.code : '-',
+      moduleName: mod ? mod.name : '-',
+      uniqueEmployersCount: matchedPrimaryEmployers.size,
+      excludedDuplicatesCount,
+      vacancyEvidence: grouped.vacancies,
+      mentorEvidence: grouped.mentorReviews,
+      proposal: proposals.find((p) => p.skill_id === skill.id) || null,
     };
   });
 
-  items.sort((a, b) => {
-    if (a.covered !== b.covered) return a.covered ? 1 : -1;
-    return b.count - a.count;
+  const statusOrder = { missing: 0, partial: 1, covered: 2 };
+  const sortedSkills = [...enrichedSkills].sort((a, b) => {
+    const orderDiff =
+      (statusOrder[a.coverage_status] ?? 3) -
+      (statusOrder[b.coverage_status] ?? 3);
+    if (orderDiff !== 0) return orderDiff;
+    return b.uniqueEmployersCount - a.uniqueEmployersCount;
   });
 
-  const totalSkills = items.length;
-  const coveredCount = items.filter((i) => i.covered).length;
-  const deficitCount = totalSkills - coveredCount;
-  const coverageRate = totalSkills > 0 ? Math.round((coveredCount / totalSkills) * 100) : 0;
+  const topDeficitSkills = sortedSkills
+    .filter((s) => s.coverage_status !== 'covered')
+    .slice(0, 4);
+
+  const deficitSkillsCount = enrichedSkills.filter(
+    (s) => s.coverage_status === 'missing' || s.coverage_status === 'partial'
+  ).length;
 
   return {
-    items,
-    summary: {
-      totalVacancies: vacancies.length,
-      totalSkills,
-      coveredCount,
-      deficitCount,
-      coverageRate,
+    metrics: {
+      totalAnnouncements: vacancies.length,
+      uniqueEmployers: uniqueEmployerSet.size,
+      filteredDuplicates: duplicateVacancies.length,
+      deficitSkillsCount,
     },
+    skills: sortedSkills,
+    topDeficitSkills,
+    evidenceBySkillId,
+    moduleById,
+    proposals,
+    modules,
   };
 }

@@ -5,8 +5,11 @@ import Header from './components/Header';
 import LegalModal from './components/LegalModal';
 import Skeleton from './components/Skeleton';
 import {
+  INITIAL_MENTOR_REVIEWS,
   INITIAL_MODULES,
-  INITIAL_UPDATE_PROPOSALS,
+  INITIAL_MODULE_PROPOSALS,
+  INITIAL_SKILLS,
+  INITIAL_SKILL_EVIDENCE,
   INITIAL_VACANCIES,
   METHODOLOGY_CONTENT,
 } from './data/mockData';
@@ -14,7 +17,7 @@ import HomePage from './pages/HomePage';
 import ModuleUpdatePage from './pages/ModuleUpdatePage';
 import SkillAnalysisPage from './pages/SkillAnalysisPage';
 import {
-  analyzeSkillMatrix,
+  buildAnalyticsState,
   createVacancyRecord,
   fetchPortalData,
 } from './services/analytics';
@@ -23,13 +26,17 @@ export default function App() {
   const [lang, setLang] = useState('ru');
   const [activePage, setActivePage] = useState('home');
   const [loading, setLoading] = useState(true);
-  const [vacancies, setVacancies] = useState(INITIAL_VACANCIES);
-  const [modules, setModules] = useState(INITIAL_MODULES);
-  const [proposals, setProposals] = useState(INITIAL_UPDATE_PROPOSALS);
-  const [dataSource, setDataSource] = useState('local');
 
-  const [selectedModuleCode, setSelectedModuleCode] = useState('ПМ 02');
-  const [prefilledSkill, setPrefilledSkill] = useState('');
+  const [modules, setModules] = useState(INITIAL_MODULES);
+  const [vacancies, setVacancies] = useState(INITIAL_VACANCIES);
+  const [mentorReviews, setMentorReviews] = useState(INITIAL_MENTOR_REVIEWS);
+  const [skills, setSkills] = useState(INITIAL_SKILLS);
+  const [skillEvidence, setSkillEvidence] = useState(INITIAL_SKILL_EVIDENCE);
+  const [proposals, setProposals] = useState(INITIAL_MODULE_PROPOSALS);
+  const [dataSource, setDataSource] = useState('mock');
+
+  const [selectedSkillId, setSelectedSkillId] = useState(1);
+  const [selectedProposalId, setSelectedProposalId] = useState(1);
 
   const [legalDoc, setLegalDoc] = useState(null);
   const [isMethodologyOpen, setIsMethodologyOpen] = useState(false);
@@ -41,7 +48,6 @@ export default function App() {
     source: 'enbek.kz',
     url: '',
     requirements: '',
-    skillsText: '',
   });
   const [submittingVacancy, setSubmittingVacancy] = useState(false);
 
@@ -49,8 +55,11 @@ export default function App() {
     let active = true;
     fetchPortalData().then((res) => {
       if (!active) return;
-      setVacancies(res.vacancies);
       setModules(res.modules);
+      setVacancies(res.vacancies);
+      setMentorReviews(res.mentorReviews);
+      setSkills(res.skills);
+      setSkillEvidence(res.skillEvidence);
       setProposals(res.proposals);
       setDataSource(res.dataSource);
       setLoading(false);
@@ -60,50 +69,46 @@ export default function App() {
     };
   }, []);
 
-  const analysis = useMemo(
-    () => analyzeSkillMatrix(vacancies, modules),
-    [vacancies, modules]
+  const analyticsState = useMemo(
+    () =>
+      buildAnalyticsState({
+        modules,
+        vacancies,
+        mentorReviews,
+        skills,
+        skillEvidence,
+        proposals,
+      }),
+    [modules, vacancies, mentorReviews, skills, skillEvidence, proposals]
   );
 
-  const handleSelectModuleFromHome = (code) => {
-    setSelectedModuleCode(code);
-    setPrefilledSkill('');
-    setActivePage('modules');
+  const handleOpenSkill = (skillId) => {
+    setSelectedSkillId(skillId);
+    setActivePage('analysis');
   };
 
-  const handleProposeUpdate = (moduleCode, skill) => {
-    setSelectedModuleCode(moduleCode);
-    setPrefilledSkill(skill);
+  const handleOpenModuleProposal = (moduleId, skillId) => {
+    const matched =
+      proposals.find((p) => p.skill_id === skillId) ||
+      proposals.find((p) => p.module_id === moduleId) ||
+      proposals[0];
+    if (matched) {
+      setSelectedProposalId(matched.id);
+    }
     setActivePage('modules');
-  };
-
-  const handleAddProposal = (newProposal) => {
-    setProposals((prev) => [
-      {
-        id: `prop-${Date.now()}`,
-        status: 'draft',
-        ...newProposal,
-      },
-      ...prev,
-    ]);
   };
 
   const handleCreateVacancy = async (e) => {
     e.preventDefault();
     if (!vacancyForm.company.trim() || !vacancyForm.title.trim()) return;
     setSubmittingVacancy(true);
-    const parsedSkills = vacancyForm.skillsText
-      .split(',')
-      .map((s) => s.trim())
-      .filter(Boolean);
 
     const { record } = await createVacancyRecord({
       company: vacancyForm.company,
       title: vacancyForm.title,
       source: vacancyForm.source,
-      url: vacancyForm.url || 'https://www.enbek.kz/',
+      url: vacancyForm.url,
       requirements: vacancyForm.requirements,
-      skills: parsedSkills,
     });
 
     setVacancies((prev) => [record, ...prev]);
@@ -113,7 +118,6 @@ export default function App() {
       source: 'enbek.kz',
       url: '',
       requirements: '',
-      skillsText: '',
     });
     setSubmittingVacancy(false);
     setIsAddVacancyOpen(false);
@@ -138,30 +142,25 @@ export default function App() {
         ) : activePage === 'home' ? (
           <HomePage
             lang={lang}
-            modules={modules}
-            vacancies={vacancies}
-            analysis={analysis}
+            analyticsState={analyticsState}
             dataSource={dataSource}
-            onNavigate={setActivePage}
-            onSelectModule={handleSelectModuleFromHome}
+            onOpenSkill={handleOpenSkill}
           />
         ) : activePage === 'analysis' ? (
           <SkillAnalysisPage
             lang={lang}
-            analysis={analysis}
-            onOpenAddVacancy={() => setIsAddVacancyOpen(true)}
-            onProposeUpdate={handleProposeUpdate}
+            analyticsState={analyticsState}
+            selectedSkillId={selectedSkillId}
+            onSelectSkillId={setSelectedSkillId}
+            onBackHome={() => setActivePage('home')}
+            onOpenModuleProposal={handleOpenModuleProposal}
           />
         ) : (
           <ModuleUpdatePage
             lang={lang}
-            modules={modules}
-            proposals={proposals}
-            analysis={analysis}
-            selectedModuleCode={selectedModuleCode}
-            prefilledSkill={prefilledSkill}
-            onSelectModuleCode={setSelectedModuleCode}
-            onAddProposal={handleAddProposal}
+            analyticsState={analyticsState}
+            selectedProposalId={selectedProposalId}
+            onSelectProposalId={setSelectedProposalId}
           />
         )}
       </main>
@@ -312,26 +311,12 @@ export default function App() {
 
               <div className="space-y-1">
                 <label className="block text-xs font-medium text-[#5A6472]">
-                  Ключевые навыки (через запятую)
-                </label>
-                <input
-                  type="text"
-                  required
-                  placeholder="Siemens TIA Portal, Взрывозащита Ex, HART-коммуникатор"
-                  value={vacancyForm.skillsText}
-                  onChange={(e) =>
-                    setVacancyForm((f) => ({ ...f, skillsText: e.target.value }))
-                  }
-                  className="w-full px-3 py-1.5 bg-[#FFFFFF] border border-[#D9DDE3] rounded-[2px] focus:outline-none focus:border-[#1E3A5F]"
-                />
-              </div>
-
-              <div className="space-y-1">
-                <label className="block text-xs font-medium text-[#5A6472]">
                   Требования и обязанности
                 </label>
                 <textarea
                   rows={3}
+                  required
+                  placeholder="Например: диагностика ПЛК Siemens, проверка токовой петли 4-20 мА, взрывозащита Ex..."
                   value={vacancyForm.requirements}
                   onChange={(e) =>
                     setVacancyForm((f) => ({
