@@ -1,0 +1,49 @@
+{
+  "version": "ef49ab870c27522096c9f61742fc28a1a91515b76698be0d6838960bae5235e6",
+  "batchId": "b9170a209002e2cc5b3b6eb393947a67e378c464c92701d1a190ecc995494fd6",
+  "total": 3,
+  "results": [
+    {
+      "id": "189777bd729d282d24b6ddfc7b168280ba2fb3c958b6ee2690d28db6db9d86bb",
+      "key": "f09a39c712ea53bb8e1596f3307aedefb306d5f62b2533ec0ddfed323b73564b",
+      "status": "ok",
+      "attempts": 1,
+      "answer": {
+        "action": "same",
+        "object": "same",
+        "test": "full",
+        "reason": "verified"
+      },
+      "checksum": "9a17813fb6adcae56e87e77073c5664c77e135aae89e7e7c028a886da418353b",
+      "seconds": 53.828
+    },
+    {
+      "id": "26a83cdbb7cbeb3874000a662de558d480119307169d2d6f461e706f40ac489a",
+      "key": "bb7157c1beb108ca3545eeeb209aaa00ee68911dff0fb1d084deced5a9e76e0f",
+      "status": "ok",
+      "attempts": 1,
+      "answer": {
+        "action": "none",
+        "object": "other",
+        "test": "none",
+        "reason": "different_object"
+      },
+      "checksum": "23f4aeacda5f3e61dc36c2c3bc2a1e28801464d34bf951a26c1e993f65b6102c",
+      "seconds": 30.625
+    },
+    {
+      "id": "1aeccd739487d0718fabe5cecbba6759d4f6d422d4c3c3b9d64890bf1a2d2152",
+      "key": "2f6a4a3c7644d78157c52b7c6f4531708be6c220d831b11f3ce73a80d77d25a4",
+      "status": "ok",
+      "attempts": 1,
+      "answer": {
+        "action": "none",
+        "object": "same",
+        "test": "none",
+        "reason": "different_task"
+      },
+      "checksum": "2da5c2df61d9aadfbb2272f8bea7ba068fc6711f592e8420caf1ff33089e0650",
+      "seconds": 22.896
+    }
+  ]
+}
