@@ -1,0 +1,4618 @@
+{
+  "profile": {
+    "region": "Атырауская область",
+    "industry": "Нефтегазовая промышленность",
+    "specialtyCode": "07140100",
+    "qualificationCode": "4S07140102"
+  },
+  "analysisKey": "6996989e22ef4238f6f7f064201055da4c39a22b07d04b30888bd4c92fed05a8",
+  "factsKey": "f59d7e9379699fe7ff7e4e00fcbcdbeb0da75fdb5194b2aa9d513f0aa56ae84a",
+  "capturedOn": "2026-12-17",
+  "pending": [],
+  "complete": true,
+  "schemaVersion": "talap-demand-1",
+  "rulesVersion": "1.0.0",
+  "filters": {
+    "statuses": [
+      "active",
+      "archived",
+      "suspended"
+    ],
+    "roles": [
+      "agency",
+      "direct",
+      "unknown"
+    ]
+  },
+  "demandKey": "1bd019ad16f0175bbaccac8e64e1d69a0fd3a740fd321b022a3cc6934ba65414",
+  "summary": {
+    "all": {
+      "publications": 21,
+      "groups": 21,
+      "publishers": 13,
+      "direct": 5,
+      "byStatus": {
+        "active": 5,
+        "archived": 15,
+        "suspended": 1
+      }
+    },
+    "selected": {
+      "concepts": 40,
+      "publications": 15,
+      "groups": 15,
+      "publishers": 9,
+      "verifiedEmployers": 4,
+      "activeEmployers": 0
+    }
+  },
+  "rows": [
+    {
+      "conceptId": "verify/automation",
+      "label": "Проверка средств автоматики",
+      "publications": [
+        "vac-003",
+        "vac-015"
+      ],
+      "evidenceIds": [
+        "600e0478735d6fcf8f4812663e1ca8e333d3c8c7a124835e8d50a9a2ee73fab4",
+        "8c8d13c5758cb71ee1d0283b3c1fdc790e243d8403688195b4695e4ce78fb656"
+      ],
+      "groups": [
+        "vac-003",
+        "vac-015"
+      ],
+      "publishers": [
+        "emp-bol",
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-003",
+          "vac-015"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-003",
+        "vac-015"
+      ],
+      "counts": {
+        "publications": 2,
+        "groups": 2,
+        "publishers": 2,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        2
+      ],
+      "rank": 1,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "adjust/instrument",
+      "label": "Регулировка приборов",
+      "publications": [
+        "vac-004"
+      ],
+      "evidenceIds": [
+        "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2"
+      ],
+      "groups": [
+        "vac-004"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-004"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-004"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 2,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "adjust/regulator",
+      "label": "Регулировка регуляторов",
+      "publications": [
+        "vac-004"
+      ],
+      "evidenceIds": [
+        "a4198a857cb5129779474a5f291026e88d47c5c4ed2605183afa23cfafa379eb"
+      ],
+      "groups": [
+        "vac-004"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-004"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-004"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 3,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "assemble/connection-circuit",
+      "label": "Монтаж схем соединений",
+      "publications": [
+        "vac-005"
+      ],
+      "evidenceIds": [
+        "a2f3cee35aae2807ba5c8a1679008cb13665dea962f14063586cbf330bd48d90"
+      ],
+      "groups": [
+        "vac-005"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-005"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-005"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 4,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "calculate/absolute-error",
+      "label": "Расчёт абсолютной погрешности",
+      "publications": [
+        "vac-005"
+      ],
+      "evidenceIds": [
+        "ff70541827719c3916ddf0611108032291dfc6ae81b0a754d16046a3a9f4ff6c"
+      ],
+      "groups": [
+        "vac-005"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-005"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-005"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 5,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "calculate/relative-error",
+      "label": "Расчёт относительной погрешности",
+      "publications": [
+        "vac-005"
+      ],
+      "evidenceIds": [
+        "ecaef72dbaf658e5052f009d715764c4d932a9e54ede2737c4d0c2dc6837eed4"
+      ],
+      "groups": [
+        "vac-005"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-005"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-005"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 6,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "calibrate/equipment",
+      "label": "Калибровка оборудования",
+      "publications": [
+        "vac-019"
+      ],
+      "evidenceIds": [
+        "6cf7c9adbed2214ec13b2f22e918591bee85e750b83362c2f78ea106a7a1abfc"
+      ],
+      "groups": [
+        "vac-019"
+      ],
+      "publishers": [
+        "emp-kpi"
+      ],
+      "verifiedEmployers": [
+        "emp-kpi"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-kpi"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-019"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-kpi"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-019"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 7,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "calibrate/measuring-device",
+      "label": "Калибровка средств измерений",
+      "publications": [
+        "vac-009"
+      ],
+      "evidenceIds": [
+        "51eec52e16555107ee7698dd0344fc2ecd3372b3333544a56060f471891efdaa"
+      ],
+      "groups": [
+        "vac-009"
+      ],
+      "publishers": [
+        "emp-kus"
+      ],
+      "verifiedEmployers": [
+        "emp-kus"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-kus"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-009"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-kus"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-009"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 8,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "configure/automation",
+      "label": "Настройка средств автоматики",
+      "publications": [
+        "vac-003"
+      ],
+      "evidenceIds": [
+        "5cfd1045a6f7e3b8693eda2d00ba2459c9db0463391822007c995787918bf7a9"
+      ],
+      "groups": [
+        "vac-003"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-003"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-003"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 9,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "deploy/automation",
+      "label": "Внедрение средств автоматики",
+      "publications": [
+        "vac-003"
+      ],
+      "evidenceIds": [
+        "1c73bd33d89c30fd981f32d5724b74b93098259330c751793d0afab1c0c34f95"
+      ],
+      "groups": [
+        "vac-003"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-003"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-003"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 10,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "deploy/process-control",
+      "label": "Внедрение АСУ ТП",
+      "publications": [
+        "vac-008"
+      ],
+      "evidenceIds": [
+        "c174d068f9cb383574bd98c9f3b7253716c53c5a17c904260d87f0411015e06d"
+      ],
+      "groups": [
+        "vac-008"
+      ],
+      "publishers": [
+        "emp-emg"
+      ],
+      "verifiedEmployers": [
+        "emp-emg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-emg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-008"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-emg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-008"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 11,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "deploy/project",
+      "label": "Внедрение проекта",
+      "publications": [
+        "vac-008"
+      ],
+      "evidenceIds": [
+        "ed33473b16540906b76335a813edb200f2a1bdc33921cd027a9c6fa7ed338f50"
+      ],
+      "groups": [
+        "vac-008"
+      ],
+      "publishers": [
+        "emp-emg"
+      ],
+      "verifiedEmployers": [
+        "emp-emg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-emg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-008"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-emg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-008"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 12,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "develop/project",
+      "label": "Разработка проекта",
+      "publications": [
+        "vac-008"
+      ],
+      "evidenceIds": [
+        "f7dae4c6fd99209e59dc8694d367607f60a390b23826ee77c8f684fac8c9914d"
+      ],
+      "groups": [
+        "vac-008"
+      ],
+      "publishers": [
+        "emp-emg"
+      ],
+      "verifiedEmployers": [
+        "emp-emg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-emg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-008"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-emg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-008"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 13,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "draft/connection-circuit",
+      "label": "Составление схем соединений",
+      "publications": [
+        "vac-005"
+      ],
+      "evidenceIds": [
+        "b74ed1daaaa67ee39cf8427ad6426c85b104aff2c1dd07dc2febcea471405259"
+      ],
+      "groups": [
+        "vac-005"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-005"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-005"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 14,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "install/measuring-device",
+      "label": "Монтаж средств измерений",
+      "publications": [
+        "vac-009"
+      ],
+      "evidenceIds": [
+        "46b04abb9bf4b90f76ffd5edd68ae16c94dcabe1595ac3bfae0408dfa403d766"
+      ],
+      "groups": [
+        "vac-009"
+      ],
+      "publishers": [
+        "emp-kus"
+      ],
+      "verifiedEmployers": [
+        "emp-kus"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-kus"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-009"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-kus"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-009"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 15,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "monitor/process-control",
+      "label": "Мониторинг АСУ ТП",
+      "publications": [
+        "vac-020"
+      ],
+      "evidenceIds": [
+        "b1863292c7e4232a8c2966dd7fe7584f2b280353265593ef5fc6a07c25246d95"
+      ],
+      "groups": [
+        "vac-020"
+      ],
+      "publishers": [
+        "emp-emg"
+      ],
+      "verifiedEmployers": [
+        "emp-emg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-emg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-020"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-emg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-020"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 16,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "repair/instrumentation",
+      "label": "Ремонт КИПиА",
+      "publications": [
+        "vac-009"
+      ],
+      "evidenceIds": [
+        "851e6ab00dc8d0173758dd42bbb64b17a78e577c081cd97a46e3b3f9346ee4c2"
+      ],
+      "groups": [
+        "vac-009"
+      ],
+      "publishers": [
+        "emp-kus"
+      ],
+      "verifiedEmployers": [
+        "emp-kus"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-kus"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-009"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-kus"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-009"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 17,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "service/automation",
+      "label": "Обслуживание средств автоматики",
+      "publications": [
+        "vac-003"
+      ],
+      "evidenceIds": [
+        "2adcd7cd05cc78d4483290af1f1beeea1d2ee4f807c0e2857f64e351c26f8c1f"
+      ],
+      "groups": [
+        "vac-003"
+      ],
+      "publishers": [
+        "emp-umg"
+      ],
+      "verifiedEmployers": [
+        "emp-umg"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-umg"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-003"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-umg"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-003"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 18,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "use/communicator",
+      "label": "Применение коммуникатора",
+      "publications": [
+        "vac-009"
+      ],
+      "evidenceIds": [
+        "58a95f287737453525e95586166860d8afbc8537e4cdec3e60b9c23cdd60759b"
+      ],
+      "groups": [
+        "vac-009"
+      ],
+      "publishers": [
+        "emp-kus"
+      ],
+      "verifiedEmployers": [
+        "emp-kus"
+      ],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": [
+          "emp-kus"
+        ]
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-009"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [
+          "emp-kus"
+        ],
+        "agency": [],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-009"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 1,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        1,
+        1
+      ],
+      "rank": 19,
+      "note": "Прямые подтверждения только в архиве"
+    },
+    {
+      "conceptId": "diagnose/plc",
+      "label": "Диагностика ПЛК",
+      "publications": [
+        "vac-001",
+        "vac-002"
+      ],
+      "evidenceIds": [
+        "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d",
+        "c0701f5cb93e703e1ee3cec10d7c2b90c26e149bd4adc09a67bd95d17a414bb9"
+      ],
+      "groups": [
+        "vac-001",
+        "vac-002"
+      ],
+      "publishers": [
+        "emp-bol",
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001",
+          "vac-002"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001",
+        "vac-002"
+      ],
+      "counts": {
+        "publications": 2,
+        "groups": 2,
+        "publishers": 2,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        2
+      ],
+      "rank": 20,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "calibrate/automation",
+      "label": "Калибровка средств автоматики",
+      "publications": [
+        "vac-015"
+      ],
+      "evidenceIds": [
+        "d51aeae6c7ccfed964da52e5bc2a0c8d6fe4d9feaa7868e0fcc62ca41f5d39ba"
+      ],
+      "groups": [
+        "vac-015"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-015"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-015"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 21,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "calibrate/digital-positioner",
+      "label": "Калибровка цифровых позиционеров",
+      "publications": [
+        "vac-017"
+      ],
+      "evidenceIds": [
+        "ebf442e045f7593cfcb0d667050fbe4f2861dc20723a83123972822b780f87da"
+      ],
+      "groups": [
+        "vac-017"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-017"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-017"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 22,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "commission/instrumentation",
+      "label": "Наладка КИПиА",
+      "publications": [
+        "vac-010"
+      ],
+      "evidenceIds": [
+        "12dcf5e0782d667c2b54085929df050c41d3c03a9cc31e391841cb9dd0dcfbc9"
+      ],
+      "groups": [
+        "vac-010"
+      ],
+      "publishers": [
+        "emp-silleno"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [
+          "vac-010"
+        ],
+        "archived": [],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-silleno"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-010"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 23,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "configure/digital-positioner",
+      "label": "Настройка цифровых позиционеров",
+      "publications": [
+        "vac-017"
+      ],
+      "evidenceIds": [
+        "18ecf8b09dd2e1c0997e31201f0cb529ef8a2fc4ce88df0bb3bfa23e319f5a62"
+      ],
+      "groups": [
+        "vac-017"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-017"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-017"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 24,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "configure/plc",
+      "label": "Настройка ПЛК",
+      "publications": [
+        "vac-002"
+      ],
+      "evidenceIds": [
+        "ddef719ac0aaa43caee53b1e51fe75ac872d69be4617998508959b6349d115c5"
+      ],
+      "groups": [
+        "vac-002"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-002"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-002"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 25,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "diagnose/digital-positioner",
+      "label": "Диагностика цифровых позиционеров",
+      "publications": [
+        "vac-017"
+      ],
+      "evidenceIds": [
+        "43b570611b5e823abbf00125cc514116b7f7a5059d3cf471e78f6355a330507b"
+      ],
+      "groups": [
+        "vac-017"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-017"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-017"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 26,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "diagnose/instrumentation",
+      "label": "Диагностика КИПиА",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "8a17fe1d732f993d1b5d781008c33342530a4a6fa8a09916c20ceb29fe850584"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 27,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "diagnose/process-control",
+      "label": "Диагностика АСУ ТП",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "3c4b61b2ac1966d7106c6521c2e9dbddf9f54805f301e2925fa371ac83cb127b"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 28,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "diagnose/scada",
+      "label": "Диагностика SCADA",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "4b4a75bfcd0b8aa306c356137bddd67ccd6cfcdef088b64758d4ef3f296cd7fa"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 29,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "install/instrumentation",
+      "label": "Монтаж КИПиА",
+      "publications": [
+        "vac-014"
+      ],
+      "evidenceIds": [
+        "afe438c28da0ea33c8429113f15d0de5db2b69ae23f73db2e2040e1a7efc9ef2"
+      ],
+      "groups": [
+        "vac-014"
+      ],
+      "publishers": [
+        "emp-ists"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [
+          "vac-014"
+        ],
+        "archived": [],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-ists"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-014"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 30,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "operate/analysers",
+      "label": "Эксплуатация анализаторов",
+      "publications": [
+        "vac-018"
+      ],
+      "evidenceIds": [
+        "5da3b0b6127aaf900291b80cb8dd3d084ef9c1ef9fdb5eb42fd6870e4ef66ec4"
+      ],
+      "groups": [
+        "vac-018"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-018"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-018"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 31,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "program/plc",
+      "label": "Программирование ПЛК",
+      "publications": [
+        "vac-002"
+      ],
+      "evidenceIds": [
+        "276fa3749570b1359b03df87eb1d248604e7f788ac5cd6d4f3b819de6435be6a"
+      ],
+      "groups": [
+        "vac-002"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-002"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-002"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 32,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "remove/instrumentation",
+      "label": "Демонтаж КИПиА",
+      "publications": [
+        "vac-014"
+      ],
+      "evidenceIds": [
+        "808b40703ae29ea30eb10bf0da1bb59be7e00b2ee28e7cb8086b503dbea0bd1f"
+      ],
+      "groups": [
+        "vac-014"
+      ],
+      "publishers": [
+        "emp-ists"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [
+          "vac-014"
+        ],
+        "archived": [],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-ists"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-014"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 33,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "repair/automation",
+      "label": "Ремонт средств автоматики",
+      "publications": [
+        "vac-015"
+      ],
+      "evidenceIds": [
+        "9143551a475533c4a2521b68f45ba30523aaf8926c6d1e39d7fca1450c035fbd"
+      ],
+      "groups": [
+        "vac-015"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-015"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-015"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 34,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "service/instrumentation",
+      "label": "Обслуживание КИПиА",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "f5f043dc4c8c9eb5f14e1d09983dbb422497bc5c1057701b5ddd3a6e48dd0254"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 35,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "service/plc",
+      "label": "Обслуживание ПЛК",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "b76ec4740e0992e70b4c632c29e6c85671d5c583faf55b0ca68c57cbf2c1bbc0"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 36,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "service/process-control",
+      "label": "Обслуживание АСУ ТП",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "83a49a603dfeff0e8641b67a07ea4b42f7bd95972615ced3689d0eba6f374c30"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 37,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "service/scada",
+      "label": "Обслуживание SCADA",
+      "publications": [
+        "vac-001"
+      ],
+      "evidenceIds": [
+        "06b33827a17e0c7bbeb38966b8fede7d5d3030fa4c6f0acc8915e11d10d0cc6d"
+      ],
+      "groups": [
+        "vac-001"
+      ],
+      "publishers": [
+        "emp-iq"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-001"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-iq"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-001"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 38,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "upgrade/plc",
+      "label": "Модернизация ПЛК",
+      "publications": [
+        "vac-002"
+      ],
+      "evidenceIds": [
+        "04b368edfc2a3d7a62fcc34cda7220f2fff58a5650c78b8317fa9fdaf5581fe3"
+      ],
+      "groups": [
+        "vac-002"
+      ],
+      "publishers": [
+        "emp-bol"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [
+          "vac-002"
+        ],
+        "suspended": []
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [
+          "emp-bol"
+        ],
+        "unknown": []
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [
+        "vac-002"
+      ],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        1
+      ],
+      "rank": 39,
+      "note": "Прямых нанимателей не подтверждено"
+    },
+    {
+      "conceptId": "diagnose/plc-logic",
+      "label": "Диагностика логики ПЛК",
+      "publications": [
+        "vac-021"
+      ],
+      "evidenceIds": [
+        "a564235a94ee933e463dc2b2fbe4531942eb491bc651ca560c54636e9375c1a1"
+      ],
+      "groups": [
+        "vac-021"
+      ],
+      "publishers": [
+        "emp-sba"
+      ],
+      "verifiedEmployers": [],
+      "verifiedByStatus": {
+        "active": [],
+        "archived": []
+      },
+      "byStatus": {
+        "active": [],
+        "archived": [],
+        "suspended": [
+          "vac-021"
+        ]
+      },
+      "byRole": {
+        "direct": [],
+        "agency": [],
+        "unknown": [
+          "emp-sba"
+        ]
+      },
+      "activeEmployers": [],
+      "eligibleGroups": [],
+      "counts": {
+        "publications": 1,
+        "groups": 1,
+        "publishers": 1,
+        "verifiedEmployers": 0,
+        "activeEmployers": 0
+      },
+      "score": [
+        0,
+        0,
+        0
+      ],
+      "rank": null,
+      "note": "Только приостановленные публикации"
+    }
+  ],
+  "proof": {
+    "04b368edfc2a3d7a62fcc34cda7220f2fff58a5650c78b8317fa9fdaf5581fe3": {
+      "evidenceId": "04b368edfc2a3d7a62fcc34cda7220f2fff58a5650c78b8317fa9fdaf5581fe3",
+      "sourceType": "vacancy",
+      "sourceId": "vac-002",
+      "fragmentId": "frag-vac-002",
+      "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+      "start": 0,
+      "end": 100,
+      "language": "en",
+      "kind": "action",
+      "action": "upgrade",
+      "object": "Rockwell Automation Allen-Bradley",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "upgrade",
+          "o": "Rockwell Automation Allen-Bradley"
+        },
+        {
+          "a": "upgrade",
+          "o": "Siemens"
+        },
+        {
+          "a": "upgrade",
+          "o": "HIMA"
+        }
+      ],
+      "conceptId": "upgrade/plc",
+      "canonicalLabel": "Модернизация ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-002",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "02154773f5a65d24fdc62a7da7ae1033e3ead76cc561a4d1744b894eec567bc9",
+      "extractionKey": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "06b33827a17e0c7bbeb38966b8fede7d5d3030fa4c6f0acc8915e11d10d0cc6d": {
+      "evidenceId": "06b33827a17e0c7bbeb38966b8fede7d5d3030fa4c6f0acc8915e11d10d0cc6d",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "обслуживать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "обслуживать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "service/scada",
+      "canonicalLabel": "Обслуживание SCADA",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "cf3e848a908e8ef90ff22ff9c9393e7cededf8f7d79a033b37415a9c42416fde",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "12dcf5e0782d667c2b54085929df050c41d3c03a9cc31e391841cb9dd0dcfbc9": {
+      "evidenceId": "12dcf5e0782d667c2b54085929df050c41d3c03a9cc31e391841cb9dd0dcfbc9",
+      "sourceType": "vacancy",
+      "sourceId": "vac-010",
+      "fragmentId": "frag-vac-010",
+      "quote": "Участие в приемке, входном контроле, монтаже, наладке и пусконаладочных работах электрооборудования, систем управления, КИПиА и SCADA",
+      "start": 0,
+      "end": 133,
+      "language": "mixed",
+      "kind": "action",
+      "action": "участие",
+      "object": "наладке",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "участие",
+          "o": "наладке"
+        },
+        {
+          "a": "участие",
+          "o": "пусконаладочных работах"
+        }
+      ],
+      "conceptId": "commission/instrumentation",
+      "canonicalLabel": "Наладка КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://kz.joblum.com/job/koordinator-po-emr-i-kipia/2085768",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-12-07",
+      "primaryId": "vac-010",
+      "employer_id": "emp-silleno",
+      "status": "active",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "e74f7033c9adf3cefa951c9d289ddae373b9e101ba934885c1ab61a42c07674f",
+      "extractionKey": "86b83a55f9188ff34f6bc5b6c4ee904acb5b031245b673662693544091d3b07f",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "18ecf8b09dd2e1c0997e31201f0cb529ef8a2fc4ce88df0bb3bfa23e319f5a62": {
+      "evidenceId": "18ecf8b09dd2e1c0997e31201f0cb529ef8a2fc4ce88df0bb3bfa23e319f5a62",
+      "sourceType": "vacancy",
+      "sourceId": "vac-017",
+      "fragmentId": "frag-vac-017",
+      "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "performs",
+      "object": "configuration",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "performs",
+          "o": "configuration"
+        },
+        {
+          "a": "performs",
+          "o": "setup"
+        }
+      ],
+      "conceptId": "configure/digital-positioner",
+      "canonicalLabel": "Настройка цифровых позиционеров",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/8213?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-017",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "53cecea79ff99f7613be85f3ad3920c4e92629e357fff02ca31e9d7d4e31d372",
+      "extractionKey": "383e1df557167ef0df060fb09f517250e9cca3e3f16c44ed2a9996c96fcabac2",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "1c73bd33d89c30fd981f32d5724b74b93098259330c751793d0afab1c0c34f95": {
+      "evidenceId": "1c73bd33d89c30fd981f32d5724b74b93098259330c751793d0afab1c0c34f95",
+      "sourceType": "vacancy",
+      "sourceId": "vac-003",
+      "fragmentId": "frag-vac-003",
+      "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+      "start": 0,
+      "end": 175,
+      "language": "ru",
+      "kind": "action",
+      "action": "внедрение",
+      "object": "средств автоматического регулирования",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "внедрение",
+          "o": "средств автоматического регулирования"
+        }
+      ],
+      "conceptId": "deploy/automation",
+      "canonicalLabel": "Внедрение средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2023-10-16",
+      "primaryId": "vac-003",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "89962b232a2e9dde5f7fc0fb8c4f216189ba7b2d90f3b8fda11d142602e5753e",
+      "extractionKey": "0c71daafcf958525e4ef777f027556af73f2458eb787fc51bdca6a2767d3cf7e",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "276fa3749570b1359b03df87eb1d248604e7f788ac5cd6d4f3b819de6435be6a": {
+      "evidenceId": "276fa3749570b1359b03df87eb1d248604e7f788ac5cd6d4f3b819de6435be6a",
+      "sourceType": "vacancy",
+      "sourceId": "vac-002",
+      "fragmentId": "frag-vac-002",
+      "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+      "start": 0,
+      "end": 100,
+      "language": "en",
+      "kind": "action",
+      "action": "program",
+      "object": "Rockwell Automation Allen-Bradley",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "program",
+          "o": "Rockwell Automation Allen-Bradley"
+        },
+        {
+          "a": "program",
+          "o": "Siemens"
+        },
+        {
+          "a": "program",
+          "o": "HIMA"
+        }
+      ],
+      "conceptId": "program/plc",
+      "canonicalLabel": "Программирование ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-002",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "30c040d9e7cc598878cf931a902608e83fa61047e6f782bfdcb5f22a30d2a672",
+      "extractionKey": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "2adcd7cd05cc78d4483290af1f1beeea1d2ee4f807c0e2857f64e351c26f8c1f": {
+      "evidenceId": "2adcd7cd05cc78d4483290af1f1beeea1d2ee4f807c0e2857f64e351c26f8c1f",
+      "sourceType": "vacancy",
+      "sourceId": "vac-003",
+      "fragmentId": "frag-vac-003",
+      "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+      "start": 0,
+      "end": 175,
+      "language": "ru",
+      "kind": "action",
+      "action": "обслуживание",
+      "object": "средств автоматики",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "обслуживание",
+          "o": "средств автоматики"
+        }
+      ],
+      "conceptId": "service/automation",
+      "canonicalLabel": "Обслуживание средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2023-10-16",
+      "primaryId": "vac-003",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "d8051b3fa051091daef51c7f3ef092d3bc943aedcda5f036f2f202446b23aae1",
+      "extractionKey": "0c71daafcf958525e4ef777f027556af73f2458eb787fc51bdca6a2767d3cf7e",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "3c4b61b2ac1966d7106c6521c2e9dbddf9f54805f301e2925fa371ac83cb127b": {
+      "evidenceId": "3c4b61b2ac1966d7106c6521c2e9dbddf9f54805f301e2925fa371ac83cb127b",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "диагностировать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "диагностировать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "diagnose/process-control",
+      "canonicalLabel": "Диагностика АСУ ТП",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "a48d81945380499620b41e1af30ac231c6084b16c569cffc73c1410424bbf99a",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "43b570611b5e823abbf00125cc514116b7f7a5059d3cf471e78f6355a330507b": {
+      "evidenceId": "43b570611b5e823abbf00125cc514116b7f7a5059d3cf471e78f6355a330507b",
+      "sourceType": "vacancy",
+      "sourceId": "vac-017",
+      "fragmentId": "frag-vac-017",
+      "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "performs",
+      "object": "diagnostics",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "performs",
+          "o": "diagnostics"
+        }
+      ],
+      "conceptId": "diagnose/digital-positioner",
+      "canonicalLabel": "Диагностика цифровых позиционеров",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/8213?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-017",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "338bcd1ff1f1b0d5ca67ffd9be0570edd0c9ff59d5a0b448e99e123723ac65f7",
+      "extractionKey": "383e1df557167ef0df060fb09f517250e9cca3e3f16c44ed2a9996c96fcabac2",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "46b04abb9bf4b90f76ffd5edd68ae16c94dcabe1595ac3bfae0408dfa403d766": {
+      "evidenceId": "46b04abb9bf4b90f76ffd5edd68ae16c94dcabe1595ac3bfae0408dfa403d766",
+      "sourceType": "vacancy",
+      "sourceId": "vac-009",
+      "fragmentId": "frag-vac-009",
+      "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+      "start": 0,
+      "end": 194,
+      "language": "mixed",
+      "kind": "action",
+      "action": "монтаж",
+      "object": "средств измерений",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "монтаж",
+          "o": "средств измерений"
+        }
+      ],
+      "conceptId": "install/measuring-device",
+      "canonicalLabel": "Монтаж средств измерений",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-04-02",
+      "primaryId": "vac-009",
+      "employer_id": "emp-kus",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-kus",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "d9ef08ee17875fea03de52229f9614e984bcaae721d4b2cd6902a388f54c5640",
+      "extractionKey": "d1ebc6a59f87068c73649dd1f37ffd8f5ba9b98ed6f0f6d73bd3728226af8107",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "4b4a75bfcd0b8aa306c356137bddd67ccd6cfcdef088b64758d4ef3f296cd7fa": {
+      "evidenceId": "4b4a75bfcd0b8aa306c356137bddd67ccd6cfcdef088b64758d4ef3f296cd7fa",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "диагностировать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "диагностировать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "diagnose/scada",
+      "canonicalLabel": "Диагностика SCADA",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "66786f62b3e511cce5fdecfa2f7f7f146c9daa883882bd207de06afe6ce17e5f",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "51eec52e16555107ee7698dd0344fc2ecd3372b3333544a56060f471891efdaa": {
+      "evidenceId": "51eec52e16555107ee7698dd0344fc2ecd3372b3333544a56060f471891efdaa",
+      "sourceType": "vacancy",
+      "sourceId": "vac-009",
+      "fragmentId": "frag-vac-009",
+      "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+      "start": 0,
+      "end": 194,
+      "language": "mixed",
+      "kind": "action",
+      "action": "калибровка",
+      "object": "средств измерений",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "калибровка",
+          "o": "средств измерений"
+        }
+      ],
+      "conceptId": "calibrate/measuring-device",
+      "canonicalLabel": "Калибровка средств измерений",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-04-02",
+      "primaryId": "vac-009",
+      "employer_id": "emp-kus",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-kus",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "19a1cd0e77ae4a6f6ebb365a1a2fdbc6fa4aefd95ee7d4e77d618253468e35e1",
+      "extractionKey": "d1ebc6a59f87068c73649dd1f37ffd8f5ba9b98ed6f0f6d73bd3728226af8107",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "58a95f287737453525e95586166860d8afbc8537e4cdec3e60b9c23cdd60759b": {
+      "evidenceId": "58a95f287737453525e95586166860d8afbc8537e4cdec3e60b9c23cdd60759b",
+      "sourceType": "vacancy",
+      "sourceId": "vac-009",
+      "fragmentId": "frag-vac-009",
+      "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+      "start": 0,
+      "end": 194,
+      "language": "mixed",
+      "kind": "action",
+      "action": "использование",
+      "object": "HART-коммуникатор",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "использование",
+          "o": "HART-коммуникатор"
+        }
+      ],
+      "conceptId": "use/communicator",
+      "canonicalLabel": "Применение коммуникатора",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-04-02",
+      "primaryId": "vac-009",
+      "employer_id": "emp-kus",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-kus",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "bb379a4e96d626c214987fffa373fb0b756b9eab05b44902f1e2d997a5d786f5",
+      "extractionKey": "d1ebc6a59f87068c73649dd1f37ffd8f5ba9b98ed6f0f6d73bd3728226af8107",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "5cfd1045a6f7e3b8693eda2d00ba2459c9db0463391822007c995787918bf7a9": {
+      "evidenceId": "5cfd1045a6f7e3b8693eda2d00ba2459c9db0463391822007c995787918bf7a9",
+      "sourceType": "vacancy",
+      "sourceId": "vac-003",
+      "fragmentId": "frag-vac-003",
+      "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+      "start": 0,
+      "end": 175,
+      "language": "ru",
+      "kind": "action",
+      "action": "настройка",
+      "object": "средств автоматики",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "настройка",
+          "o": "средств автоматики"
+        }
+      ],
+      "conceptId": "configure/automation",
+      "canonicalLabel": "Настройка средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2023-10-16",
+      "primaryId": "vac-003",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "211db43c2c764bbad3d81fe02ea06dd442c1b70bac1df19331bfc877814c562a",
+      "extractionKey": "0c71daafcf958525e4ef777f027556af73f2458eb787fc51bdca6a2767d3cf7e",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "5da3b0b6127aaf900291b80cb8dd3d084ef9c1ef9fdb5eb42fd6870e4ef66ec4": {
+      "evidenceId": "5da3b0b6127aaf900291b80cb8dd3d084ef9c1ef9fdb5eb42fd6870e4ef66ec4",
+      "sourceType": "vacancy",
+      "sourceId": "vac-018",
+      "fragmentId": "frag-vac-018",
+      "quote": "Обязательно обладать навыками мониторинга технического состояния и безопасной эксплуатации поточных анализаторов качества и связанного оборудования, а также принимать меры по устранению неисправностей.",
+      "start": 0,
+      "end": 201,
+      "language": "ru",
+      "kind": "action",
+      "action": "эксплуатация",
+      "object": "поточные анализаторы",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "эксплуатация",
+          "o": "поточные анализаторы"
+        }
+      ],
+      "conceptId": "operate/analysers",
+      "canonicalLabel": "Эксплуатация анализаторов",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/7781",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-018",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "b15decdc3509de7202d6e13226afcfd9a5054e7c757bb1578e7a7a74d0de0e31",
+      "extractionKey": "25669b60896b56dd329bf023fb032aef8fab21b7092e45cdf1add990579d2ffb",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "600e0478735d6fcf8f4812663e1ca8e333d3c8c7a124835e8d50a9a2ee73fab4": {
+      "evidenceId": "600e0478735d6fcf8f4812663e1ca8e333d3c8c7a124835e8d50a9a2ee73fab4",
+      "sourceType": "vacancy",
+      "sourceId": "vac-015",
+      "fragmentId": "frag-vac-015",
+      "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "carries out",
+      "object": "checks",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "carries out",
+          "o": "checks"
+        }
+      ],
+      "conceptId": "verify/automation",
+      "canonicalLabel": "Проверка средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/6541?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-015",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "20d34c3f131f08ea8443c5a030390551eaa21a2db9c40e08f4d044ebd65cab1b",
+      "extractionKey": "c5387e5cfcaff52d8745e6d68d03081bd3524741400d41bd6912d9e35be7706a",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "6cf7c9adbed2214ec13b2f22e918591bee85e750b83362c2f78ea106a7a1abfc": {
+      "evidenceId": "6cf7c9adbed2214ec13b2f22e918591bee85e750b83362c2f78ea106a7a1abfc",
+      "sourceType": "vacancy",
+      "sourceId": "vac-019",
+      "fragmentId": "frag-vac-019",
+      "quote": "Обеспечивать выполнение плановых заданий в установленные сроки, выполнение графиков и калибровки оборудования;",
+      "start": 0,
+      "end": 110,
+      "language": "ru",
+      "kind": "action",
+      "action": "выполнять",
+      "object": "калибровку оборудования",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "выполнять",
+          "o": "калибровку оборудования"
+        }
+      ],
+      "conceptId": "calibrate/equipment",
+      "canonicalLabel": "Калибровка оборудования",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/4901",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-02-02",
+      "primaryId": "vac-019",
+      "employer_id": "emp-kpi",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-kpi",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "e5fc1900cebb0c7c6743dc2dae9c3f36953c2f17648daa03a217ce745c58979b",
+      "extractionKey": "b2dd4afde51688e9a4f8cbcfab2cdb5b395d4ab215892ac91fbd4d6bfdb32a50",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "808b40703ae29ea30eb10bf0da1bb59be7e00b2ee28e7cb8086b503dbea0bd1f": {
+      "evidenceId": "808b40703ae29ea30eb10bf0da1bb59be7e00b2ee28e7cb8086b503dbea0bd1f",
+      "sourceType": "vacancy",
+      "sourceId": "vac-014",
+      "fragmentId": "frag-vac-014",
+      "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+      "start": 0,
+      "end": 68,
+      "language": "ru",
+      "kind": "action",
+      "action": "демонтаж",
+      "object": "КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "демонтаж",
+          "o": "КИПиА"
+        }
+      ],
+      "conceptId": "remove/instrumentation",
+      "canonicalLabel": "Демонтаж КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/6125306/vakansii/140017539",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-12-01",
+      "primaryId": "vac-014",
+      "employer_id": "emp-ists",
+      "status": "active",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "c32625c1b11680654bb1a0287c527fd502ae1ace0f94c8b525e36617734cb1d8",
+      "extractionKey": "fece0f4ea4f7d1c329ba85540fa4e5cd0f6f6f2962fb9238e25551a3c2874011",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "83a49a603dfeff0e8641b67a07ea4b42f7bd95972615ced3689d0eba6f374c30": {
+      "evidenceId": "83a49a603dfeff0e8641b67a07ea4b42f7bd95972615ced3689d0eba6f374c30",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "обслуживать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "обслуживать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "service/process-control",
+      "canonicalLabel": "Обслуживание АСУ ТП",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "d563cb1ac10d572f22259054d66a9ba96652a87fca70a7366a89a3ece3fcd1de",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "851e6ab00dc8d0173758dd42bbb64b17a78e577c081cd97a46e3b3f9346ee4c2": {
+      "evidenceId": "851e6ab00dc8d0173758dd42bbb64b17a78e577c081cd97a46e3b3f9346ee4c2",
+      "sourceType": "vacancy",
+      "sourceId": "vac-009",
+      "fragmentId": "frag-vac-009",
+      "quote": "Навыки монтажа, пуско-наладки, настройки, калибровки и ремонта средств измерений, оборудования КИПиА и программно-технических комплексов АСУ ТП с применением тестовых приборов: HART-коммуникатор",
+      "start": 0,
+      "end": 194,
+      "language": "mixed",
+      "kind": "action",
+      "action": "ремонт",
+      "object": "оборудования КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "ремонт",
+          "o": "оборудования КИПиА"
+        }
+      ],
+      "conceptId": "repair/instrumentation",
+      "canonicalLabel": "Ремонт КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/5814",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-04-02",
+      "primaryId": "vac-009",
+      "employer_id": "emp-kus",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-kus",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "fd794a32852564458122d96596a68812535dadbc32ae106341e051680e0315bb",
+      "extractionKey": "d1ebc6a59f87068c73649dd1f37ffd8f5ba9b98ed6f0f6d73bd3728226af8107",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "8a17fe1d732f993d1b5d781008c33342530a4a6fa8a09916c20ceb29fe850584": {
+      "evidenceId": "8a17fe1d732f993d1b5d781008c33342530a4a6fa8a09916c20ceb29fe850584",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "диагностировать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "диагностировать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "diagnose/instrumentation",
+      "canonicalLabel": "Диагностика КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "67b18b9d22f57c0cfc1c7582781fd5f969869560adcf20968224bce661fe8266",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "8c8d13c5758cb71ee1d0283b3c1fdc790e243d8403688195b4695e4ce78fb656": {
+      "evidenceId": "8c8d13c5758cb71ee1d0283b3c1fdc790e243d8403688195b4695e4ce78fb656",
+      "sourceType": "vacancy",
+      "sourceId": "vac-003",
+      "fragmentId": "frag-vac-003",
+      "quote": "Проверка, обслуживание и настройка средств автоматики, смонтированных на обслуживаемых установках. Освоение и внедрение новых средств контроля и автоматического регулирования.",
+      "start": 0,
+      "end": 175,
+      "language": "ru",
+      "kind": "action",
+      "action": "проверка",
+      "object": "средств автоматики",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "проверка",
+          "o": "средств автоматики"
+        }
+      ],
+      "conceptId": "verify/automation",
+      "canonicalLabel": "Проверка средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/45197",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2023-10-16",
+      "primaryId": "vac-003",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "6d96f3b6f385714468364664c04dd2ed7aad6a54f127647a1f19f38891649a63",
+      "extractionKey": "0c71daafcf958525e4ef777f027556af73f2458eb787fc51bdca6a2767d3cf7e",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "9143551a475533c4a2521b68f45ba30523aaf8926c6d1e39d7fca1450c035fbd": {
+      "evidenceId": "9143551a475533c4a2521b68f45ba30523aaf8926c6d1e39d7fca1450c035fbd",
+      "sourceType": "vacancy",
+      "sourceId": "vac-015",
+      "fragmentId": "frag-vac-015",
+      "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "carries out",
+      "object": "repairs",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "carries out",
+          "o": "repairs"
+        }
+      ],
+      "conceptId": "repair/automation",
+      "canonicalLabel": "Ремонт средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/6541?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-015",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "79399e04e78c6f45dc7e9df49a0c88159ba9adb02bf7474b820ed06fdcb74921",
+      "extractionKey": "c5387e5cfcaff52d8745e6d68d03081bd3524741400d41bd6912d9e35be7706a",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d": {
+      "evidenceId": "9be819d4a4707c1552e2f41aadd7279e5bb364037d0508f78ab0bee9490f544d",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "диагностировать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "диагностировать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "diagnose/plc",
+      "canonicalLabel": "Диагностика ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "5a1a432e0ceb07079d55b656bc74f8688abd985f0cc2a9ef855b252fc84eab29",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "a2f3cee35aae2807ba5c8a1679008cb13665dea962f14063586cbf330bd48d90": {
+      "evidenceId": "a2f3cee35aae2807ba5c8a1679008cb13665dea962f14063586cbf330bd48d90",
+      "sourceType": "vacancy",
+      "sourceId": "vac-005",
+      "fragmentId": "frag-vac-005",
+      "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+      "start": 0,
+      "end": 130,
+      "language": "ru",
+      "kind": "action",
+      "action": "монтаж",
+      "object": "схем соединений",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "монтаж",
+          "o": "схем соединений"
+        }
+      ],
+      "conceptId": "assemble/connection-circuit",
+      "canonicalLabel": "Монтаж схем соединений",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2024-03-19",
+      "primaryId": "vac-005",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "a58fdfbef5a2da1d9ebad184c9a1270e317d776f70544f845a140086120d8e02",
+      "extractionKey": "34f7e74d8e1b5711f405f9cbba66edf881f6eb53a9a9cabd361e7592d3b3affc",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "a4198a857cb5129779474a5f291026e88d47c5c4ed2605183afa23cfafa379eb": {
+      "evidenceId": "a4198a857cb5129779474a5f291026e88d47c5c4ed2605183afa23cfafa379eb",
+      "sourceType": "vacancy",
+      "sourceId": "vac-004",
+      "fragmentId": "frag-vac-004",
+      "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+      "start": 0,
+      "end": 194,
+      "language": "ru",
+      "kind": "action",
+      "action": "регулировка",
+      "object": "систем регуляторов",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "регулировка",
+          "o": "систем регуляторов"
+        }
+      ],
+      "conceptId": "adjust/regulator",
+      "canonicalLabel": "Регулировка регуляторов",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/12709",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2022-02-16",
+      "primaryId": "vac-004",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "456c5d74457ef66be5313b229673e3581b6f479eb2c78c24d0297c9ed4e0ef13",
+      "extractionKey": "dfe3b64867383710780d440331e5894e464cb73431a014777964f3791f9f1fa8",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "a564235a94ee933e463dc2b2fbe4531942eb491bc651ca560c54636e9375c1a1": {
+      "evidenceId": "a564235a94ee933e463dc2b2fbe4531942eb491bc651ca560c54636e9375c1a1",
+      "sourceType": "vacancy",
+      "sourceId": "vac-021",
+      "fragmentId": "frag-vac-021",
+      "quote": "При этом регулярно требуется диагностика на уровне проверки логики ПЛК.",
+      "start": 0,
+      "end": 71,
+      "language": "ru",
+      "kind": "action",
+      "action": "диагностика",
+      "object": "логики ПЛК",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "диагностика",
+          "o": "логики ПЛК"
+        }
+      ],
+      "conceptId": "diagnose/plc-logic",
+      "canonicalLabel": "Диагностика логики ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/95374",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-03-19",
+      "primaryId": "vac-021",
+      "employer_id": "emp-sba",
+      "status": "suspended",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "f594f72a0f518208d3f027b75f84a4c2eb3e52ebe614e61881e6cd3746a45ad2",
+      "extractionKey": "14efabd2099f8d06aa2b316fe51c7b207cb381d7c3a22e19c9ea9e972b1fa02f",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "afe438c28da0ea33c8429113f15d0de5db2b69ae23f73db2e2040e1a7efc9ef2": {
+      "evidenceId": "afe438c28da0ea33c8429113f15d0de5db2b69ae23f73db2e2040e1a7efc9ef2",
+      "sourceType": "vacancy",
+      "sourceId": "vac-014",
+      "fragmentId": "frag-vac-014",
+      "quote": "Монтаж/демонтаж, наладка КИПиА, электро и механического оборудования",
+      "start": 0,
+      "end": 68,
+      "language": "ru",
+      "kind": "action",
+      "action": "монтаж",
+      "object": "КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "монтаж",
+          "o": "КИПиА"
+        }
+      ],
+      "conceptId": "install/instrumentation",
+      "canonicalLabel": "Монтаж КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/6125306/vakansii/140017539",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-12-01",
+      "primaryId": "vac-014",
+      "employer_id": "emp-ists",
+      "status": "active",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "18466daf924dec92427add105e1f818acaab0fbd2e0f2d73d2e5ee07a82e950c",
+      "extractionKey": "fece0f4ea4f7d1c329ba85540fa4e5cd0f6f6f2962fb9238e25551a3c2874011",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "b1863292c7e4232a8c2966dd7fe7584f2b280353265593ef5fc6a07c25246d95": {
+      "evidenceId": "b1863292c7e4232a8c2966dd7fe7584f2b280353265593ef5fc6a07c25246d95",
+      "sourceType": "vacancy",
+      "sourceId": "vac-020",
+      "fragmentId": "frag-vac-020",
+      "quote": "Проведение мониторинга и анализа состояния систем АСУТП, ИСУП (далее - ИСУП) нефтепромысловой системы управления автоматики",
+      "start": 0,
+      "end": 123,
+      "language": "ru",
+      "kind": "action",
+      "action": "мониторинг",
+      "object": "состояния систем АСУТП",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "мониторинг",
+          "o": "состояния систем АСУТП"
+        }
+      ],
+      "conceptId": "monitor/process-control",
+      "canonicalLabel": "Мониторинг АСУ ТП",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/9072",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2021-10-11",
+      "primaryId": "vac-020",
+      "employer_id": "emp-emg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-emg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "f1f32e86af2f5decabdb6d2d745ff06e7a454a4b10748526878da10c592a0020",
+      "extractionKey": "16d2b5871c4057c483f52864b4a08c0f7db599c006f5b6218a5545226bd90b8b",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "b74ed1daaaa67ee39cf8427ad6426c85b104aff2c1dd07dc2febcea471405259": {
+      "evidenceId": "b74ed1daaaa67ee39cf8427ad6426c85b104aff2c1dd07dc2febcea471405259",
+      "sourceType": "vacancy",
+      "sourceId": "vac-005",
+      "fragmentId": "frag-vac-005",
+      "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+      "start": 0,
+      "end": 130,
+      "language": "ru",
+      "kind": "action",
+      "action": "составление",
+      "object": "схем соединений",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "составление",
+          "o": "схем соединений"
+        }
+      ],
+      "conceptId": "draft/connection-circuit",
+      "canonicalLabel": "Составление схем соединений",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2024-03-19",
+      "primaryId": "vac-005",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "395bde07386261e29cf5354c87bc761e12eaa7f96110589e4a562670df23d38f",
+      "extractionKey": "34f7e74d8e1b5711f405f9cbba66edf881f6eb53a9a9cabd361e7592d3b3affc",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "b76ec4740e0992e70b4c632c29e6c85671d5c583faf55b0ca68c57cbf2c1bbc0": {
+      "evidenceId": "b76ec4740e0992e70b4c632c29e6c85671d5c583faf55b0ca68c57cbf2c1bbc0",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "обслуживать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "обслуживать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "service/plc",
+      "canonicalLabel": "Обслуживание ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "1553d193995fd6e26de3d345d06b4a1d23bd6947c05b260ac38a9c91419a2c75",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "c0701f5cb93e703e1ee3cec10d7c2b90c26e149bd4adc09a67bd95d17a414bb9": {
+      "evidenceId": "c0701f5cb93e703e1ee3cec10d7c2b90c26e149bd4adc09a67bd95d17a414bb9",
+      "sourceType": "vacancy",
+      "sourceId": "vac-002",
+      "fragmentId": "frag-vac-002",
+      "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+      "start": 0,
+      "end": 100,
+      "language": "en",
+      "kind": "action",
+      "action": "troubleshoot",
+      "object": "Rockwell Automation Allen-Bradley",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "troubleshoot",
+          "o": "Rockwell Automation Allen-Bradley"
+        },
+        {
+          "a": "troubleshoot",
+          "o": "Siemens"
+        },
+        {
+          "a": "troubleshoot",
+          "o": "HIMA"
+        }
+      ],
+      "conceptId": "diagnose/plc",
+      "canonicalLabel": "Диагностика ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-002",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "8268115a763d8c820bf79b67d54c1301489b5c5972cbfbfd1e16b204904f981d",
+      "extractionKey": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "c174d068f9cb383574bd98c9f3b7253716c53c5a17c904260d87f0411015e06d": {
+      "evidenceId": "c174d068f9cb383574bd98c9f3b7253716c53c5a17c904260d87f0411015e06d",
+      "sourceType": "vacancy",
+      "sourceId": "vac-008",
+      "fragmentId": "frag-vac-008",
+      "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+      "start": 0,
+      "end": 134,
+      "language": "ru",
+      "kind": "action",
+      "action": "внедрение",
+      "object": "АСУТП",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "внедрение",
+          "o": "АСУТП"
+        }
+      ],
+      "conceptId": "deploy/process-control",
+      "canonicalLabel": "Внедрение АСУ ТП",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/946",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2019-11-05",
+      "primaryId": "vac-008",
+      "employer_id": "emp-emg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-emg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "f136e9e54b3298627b4a6521dc3b827746fc17a1edf0e53e53f7929cd9912c70",
+      "extractionKey": "f65a8f3e63a626b126c47d25d628604416aaee35bc625c60158edd4027edb40d",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2": {
+      "evidenceId": "cbbab3245772c82fe94dd4c9e20934e935ca5f94af774fe0cbb4128a58a3e0a2",
+      "sourceType": "vacancy",
+      "sourceId": "vac-004",
+      "fragmentId": "frag-vac-004",
+      "quote": "Регулировка и наладка на процесс всех систем регуляторов на технологических установках, в насосных и компрессорных отделениях, трубопроводах. Корректировка показаний приборов в рабочих условиях.",
+      "start": 0,
+      "end": 194,
+      "language": "ru",
+      "kind": "action",
+      "action": "корректировка",
+      "object": "показаний приборов",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "корректировка",
+          "o": "показаний приборов"
+        }
+      ],
+      "conceptId": "adjust/instrument",
+      "canonicalLabel": "Регулировка приборов",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/12709",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2022-02-16",
+      "primaryId": "vac-004",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "caa5694f6b9c17a28c3846f2600c9cceb49a0b456afa2db972f4e0eaf91368ab",
+      "extractionKey": "dfe3b64867383710780d440331e5894e464cb73431a014777964f3791f9f1fa8",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "d51aeae6c7ccfed964da52e5bc2a0c8d6fe4d9feaa7868e0fcc62ca41f5d39ba": {
+      "evidenceId": "d51aeae6c7ccfed964da52e5bc2a0c8d6fe4d9feaa7868e0fcc62ca41f5d39ba",
+      "sourceType": "vacancy",
+      "sourceId": "vac-015",
+      "fragmentId": "frag-vac-015",
+      "quote": "Carries out checks, repairs and calibration of automatic systems and equipment, analysis and correction of system’s malfunctioning",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "carries out",
+      "object": "calibration",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "carries out",
+          "o": "calibration"
+        }
+      ],
+      "conceptId": "calibrate/automation",
+      "canonicalLabel": "Калибровка средств автоматики",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/6541?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-015",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "fb72e115f022a22e13eeda8be090dc8da758dd613bad965105e91165b774d79c",
+      "extractionKey": "c5387e5cfcaff52d8745e6d68d03081bd3524741400d41bd6912d9e35be7706a",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "ddef719ac0aaa43caee53b1e51fe75ac872d69be4617998508959b6349d115c5": {
+      "evidenceId": "ddef719ac0aaa43caee53b1e51fe75ac872d69be4617998508959b6349d115c5",
+      "sourceType": "vacancy",
+      "sourceId": "vac-002",
+      "fragmentId": "frag-vac-002",
+      "quote": "Program, troubleshoot, configure and upgrade Rockwell Automation Allen-Bradley, Siemens and HIMA PLC",
+      "start": 0,
+      "end": 100,
+      "language": "en",
+      "kind": "action",
+      "action": "configure",
+      "object": "Rockwell Automation Allen-Bradley",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "configure",
+          "o": "Rockwell Automation Allen-Bradley"
+        },
+        {
+          "a": "configure",
+          "o": "Siemens"
+        },
+        {
+          "a": "configure",
+          "o": "HIMA"
+        }
+      ],
+      "conceptId": "configure/plc",
+      "canonicalLabel": "Настройка ПЛК",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://bolashak.com/vacancies/5312?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-002",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "188f2d2f27087059a5e6f6d7257a6588859251442c1981ddbc4176dae7fceeb2",
+      "extractionKey": "43cc707a178f4cc2477f5f9f2ad1664e5ea885ee3b49d58d0420399c3ebf66df",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "ebf442e045f7593cfcb0d667050fbe4f2861dc20723a83123972822b780f87da": {
+      "evidenceId": "ebf442e045f7593cfcb0d667050fbe4f2861dc20723a83123972822b780f87da",
+      "sourceType": "vacancy",
+      "sourceId": "vac-017",
+      "fragmentId": "frag-vac-017",
+      "quote": "Performs configuration, setup, calibration, and diagnostics of digital positioners on control valves and emergency shutdown valves",
+      "start": 0,
+      "end": 130,
+      "language": "en",
+      "kind": "action",
+      "action": "performs",
+      "object": "calibration",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "performs",
+          "o": "calibration"
+        }
+      ],
+      "conceptId": "calibrate/digital-positioner",
+      "canonicalLabel": "Калибровка цифровых позиционеров",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://www.bolashak.com/vacancies/8213?lang=en",
+      "capturedOn": "2026-12-17",
+      "publishedOn": null,
+      "primaryId": "vac-017",
+      "employer_id": "emp-bol",
+      "status": "archived",
+      "publisherRole": "agency",
+      "verifiedEmployerId": null,
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "463a2ddfbb378f23c0b7db291c955e2df86758a245b8ae276709ddfb5e77a1b6",
+      "extractionKey": "383e1df557167ef0df060fb09f517250e9cca3e3f16c44ed2a9996c96fcabac2",
+      "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+      "checkedOn": "2026-12-17",
+      "exclusion": "Подбор через посредника"
+    },
+    "ecaef72dbaf658e5052f009d715764c4d932a9e54ede2737c4d0c2dc6837eed4": {
+      "evidenceId": "ecaef72dbaf658e5052f009d715764c4d932a9e54ede2737c4d0c2dc6837eed4",
+      "sourceType": "vacancy",
+      "sourceId": "vac-005",
+      "fragmentId": "frag-vac-005",
+      "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+      "start": 0,
+      "end": 130,
+      "language": "ru",
+      "kind": "action",
+      "action": "вычисление",
+      "object": "относительной погрешности",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "вычисление",
+          "o": "относительной погрешности"
+        }
+      ],
+      "conceptId": "calculate/relative-error",
+      "canonicalLabel": "Расчёт относительной погрешности",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2024-03-19",
+      "primaryId": "vac-005",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "92290f8cef558b6eadd727f0a78360fa49ee00f5a9949d168326320fa094e2db",
+      "extractionKey": "34f7e74d8e1b5711f405f9cbba66edf881f6eb53a9a9cabd361e7592d3b3affc",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "ed33473b16540906b76335a813edb200f2a1bdc33921cd027a9c6fa7ed338f50": {
+      "evidenceId": "ed33473b16540906b76335a813edb200f2a1bdc33921cd027a9c6fa7ed338f50",
+      "sourceType": "vacancy",
+      "sourceId": "vac-008",
+      "fragmentId": "frag-vac-008",
+      "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+      "start": 0,
+      "end": 134,
+      "language": "ru",
+      "kind": "action",
+      "action": "внедрение",
+      "object": "проектов",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "внедрение",
+          "o": "проектов"
+        }
+      ],
+      "conceptId": "deploy/project",
+      "canonicalLabel": "Внедрение проекта",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/946",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2019-11-05",
+      "primaryId": "vac-008",
+      "employer_id": "emp-emg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-emg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "62fe2527c3b3a5e95ce71f82206a51f45f4e7824f38ca99ebb9cf855c1ed077e",
+      "extractionKey": "f65a8f3e63a626b126c47d25d628604416aaee35bc625c60158edd4027edb40d",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "f5f043dc4c8c9eb5f14e1d09983dbb422497bc5c1057701b5ddd3a6e48dd0254": {
+      "evidenceId": "f5f043dc4c8c9eb5f14e1d09983dbb422497bc5c1057701b5ddd3a6e48dd0254",
+      "sourceType": "vacancy",
+      "sourceId": "vac-001",
+      "fragmentId": "frag-vac-001",
+      "quote": "Техническое обслуживание, диагностика, обеспечение надежной и безопасной эксплуатации систем АСУТП, ПЛК, SCADA и КИПиА.",
+      "start": 0,
+      "end": 119,
+      "language": "mixed",
+      "kind": "action",
+      "action": "обслуживать",
+      "object": "системы АСУТП, ПЛК, SCADA и КИПиА",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "обслуживать",
+          "o": "системы АСУТП, ПЛК, SCADA и КИПиА"
+        }
+      ],
+      "conceptId": "service/instrumentation",
+      "canonicalLabel": "Обслуживание КИПиА",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://dreamjob.ru/employers/217356/vakansii/136338855",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2026-08-18",
+      "primaryId": "vac-001",
+      "employer_id": "emp-iq",
+      "status": "archived",
+      "publisherRole": "unknown",
+      "verifiedEmployerId": null,
+      "sectorVerified": false,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "5880c416888544ce9efb0120df176790091779f3788e29baadead88596133819",
+      "extractionKey": "3ffda460d8793749ddf500455d6bde55f3824d4ed6451f93200b088ce829f5c1",
+      "basis": null,
+      "checkedOn": null,
+      "exclusion": "Нет однозначного подтверждения роли"
+    },
+    "f7dae4c6fd99209e59dc8694d367607f60a390b23826ee77c8f684fac8c9914d": {
+      "evidenceId": "f7dae4c6fd99209e59dc8694d367607f60a390b23826ee77c8f684fac8c9914d",
+      "sourceType": "vacancy",
+      "sourceId": "vac-008",
+      "fragmentId": "frag-vac-008",
+      "quote": "разработка и внедрение проектов АСУТП добычи и подготовки нефти на базе современных технических средств и метрологического обеспечения",
+      "start": 0,
+      "end": 134,
+      "language": "ru",
+      "kind": "action",
+      "action": "разработка",
+      "object": "проектов",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "разработка",
+          "o": "проектов"
+        }
+      ],
+      "conceptId": "develop/project",
+      "canonicalLabel": "Разработка проекта",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/946",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2019-11-05",
+      "primaryId": "vac-008",
+      "employer_id": "emp-emg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-emg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "ad6a3bcd78823842e7c2ed1efd73df2d845165e9ee338209cb8fdd63414f5aaa",
+      "extractionKey": "f65a8f3e63a626b126c47d25d628604416aaee35bc625c60158edd4027edb40d",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    },
+    "ff70541827719c3916ddf0611108032291dfc6ae81b0a754d16046a3a9f4ff6c": {
+      "evidenceId": "ff70541827719c3916ddf0611108032291dfc6ae81b0a754d16046a3a9f4ff6c",
+      "sourceType": "vacancy",
+      "sourceId": "vac-005",
+      "fragmentId": "frag-vac-005",
+      "quote": "Составление и монтаж сложных схем соединений. Вычисление абсолютной и относительной погрешности при проверке и испытании приборов.",
+      "start": 0,
+      "end": 130,
+      "language": "ru",
+      "kind": "action",
+      "action": "вычисление",
+      "object": "абсолютной погрешности",
+      "qualifiers": [],
+      "originals": [
+        {
+          "a": "вычисление",
+          "o": "абсолютной погрешности"
+        }
+      ],
+      "conceptId": "calculate/absolute-error",
+      "canonicalLabel": "Расчёт абсолютной погрешности",
+      "dictionaryVersion": "fc4ffe05b3f1b7668368791bcb9c1e07756b299e13dc3fb602a29546f135cc20",
+      "origin": "published",
+      "sourceUrl": "https://qsamruk.kz/vacancy/54549",
+      "capturedOn": "2026-12-17",
+      "publishedOn": "2024-03-19",
+      "primaryId": "vac-005",
+      "employer_id": "emp-umg",
+      "status": "archived",
+      "publisherRole": "direct",
+      "verifiedEmployerId": "emp-umg",
+      "sectorVerified": true,
+      "decision": "accepted",
+      "reason": null,
+      "reviewKey": "9f2f84978ffb82b195b9131ddc0a8ebd5401607451cb287888eea53ffba38283",
+      "extractionKey": "34f7e74d8e1b5711f405f9cbba66edf881f6eb53a9a9cabd361e7592d3b3affc",
+      "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+      "checkedOn": "2026-12-17",
+      "exclusion": null
+    }
+  },
+  "pedagogy": {
+    "published": [],
+    "example": [
+      {
+        "conceptId": "explain/plc",
+        "evidenceIds": [
+          "b671b84c543772c64d5616eb82362213bf7211cc19b19d6c989e304c3a36d4eb"
+        ]
+      }
+    ]
+  },
+  "audit": {
+    "excluded": [
+      {
+        "evidenceId": "02c278f75c9a74dba1a7bec6c36b135894a56a841f3f1b0ac56035f174100733",
+        "sourceId": "vac-018",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      },
+      {
+        "evidenceId": "0306c6c925979a0800a1ca8a82d6a63dd752c51731ad2eec52f3ba038bdec6a7",
+        "sourceId": "vac-011",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "03fdf53c0c0b4c84608e0460d768d60edb009a3418d09179dcf78aba001943f8",
+        "sourceId": "vac-006",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "0b84c183299544351720b6f73b31a2f39264234329d9c0fe4e08a7c8af0b2b6a",
+        "sourceId": "vac-004",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "17dcb8664e1a8d6c870412bfbd946918637465bf5e28795e0474000bd5c339b9",
+        "sourceId": "vac-014",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "1e665df36ee8552396bdc34ed77ecd9528252b8a5ae7aa288b7dcb6bf366da91",
+        "sourceId": "vac-011",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "205ac3ff86366c19484c33cbc6a6ccab3796abfcc183a20a6293532781bfb979",
+        "sourceId": "vac-012",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "22206ccdef8c872d78ad745cd8effcbac973f09eeca9e8b7fd17f668ccd0b56d",
+        "sourceId": "vac-016",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "232da3520a38d64e9f60f8562505620c3092142acbc01859742e2ddfc43dc9ef",
+        "sourceId": "vac-018",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "2876ba9c12e13a80b296062c5851b0f020ab1156b413dee5d8fc6aab4bf354b3",
+        "sourceId": "vac-013",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "2c5d457e9bc563682c02ec4253329c23b94c8d579126672b2c28af322445501d",
+        "sourceId": "vac-013",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "2d0771f25c798a4b9b4a4a21a9d68305244892f47ca07a5bf0b0318de3098b8d",
+        "sourceId": "vac-007",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "3e14e5d57a573f97fc029e519b28aba81688f07801c5c2ca86e7b83d519a2754",
+        "sourceId": "vac-003",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "3e5f19a5668636bce60e541cf42af70626798bf800cd5a3e3fb52d9a36ec076e",
+        "sourceId": "vac-009",
+        "decision": "review",
+        "reason": "В перечислении несколько пар"
+      },
+      {
+        "evidenceId": "4d76bfb2fe42d719ad917d846194603da31da1118e81640953d0a178f89ecccc",
+        "sourceId": "vac-020",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      },
+      {
+        "evidenceId": "5031cb1e051cb37538f0e0a739578dae75b3ca41511aba3d20aead27aa2ce0ac",
+        "sourceId": "vac-010",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "548fa467c788f243f05c76fc0c4a03783d3071308854575f96ce2f94d097e638",
+        "sourceId": "vac-010",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "6591b8f3203f269cc286bd445f3b1f597d42eced59e0ccc2022a5ec3a1477ac4",
+        "sourceId": "vac-007",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "6a203b9dd8e39abf5c9aeab93a7389e76ebfe0fe937bad186aaab34da25f2f37",
+        "sourceId": "review-1",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "6af6463701f11b92c061ed343978498b49b1c49d1c4585b2d7fe373f84e0c855",
+        "sourceId": "vac-008",
+        "decision": "review",
+        "reason": "В перечислении несколько пар"
+      },
+      {
+        "evidenceId": "6d00c3f4dd2649e9bcc082ed61420d2c186e04c47cdf7185d3a529438d4addcf",
+        "sourceId": "vac-016",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "6da6c6ed4925b225f352e54b3f5bd4c62468fae404c5b1f5f2b8b6b5c6f65274",
+        "sourceId": "vac-016",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "6e933e74032aaf0d0902fabdc5abe422e10c9cfbab48a8e2441fc3314981a368",
+        "sourceId": "vac-011",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "71dd1d438ab85be7f5e7758302e1dd662d59875dc31903e5947c2507a83083ca",
+        "sourceId": "vac-011",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "723b52b8525497a6780669a7107af72932d8168fbf76d120c39e2ad871baf0fa",
+        "sourceId": "vac-012",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "725f8618945c0bf3105801824623bc65bf60c3821a7e6964f9ea997a8be726bd",
+        "sourceId": "vac-011",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "776940c78b3e85ae26820456cdf70eba42b8cfb2f31bdad75ae2d975252eb0a8",
+        "sourceId": "vac-014",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "7b1131b6d12942622cc0befd78506b60401e3b21bd6d4f0b2246bc0286f37d37",
+        "sourceId": "vac-019",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "897038a262973c769d9a18608bcce3385782c5c46d440b0692c5d223eb991ca8",
+        "sourceId": "review-3",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "8a8ab04f0d83a13567bedd3d0b4f45c7954778ee31357a44ab2669f330f6649d",
+        "sourceId": "vac-012",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "8e9674ce7bed184b7f45457af5ff1dfbbcc69fa7d757173aa4a0d7e88a1e7877",
+        "sourceId": "vac-016",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "8f9b04f81499ad3fb2bb3422a3243bbb96d098cccc9fab674d178f0631739f48",
+        "sourceId": "review-2",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "92a625bd547ecf71ce55e24f31a5d4163b9acd61c0c6fc302385d89e143ccb17",
+        "sourceId": "vac-013",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "98579c92d20d04bb023cd742f348248bce743cab78bffd56969c273919fd1330",
+        "sourceId": "vac-011",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "9f2a5de35484efd040fc85b30fa78983861cd7726838625ba4f53b8c872cf7ef",
+        "sourceId": "vac-012",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "a1e3f99fd893cbd8e5be2e59b08db194b5c6971d8deeb44b2fc31b94a2f16431",
+        "sourceId": "vac-011",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "a3341fdc3b942d9f85e68eba894dd9d02a01f16ae7d5f93fbb81d1f642cd2fcb",
+        "sourceId": "vac-015",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "a5d4ce04fa6e8e8944758baacb6cab25b3e011b96f38802bc79c171c0f21c3f8",
+        "sourceId": "vac-015",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "afb9fbf050231090c0cebccd0fb19ae75429c3b6ee3423c87555f72a8b5c837c",
+        "sourceId": "vac-010",
+        "decision": "review",
+        "reason": "В перечислении несколько пар"
+      },
+      {
+        "evidenceId": "ba5363916d1c9aac41f0f51e5acd23d63e50a2491e319b2d189e8d7adac9a81b",
+        "sourceId": "vac-013",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "c8abc09ed8e7b3f0fa9e226bd93784d621013f26b4da401446f187db12024bf7",
+        "sourceId": "vac-007",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      },
+      {
+        "evidenceId": "d0709e5a2d7e6e85b00a4737ba0486ddfab294df4080e0aab92ab4fdad840259",
+        "sourceId": "vac-016",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      },
+      {
+        "evidenceId": "d57dc3dc8740cc50c40798cfa2e9308891692ed962bc52428070dba6a927c4ed",
+        "sourceId": "vac-007",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      },
+      {
+        "evidenceId": "d5ff5df8d1e37fab07c922394f18acb7c5222027857dbe50bc368224c3012085",
+        "sourceId": "vac-016",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "df38b02d74724109a1e58286639e84c701418e5f061028834f84d850a06fb1cf",
+        "sourceId": "vac-009",
+        "decision": "review",
+        "reason": "В перечислении несколько пар"
+      },
+      {
+        "evidenceId": "e72189c679e2cb884b0ff86080dc85aacb9daf5d96681355fcde6d6ee708d66f",
+        "sourceId": "vac-013",
+        "decision": "accepted",
+        "reason": "Упоминание без действия"
+      },
+      {
+        "evidenceId": "ea90eccd880728bf8dd74a69ef1f591397f0506061a983321fce291ac059d190",
+        "sourceId": "vac-013",
+        "decision": "review",
+        "reason": "Требуется сверка объекта"
+      },
+      {
+        "evidenceId": "eacc5abbc02e14777495a363ebf50c4fdc8d771ae5afa439e0e2c80a7f63258e",
+        "sourceId": "vac-001",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "f3fd8991be0970663a23a8f552963c2c299d2515f29dd0b78ba4a5818e0798ea",
+        "sourceId": "vac-019",
+        "decision": "review",
+        "reason": "Неизвестная операция"
+      },
+      {
+        "evidenceId": "fc6690a93deac7d4530d59c3917c07da5ee4a8ba73b51a6b12d332a5ec65ff1e",
+        "sourceId": "vac-007",
+        "decision": "review",
+        "reason": "Нет однозначной связи действия с объектом"
+      }
+    ],
+    "filteredOut": [],
+    "groups": [
+      {
+        "primaryId": "vac-001",
+        "publicationIds": [
+          "vac-001"
+        ],
+        "employer_id": "emp-iq"
+      },
+      {
+        "primaryId": "vac-002",
+        "publicationIds": [
+          "vac-002"
+        ],
+        "employer_id": "emp-bol"
+      },
+      {
+        "primaryId": "vac-003",
+        "publicationIds": [
+          "vac-003"
+        ],
+        "employer_id": "emp-umg"
+      },
+      {
+        "primaryId": "vac-004",
+        "publicationIds": [
+          "vac-004"
+        ],
+        "employer_id": "emp-umg"
+      },
+      {
+        "primaryId": "vac-005",
+        "publicationIds": [
+          "vac-005"
+        ],
+        "employer_id": "emp-umg"
+      },
+      {
+        "primaryId": "vac-006",
+        "publicationIds": [
+          "vac-006"
+        ],
+        "employer_id": "emp-gpc"
+      },
+      {
+        "primaryId": "vac-007",
+        "publicationIds": [
+          "vac-007"
+        ],
+        "employer_id": "emp-kpi"
+      },
+      {
+        "primaryId": "vac-008",
+        "publicationIds": [
+          "vac-008"
+        ],
+        "employer_id": "emp-emg"
+      },
+      {
+        "primaryId": "vac-009",
+        "publicationIds": [
+          "vac-009"
+        ],
+        "employer_id": "emp-kus"
+      },
+      {
+        "primaryId": "vac-010",
+        "publicationIds": [
+          "vac-010"
+        ],
+        "employer_id": "emp-silleno"
+      },
+      {
+        "primaryId": "vac-011",
+        "publicationIds": [
+          "vac-011"
+        ],
+        "employer_id": "emp-cis"
+      },
+      {
+        "primaryId": "vac-012",
+        "publicationIds": [
+          "vac-012"
+        ],
+        "employer_id": "emp-sapsan"
+      },
+      {
+        "primaryId": "vac-013",
+        "publicationIds": [
+          "vac-013"
+        ],
+        "employer_id": "emp-sgs"
+      },
+      {
+        "primaryId": "vac-014",
+        "publicationIds": [
+          "vac-014"
+        ],
+        "employer_id": "emp-ists"
+      },
+      {
+        "primaryId": "vac-015",
+        "publicationIds": [
+          "vac-015"
+        ],
+        "employer_id": "emp-bol"
+      },
+      {
+        "primaryId": "vac-016",
+        "publicationIds": [
+          "vac-016"
+        ],
+        "employer_id": "emp-bol"
+      },
+      {
+        "primaryId": "vac-017",
+        "publicationIds": [
+          "vac-017"
+        ],
+        "employer_id": "emp-bol"
+      },
+      {
+        "primaryId": "vac-018",
+        "publicationIds": [
+          "vac-018"
+        ],
+        "employer_id": "emp-bol"
+      },
+      {
+        "primaryId": "vac-019",
+        "publicationIds": [
+          "vac-019"
+        ],
+        "employer_id": "emp-kpi"
+      },
+      {
+        "primaryId": "vac-020",
+        "publicationIds": [
+          "vac-020"
+        ],
+        "employer_id": "emp-emg"
+      },
+      {
+        "primaryId": "vac-021",
+        "publicationIds": [
+          "vac-021"
+        ],
+        "employer_id": "emp-sba"
+      }
+    ],
+    "roles": {
+      "vac-001": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-002": {
+        "publisherRole": "agency",
+        "sectorVerified": true,
+        "verifiedEmployerId": null,
+        "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+        "checkedOn": "2026-12-17",
+        "exclusion": "Подбор через посредника"
+      },
+      "vac-003": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-umg",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-004": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-umg",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-005": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-umg",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-006": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-gpc",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-007": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-kpi",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-008": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-emg",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-009": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-kus",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-010": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-011": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-012": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-013": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-014": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      },
+      "vac-015": {
+        "publisherRole": "agency",
+        "sectorVerified": true,
+        "verifiedEmployerId": null,
+        "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+        "checkedOn": "2026-12-17",
+        "exclusion": "Подбор через посредника"
+      },
+      "vac-016": {
+        "publisherRole": "agency",
+        "sectorVerified": true,
+        "verifiedEmployerId": null,
+        "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+        "checkedOn": "2026-12-17",
+        "exclusion": "Подбор через посредника"
+      },
+      "vac-017": {
+        "publisherRole": "agency",
+        "sectorVerified": true,
+        "verifiedEmployerId": null,
+        "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+        "checkedOn": "2026-12-17",
+        "exclusion": "Подбор через посредника"
+      },
+      "vac-018": {
+        "publisherRole": "agency",
+        "sectorVerified": true,
+        "verifiedEmployerId": null,
+        "basis": "Подбор по контракту на площадке Bolashak. Конечный наниматель не указан.",
+        "checkedOn": "2026-12-17",
+        "exclusion": "Подбор через посредника"
+      },
+      "vac-019": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-kpi",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-020": {
+        "publisherRole": "direct",
+        "sectorVerified": true,
+        "verifiedEmployerId": "emp-emg",
+        "basis": "В карточке конкурса QSamruk указана организация или её производственный филиал. Идентификация по карточке, без проверки трудового договора.",
+        "checkedOn": "2026-12-17",
+        "exclusion": null
+      },
+      "vac-021": {
+        "publisherRole": "unknown",
+        "sectorVerified": false,
+        "verifiedEmployerId": null,
+        "basis": null,
+        "checkedOn": null,
+        "exclusion": "Нет однозначного подтверждения роли"
+      }
+    }
+  }
+}
