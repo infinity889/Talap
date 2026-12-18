@@ -10,7 +10,7 @@ function getInitialTheme(): ThemeMode {
   } catch {
     // ignore storage restrictions
   }
-  return 'light'
+  return 'dark'
 }
 
 function applyScheme(theme: ThemeMode) {

@@ -10,18 +10,30 @@ export const DialogClose = DialogPrimitive.Close
 export function DialogContent({
   children,
   className,
-  closeLabel = 'Закрыть'
+  restoreFocus,
+  closeLabel = 'Закрыть',
+  landingTheme
 }: {
   readonly children: ReactNode
   readonly className?: string
   readonly closeLabel?: string
+  readonly restoreFocus?: () => void
+  readonly landingTheme?: 'dark' | 'light'
 }) {
   return (
     <DialogPrimitive.Portal>
-      <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/50 backdrop-blur-[1px]" />
+      <DialogPrimitive.Overlay
+        className={cn(
+          'fixed inset-0 z-50 backdrop-blur-[2px]',
+          landingTheme === 'dark' ? 'bg-black/75' : 'bg-black/50'
+        )}
+      />
       <DialogPrimitive.Content
+        data-landing-theme={landingTheme}
+        onCloseAutoFocus={restoreFocus ? e=>{e.preventDefault();restoreFocus()} : undefined}
         className={cn(
           'talap-dialog-surface fixed left-1/2 top-1/2 z-50 max-h-[88dvh] w-[min(94vw,44rem)] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-6 shadow-2xl',
+          landingTheme && 'talap-landing-mono',
           className
         )}
       >
