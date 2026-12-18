@@ -88,19 +88,24 @@ export function OnboardingSetupView({
         {/* Step 1: Specialty & Focus Module */}
         <section className="space-y-3" aria-labelledby="onboarding-step-1">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h2
-              id="onboarding-step-1"
-              className="text-sm font-semibold text-[var(--text-primary)]"
-            >
-              {o.stepSpecialtyTitle}
-            </h2>
+            <div className="flex items-center gap-2">
+              <span className="inline-flex rounded-full bg-[var(--surface-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--text-secondary)]">
+                {t.methodologistAi.onboardingStepOneTag}
+              </span>
+              <h2
+                id="onboarding-step-1"
+                className="text-sm font-semibold text-[var(--text-primary)]"
+              >
+                {o.stepSpecialtyTitle}
+              </h2>
+            </div>
             <Button type="button" variant="outline" size="sm" onClick={onOpenUpload}>
               <Upload className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{w.data}</span>
             </Button>
           </div>
 
-          <div className="rounded-xl bg-[var(--surface-canvas)] px-4 py-3 text-xs space-y-0.5">
+          <div className="rounded-xl bg-[var(--surface-canvas)] px-4 py-3 text-xs space-y-1">
             <div className="flex flex-wrap items-baseline gap-x-2">
               <span className="font-mono-data font-semibold text-[var(--accent-text)]">
                 {snapshot.profile.specialtyCode}
@@ -112,7 +117,8 @@ export function OnboardingSetupView({
             <p className="text-[var(--text-muted)]">
               {pick(snapshot.profile.qualificationName)} · {pick(snapshot.profile.region)} · {report.meta.capturedOn}
             </p>
-            <p>{t.roles[userProfile.role]} · {w.hint}
+            <p className="text-[11px] text-[var(--text-muted)]">
+              {t.roles[userProfile.role]} · {w.hint}
             </p>
           </div>
 
@@ -176,7 +182,7 @@ export function OnboardingSetupView({
                     <div className="text-sm font-medium text-[var(--text-primary)] leading-snug">
                       {mod.title}
                     </div>
-                    <span className="text-xs text-[var(--text-secondary)]">
+                    <span className="inline-block mt-1 rounded-full bg-[var(--surface-subtle)] px-2 py-0.5 text-[11px] font-medium text-[var(--text-secondary)]">
                       {available.kind === 'choose' ? t.integration.chooseEdit :
                         available.kind === 'ready' && available.option
                           ? available.option.mode === 'defense' ? t.integration.defense :
@@ -198,9 +204,14 @@ export function OnboardingSetupView({
 
         {/* Step 2: Goal */}
         <section className="space-y-3" aria-labelledby="onboarding-step-2">
-          <h2 id="onboarding-step-2" className="text-sm font-semibold text-[var(--text-primary)]">
-            {o.stepGoalTitle}
-          </h2>
+          <div className="flex items-center gap-2">
+            <span className="inline-flex rounded-full bg-[var(--surface-subtle)] px-2 py-0.5 text-[11px] font-semibold text-[var(--text-secondary)]">
+              {t.methodologistAi.onboardingStepTwoTag}
+            </span>
+            <h2 id="onboarding-step-2" className="text-sm font-semibold text-[var(--text-primary)]">
+              {o.stepGoalTitle}
+            </h2>
+          </div>
 
           <div
             role="radiogroup"
@@ -257,40 +268,70 @@ export function OnboardingSetupView({
           </div>
         </section>
 
-        <section aria-live="polite" className="rounded-xl bg-[var(--surface-sky)] p-4 text-sm space-y-2">
-          <h2 className="font-semibold">{w.preview}</h2>
-          {target && <p>{target.title}</p>}
+        <section
+          aria-live="polite"
+          className="rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-sky)] p-4 sm:p-5 text-sm space-y-2.5"
+        >
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-semibold text-[var(--text-primary)]">{w.preview}</h2>
+            <span className="text-[11px] text-[var(--text-muted)]">
+              {t.methodologistAi.onboardingPreviewSubtitle}
+            </span>
+          </div>
+          {target && (
+            <p className="text-xs font-medium text-[var(--accent-text)]">{target.title}</p>
+          )}
           {result.kind === 'conflict' ? (
-            <>
-              <p>{w.conflict} · {target?.title}</p>
+            <div className="space-y-2.5">
+              <p className="text-xs leading-relaxed text-[var(--text-primary)]">
+                {w.conflict} · {target?.title}
+              </p>
               <div className="flex flex-wrap gap-2">
                 <Button size="sm" onClick={() => handleSelectModule(result.target)}>{w.switch}</Button>
                 <Button size="sm" variant="outline" onClick={() => setChoice({moduleId,goal:'update-module'})}>{w.stay}</Button>
               </div>
-            </>
+            </div>
           ) : result.kind === 'choose' ? (
-            <>
-              <p>{t.integration.chooseEdit}</p>
-              {result.options.map(({mode,card}) => (
-                <Button key={mode} variant="outline" className="h-auto py-2"
-                  onClick={() => setChoice({...choice,mode})}>
-                  {card.label} · {mode === 'automatic' ? t.integration.priority : t.integration[mode]}
-                </Button>
-              ))}
-            </>
+            <div className="space-y-2">
+              <p className="text-xs text-[var(--text-secondary)]">{t.integration.chooseEdit}</p>
+              <div className="flex flex-wrap gap-2">
+                {result.options.map(({mode,card}) => (
+                  <Button key={mode} variant="outline" className="h-auto py-2"
+                    onClick={() => setChoice({...choice,mode})}>
+                    {card.label} · {mode === 'automatic' ? t.integration.priority : t.integration[mode]}
+                  </Button>
+                ))}
+              </div>
+            </div>
           ) : result.kind !== 'ready' ? (
-            <p>{w[result.kind]}</p>
+            <p className="text-xs text-[var(--text-secondary)]">{w[result.kind]}</p>
           ) : option ? (
-            <>
-              <p>{option.card.label} · {isInstructor ? t.integration.student : w.report}</p>
-              <p>{option.card.student?.goal ?? option.card.addition?.outcome}</p>
-              <p className="text-xs">{option.mode === 'defense' ? defenseLabel(report,t) : option.card.limitation}
+            <div className="space-y-1.5">
+              <p className="font-medium text-[var(--text-primary)]">
+                {option.card.label} · {isInstructor ? t.integration.student : w.report}
+              </p>
+              <p className="text-xs leading-relaxed text-[var(--text-secondary)]">
+                {option.card.student?.goal ?? option.card.addition?.outcome}
+              </p>
+              <p className="text-xs text-[var(--text-muted)]">
+                {option.mode === 'defense' ? defenseLabel(report,t) : option.card.limitation}
                 {option.card.evidence.counts.activeEmployers === 0 && <> · {t.integration.noActive}</>}
               </p>
               {choice.mode && <Button variant="ghost" size="sm" onClick={() => setChoice({moduleId,goal})}>{t.integration.chooseEdit}</Button>}
-            </>
-          ) : <p>{w.readOnly}</p>}
-          {!isInstructor && <button type="button" id="setup-demand" className="text-[var(--accent-text)] underline" onClick={onInspect}>{w.inspect}</button>}
+            </div>
+          ) : <p className="text-xs text-[var(--text-secondary)]">{w.readOnly}</p>}
+          {!isInstructor && (
+            <div className="pt-1">
+              <button
+                type="button"
+                id="setup-demand"
+                className="text-xs font-medium text-[var(--accent-text)] underline cursor-pointer"
+                onClick={onInspect}
+              >
+                {w.inspect}
+              </button>
+            </div>
+          )}
         </section>
 
         <footer className="pt-4 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">

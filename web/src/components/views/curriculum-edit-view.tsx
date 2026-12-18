@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Download } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Download, Sparkles } from 'lucide-react'
 import { useI18n } from '../../i18n/use-i18n'
 import { cn } from '../../lib/cn'
 import { defenseLabel, download, moduleOptions, reportMarkdown, resolve, skippedReason } from '../../lib/materials'
@@ -23,6 +23,7 @@ interface CurriculumEditViewProps {
   readonly onSelectConcept: (conceptId: string, mode: Mode) => void
   readonly onOpenStandTask: (conceptId: string, mode: Mode) => void
   readonly onInspectInAnalyst: (conceptId: string, trigger: string) => void
+  readonly onAskAi?: (prompt: string, targetModuleId?: string | null) => void
   readonly onBack: () => void
 }
 
@@ -35,6 +36,7 @@ export function CurriculumEditView({
   onSelectConcept,
   onOpenStandTask,
   onInspectInAnalyst,
+  onAskAi,
   onBack
 }: CurriculumEditViewProps) {
   const { t, locale } = useI18n()
@@ -84,8 +86,22 @@ export function CurriculumEditView({
         <Button variant="ghost" onClick={onBack}>
           <ArrowLeft className="h-4 w-4" /> {t.roles.tabGaps}
         </Button>
-        <SectionHeader title={t.roles.tabCurriculumEdit}
-          subtitle={options.length ? i.chooseEdit : i.noModuleEdit} />
+        <SectionHeader
+          title={t.roles.tabCurriculumEdit}
+          subtitle={options.length ? i.chooseEdit : i.noModuleEdit}
+          actions={
+            onAskAi ? (
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => onAskAi(t.methodologistAi.quickModuleDraft, moduleId)}
+              >
+                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{t.methodologistAi.askAboutEdit}</span>
+              </Button>
+            ) : undefined
+          }
+        />
         {options.length > 0 && (
           <div className="flex flex-wrap gap-2">
             {options.map(option => (
@@ -143,6 +159,21 @@ export function CurriculumEditView({
                 >
                   <Download className="h-3.5 w-3.5" />
                   <span>{i.export}</span>
+                </Button>
+              )}
+              {onAskAi && (
+                <Button
+                  variant="ghost"
+                  size="sm"
+                  onClick={() =>
+                    onAskAi(
+                      mode === 'defense' ? t.methodologistAi.quickPlc : t.methodologistAi.quickMemo,
+                      card?.place.moduleId ?? moduleId ?? null
+                    )
+                  }
+                >
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>{t.methodologistAi.askAboutEdit}</span>
                 </Button>
               )}
             </div>

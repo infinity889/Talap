@@ -1,9 +1,11 @@
+import { Sparkles } from 'lucide-react'
 import { useState } from 'react'
 import { useI18n } from '../../i18n/use-i18n'
 import { defenseLabel, download, reportMarkdown } from '../../lib/materials'
 import { routeFor, type SavedPlan, type Step } from '../../lib/workflow'
 import type { TalapSnapshot, UserProfile } from '../../types/talap'
 import { Button, Card } from '../ui/primitives'
+import { HatchedBar } from './hatched-bar'
 
 interface Props {
   snapshot: TalapSnapshot
@@ -12,11 +14,12 @@ interface Props {
   save: (next: SavedPlan) => void
   open: (step: Step) => void
   openStand?: () => void
+  onAskAi?: (prompt: string, targetModuleId?: string | null) => void
   configure: () => void
   browse: () => void
 }
 
-export function WorkflowPlan({snapshot, profile, plan, save, open, openStand, configure, browse}: Props) {
+export function WorkflowPlan({snapshot, profile, plan, save, open, openStand, onAskAi, configure, browse}: Props) {
   const {t} = useI18n()
   const [notice, setNotice] = useState('')
   const w = t.workflow
@@ -73,6 +76,25 @@ export function WorkflowPlan({snapshot, profile, plan, save, open, openStand, co
           <p className="text-xs text-[var(--text-secondary)]">{goal} · {mod.title}</p>
         </div>
         <div className="flex flex-wrap gap-2">
+          {!teaching && onAskAi && (
+            <Button
+              variant="outline"
+              size="sm"
+              onClick={() =>
+                onAskAi(
+                  plan.mode === 'defense'
+                    ? t.methodologistAi.quickPlc
+                    : card
+                      ? t.methodologistAi.quickMemo
+                      : t.methodologistAi.quickModuleDraft,
+                  mod.id
+                )
+              }
+            >
+              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{t.methodologistAi.askAboutPlan}</span>
+            </Button>
+          )}
           <Button variant="outline" size="sm" onClick={configure}>{next ? o.changeFocus : w.newTask}</Button>
           <Button variant="ghost" size="sm" onClick={browse}>{teaching ? w.stand : o.showFullOverview}</Button>
         </div>
@@ -86,12 +108,19 @@ export function WorkflowPlan({snapshot, profile, plan, save, open, openStand, co
           {counts.activeEmployers === 0 && <p>{t.integration.noActive}</p>}
         </> : <p>{w.readOnly}</p>}
       </div>
-      <div className="flex items-center justify-between gap-3 flex-wrap">
-        <strong role="status" className="text-sm">
-          {w.done} {plan.done.length}/{route.steps.length}
-          {!next && ` · ${card ? w.finished : w.readDone}`}
-        </strong>
-        {next && <Button size="sm" onClick={() => visit(next)}>{w.next}</Button>}
+      <div className="space-y-2.5">
+        <div className="flex items-center justify-between gap-3 flex-wrap">
+          <strong role="status" className="text-sm">
+            {w.done} {plan.done.length}/{route.steps.length}
+            {!next && ` · ${card ? w.finished : w.readDone}`}
+          </strong>
+          {next && <Button size="sm" onClick={() => visit(next)}>{w.next}</Button>}
+        </div>
+        <HatchedBar
+          percent={route.steps.length > 0 ? (plan.done.length / route.steps.length) * 100 : 0}
+          height="sm"
+          fillClassName="bg-[var(--accent)]"
+        />
       </div>
       <ol className="divide-y divide-[var(--border-subtle)]">
         {route.steps.map((step,n) => (
