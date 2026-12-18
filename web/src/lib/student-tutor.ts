@@ -5,6 +5,142 @@ import { buildOfflineResumePlan, type ResumePlanResult, type StudentTargetGoal }
 
 export const DEFAULT_CHAT_ENDPOINT = 'http://127.0.0.1:8787/api/student-chat'
 
+export function resolveHealthEndpoint(chatEndpoint?: string): string {
+  const target = chatEndpoint?.trim() ?? ''
+  if (!target) return ''
+  try {
+    const parsed = new URL(target)
+    parsed.pathname = '/api/health'
+    parsed.search = ''
+    parsed.hash = ''
+    return parsed.toString()
+  } catch {
+    return ''
+  }
+}
+
+export function resolveWarmupEndpoint(chatEndpoint?: string): string {
+  const target = chatEndpoint?.trim() ?? ''
+  if (!target) return ''
+  try {
+    const parsed = new URL(target)
+    parsed.pathname = '/api/warmup'
+    parsed.search = ''
+    parsed.hash = ''
+    return parsed.toString()
+  } catch {
+    return ''
+  }
+}
+
+export async function readChatStreamResponse(
+  response: Response,
+  onDelta?: (partialText: string, providerLabel?: string) => void
+): Promise<{ readonly reply: string; readonly providerLabel: string }> {
+  const contentType = response.headers?.get?.('content-type') ?? ''
+  if (contentType.includes('text/event-stream') && response.body?.getReader) {
+    const reader = response.body.getReader()
+    const decoder = new TextDecoder('utf-8')
+    let buffer = ''
+    let accumulated = ''
+    let providerLabel = 'Talap AI'
+    let finalReply = ''
+
+    const processFrame = (frame: string) => {
+      let eventName = 'message'
+      const dataLines: string[] = []
+      for (const rawLine of frame.split(/\r?\n/)) {
+        if (rawLine.startsWith('event:')) {
+          eventName = rawLine.slice(6).trim()
+        } else if (rawLine.startsWith('data:')) {
+          dataLines.push(rawLine.slice(5).trim())
+        }
+      }
+      if (!dataLines.length) return
+      let parsed: Record<string, unknown>
+      try {
+        parsed = JSON.parse(dataLines.join('\n')) as Record<string, unknown>
+      } catch {
+        return
+      }
+      if (eventName === 'meta') {
+        const label = [parsed.provider, parsed.model].filter(Boolean).join(' · ')
+        if (label) providerLabel = label
+      } else if (eventName === 'delta' && typeof parsed.delta === 'string') {
+        accumulated += parsed.delta
+        onDelta?.(accumulated, providerLabel)
+      } else if (eventName === 'done') {
+        const label = [parsed.provider, parsed.model].filter(Boolean).join(' · ')
+        if (label) providerLabel = label
+        if (typeof parsed.reply === 'string' && parsed.reply.trim()) {
+          finalReply = parsed.reply.trim()
+        }
+      } else if (eventName === 'error') {
+        throw new Error(typeof parsed.error === 'string' ? parsed.error : 'AI stream error')
+      }
+    }
+
+    while (true) {
+      const { value, done } = await reader.read()
+      if (done) break
+      buffer += decoder.decode(value, { stream: true })
+      const frames = buffer.split(/\r?\n\r?\n/)
+      buffer = frames.pop() ?? ''
+      for (const frame of frames) {
+        if (frame.trim()) processFrame(frame)
+      }
+    }
+    buffer += decoder.decode()
+    if (buffer.trim()) processFrame(buffer)
+
+    return {
+      reply: (finalReply || accumulated).trim(),
+      providerLabel
+    }
+  }
+
+  const data = (await response.json()) as {
+    readonly reply?: string
+    readonly provider?: string
+    readonly model?: string
+  }
+  const reply = typeof data?.reply === 'string' ? data.reply.trim() : ''
+  const providerLabel = [data?.provider, data?.model].filter(Boolean).join(' · ') || 'Talap AI'
+  return { reply, providerLabel }
+}
+
+export async function checkStudentTutorHealth(
+  endpoint?: string
+): Promise<{ readonly available: boolean; readonly providerLabel?: string }> {
+  const isFileProtocol = typeof window !== 'undefined' && window.location.protocol === 'file:'
+  const healthUrl = resolveHealthEndpoint(endpoint)
+  if (isFileProtocol || !healthUrl) {
+    return { available: false }
+  }
+
+  const controller = new AbortController()
+  const timeoutId = setTimeout(() => controller.abort(), 2500)
+  try {
+    const response = await fetch(healthUrl, { method: 'GET', signal: controller.signal })
+    if (!response.ok) return { available: false }
+    const data = (await response.json()) as {
+      readonly ok?: boolean
+      readonly chatSupported?: boolean
+      readonly provider?: string
+      readonly model?: string
+    }
+    if (!data?.ok || data.chatSupported === false) {
+      return { available: false }
+    }
+    const providerLabel = [data.provider, data.model].filter(Boolean).join(' · ') || 'Talap AI'
+    return { available: true, providerLabel }
+  } catch {
+    return { available: false }
+  } finally {
+    clearTimeout(timeoutId)
+  }
+}
+
 export interface StudentStandTaskItem {
   readonly conceptId: string
   readonly label: string
@@ -363,6 +499,85 @@ export function buildLocalTutorReply({
   }
 }
 
+function buildStudentChatContext({
+  snapshot,
+  plan,
+  doneIds,
+  locale,
+  contextModuleId
+}: {
+  readonly snapshot: TalapSnapshot
+  readonly plan: ResumePlanResult
+  readonly doneIds: readonly string[]
+  readonly locale: UiLocale
+  readonly contextModuleId: string | null
+}) {
+  const standTasks = getStudentStandTasks(snapshot, locale)
+  const selectedMod = contextModuleId
+    ? snapshot.modules.find((m) => m.id === contextModuleId)
+    : undefined
+  return {
+    specialty: `${snapshot.profile.specialtyCode} ${snapshot.profile.specialtyName[locale]}`,
+    targetGoal: plan.targetGoal,
+    completedSteps: doneIds.length,
+    totalSteps: plan.steps.length,
+    activeModule: selectedMod
+      ? {
+          id: selectedMod.id,
+          title: selectedMod.title,
+          outcomes: selectedMod.outcomes.map((o) => o.text)
+        }
+      : null,
+    steps: plan.steps.map((s) => ({
+      title: s.title,
+      moduleTitle: s.moduleTitle,
+      done: doneIds.includes(s.id),
+      rationale: s.rationale,
+      actionHint: s.actionHint
+    })),
+    standTasks: standTasks.map((s) => ({
+      label: s.label,
+      goal: s.task.goal,
+      equipment: s.task.equipment,
+      steps: s.task.steps,
+      deliverable: s.task.deliverable
+    }))
+  }
+}
+
+export async function warmupStudentTutorAi({
+  snapshot,
+  plan,
+  doneIds,
+  locale,
+  contextModuleId,
+  endpoint
+}: {
+  readonly snapshot: TalapSnapshot
+  readonly plan: ResumePlanResult
+  readonly doneIds: readonly string[]
+  readonly locale: UiLocale
+  readonly contextModuleId: string | null
+  readonly endpoint?: string
+}): Promise<void> {
+  const isFileProtocol = typeof window !== 'undefined' && window.location.protocol === 'file:'
+  const warmupUrl = resolveWarmupEndpoint(endpoint)
+  if (isFileProtocol || !warmupUrl) return
+  try {
+    await fetch(warmupUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        target: 'chat',
+        locale,
+        context: buildStudentChatContext({ snapshot, plan, doneIds, locale, contextModuleId })
+      })
+    })
+  } catch {
+    // Best-effort KV-cache warmup
+  }
+}
+
 export async function askStudentTutor({
   question,
   history,
@@ -371,7 +586,8 @@ export async function askStudentTutor({
   doneIds,
   locale,
   contextModuleId,
-  endpoint
+  endpoint,
+  onDelta
 }: {
   readonly question: string
   readonly history: readonly TutorMessage[]
@@ -381,6 +597,7 @@ export async function askStudentTutor({
   readonly locale: UiLocale
   readonly contextModuleId: string | null
   readonly endpoint?: string
+  readonly onDelta?: (partialText: string, providerLabel?: string) => void
 }): Promise<{
   readonly text: string
   readonly mode: 'ai' | 'local'
@@ -402,65 +619,34 @@ export async function askStudentTutor({
     return { ...local, mode: 'local' }
   }
 
-  const standTasks = getStudentStandTasks(snapshot, locale)
-  const selectedMod = contextModuleId
-    ? snapshot.modules.find((m) => m.id === contextModuleId)
-    : undefined
-
   const controller = new AbortController()
-  const timeoutId = setTimeout(() => controller.abort(), 35000)
+  const timeoutId = setTimeout(() => controller.abort(), 170000)
 
   try {
     const response = await fetch(targetUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        ...(onDelta ? { Accept: 'text/event-stream, application/json' } : {})
+      },
       signal: controller.signal,
       body: JSON.stringify({
         locale,
+        stream: Boolean(onDelta),
         message: question.slice(0, 1500),
-        history: history.slice(-6).map((m) => ({ role: m.role, text: m.text.slice(0, 800) })),
-        context: {
-          specialty: `${snapshot.profile.specialtyCode} ${snapshot.profile.specialtyName[locale]}`,
-          targetGoal: plan.targetGoal,
-          completedSteps: doneIds.length,
-          totalSteps: plan.steps.length,
-          activeModule: selectedMod
-            ? {
-                id: selectedMod.id,
-                title: selectedMod.title,
-                outcomes: selectedMod.outcomes.map((o) => o.text)
-              }
-            : null,
-          steps: plan.steps.map((s) => ({
-            title: s.title,
-            moduleTitle: s.moduleTitle,
-            done: doneIds.includes(s.id),
-            rationale: s.rationale,
-            actionHint: s.actionHint
-          })),
-          standTasks: standTasks.map((s) => ({
-            label: s.label,
-            goal: s.task.goal,
-            equipment: s.task.equipment,
-            steps: s.task.steps,
-            deliverable: s.task.deliverable
-          }))
-        }
+        history: history.slice(-8).map((m) => ({ role: m.role, text: m.text.slice(0, 800) })),
+        context: buildStudentChatContext({ snapshot, plan, doneIds, locale, contextModuleId })
       })
     })
     if (!response.ok) {
       return { ...local, mode: 'local' }
     }
-    const data = (await response.json()) as {
-      readonly reply?: string
-      readonly provider?: string
-      readonly model?: string
-    }
-    if (typeof data?.reply === 'string' && data.reply.trim()) {
+    const { reply, providerLabel } = await readChatStreamResponse(response, onDelta)
+    if (reply) {
       return {
-        text: data.reply.trim(),
+        text: reply,
         mode: 'ai',
-        providerLabel: [data.provider, data.model].filter(Boolean).join(' · ') || 'Talap AI',
+        providerLabel,
         relatedConceptId: local.relatedConceptId
       }
     }
