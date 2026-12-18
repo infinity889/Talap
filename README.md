@@ -2,7 +2,7 @@
 
 ## От спроса к учебной программе
 
-[Сводка по 40 навыкам](output/analysis.json) · [Спрос](output/employer-demand/report.json) · [Матрица сопоставления](output/curriculum-match/report.json) · [Очередь методиста](output/curriculum-match/review.json) · [Протокол проверки](docs/analysis-acceptance.md)
+[Веб-интерфейс (автономный HTML)](output/skill-evidence/talap.html) · [Приёмка веб-интеграции](docs/web-integration-acceptance.md) · [Сводка по 40 навыкам](output/analysis.json) · [Спрос](output/employer-demand/report.json) · [Матрица сопоставления](output/curriculum-match/report.json) · [Очередь методиста](output/curriculum-match/review.json) · [Протокол проверки аналитики](docs/analysis-acceptance.md)
 
 Для автономного пересчёта аналитики выполните команды из корня проекта на Node.js 24. Установка пакетов и подключение к Studio не требуются.
 
@@ -12,13 +12,26 @@ node src/curriculum-match/check.mjs --offline --strict
 node src/check-analysis.mjs --offline --strict
 ```
 
-В переданных учебных примерах по 40 рыночным навыкам подтверждены 2 полных совпадения, 33 пробела и 5 случаев для проверки. Ещё одно понятие из отзыва учитывается только в педагогическом срезе. [Сведения о проверке качества](docs/curriculum-match.md) приведены отдельно от результатов извлечения. Новые отчёты доступны в JSON. Текущая веб-демонстрация ниже использует прежнюю версию данных.
+В переданных учебных примерах по 40 рыночным навыкам подтверждены 2 полных совпадения, 33 пробела и 5 случаев для проверки. Ещё одно понятие из отзыва учитывается только в педагогическом срезе. [Сведения о проверке качества](docs/curriculum-match.md) приведены отдельно от результатов извлечения.
+
+Веб-интерфейс в `web/` подключён к согласованному локальному набору `talap-web-1` (источники, спрос, матрица программы, совместный анализ и рекомендация). Для запуска и сборки в каталоге `web/`:
+
+```powershell
+node web/prepare-snapshot.mjs
+npm --prefix web run dev
+npm --prefix web run typecheck
+npm --prefix web test
+npm --prefix web run build
+node web/build-offline.mjs
+```
+
+`node web/build-offline.mjs` проверяет локальные отчёты без их перезаписи и собирает автономный [output/skill-evidence/talap.html](output/skill-evidence/talap.html).
 
 ## Анализ навыков · Атырауская область
 
 **[Открыть автономную демонстрацию](output/skill-evidence/talap.html)** · [Готовый JSON](skill-evidence.json) · [Результаты, ограничения и тесты](docs/skill-evidence.md) · [План](tasks/plan.md)
 
-В готовой локальной странице есть анализ 21 публикации и 3 учебных отзывов. Откройте HTML с диска. Если страницы нет после клонирования, соберите её с установленными зависимостями web командой `node web/build-offline.mjs`. Сборка запускает локальную проверку и расчёт метрик, затем встраивает снимок и ресурсы. Доступ к Studio не нужен.
+В готовой локальной странице есть анализ 21 публикации, 3 учебных модулей, 3 учебных отзывов, рейтинга спроса, матрицы программы и рекомендаций. Откройте HTML с диска. Если страницы нет после клонирования, соберите её с установленными зависимостями web командой `node web/build-offline.mjs`. Доступ к Studio не нужен.
 
 Для проверки готового кеша достаточно Node.js 24.
 
