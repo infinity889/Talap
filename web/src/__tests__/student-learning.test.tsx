@@ -6,8 +6,10 @@ import { App } from '../App'
 import { loadSnapshot } from '../lib/analysis-index'
 import { buildOfflineResumePlan, SAMPLE_STUDENT_RESUME } from '../lib/resume-plan'
 import {
+  askStudentTutor,
   buildInitialStudySchedule,
   buildLocalTutorReply,
+  checkStudentTutorHealth,
   getStudentStandTasks
 } from '../lib/student-tutor'
 
@@ -152,4 +154,55 @@ describe('Student Learning Hub, Calendar & AI Assistant', () => {
       fetchMock.mockRestore()
     }
   }, 15000)
+
+  it('detects live AI provider via /api/health and returns remote AI replies when /api/student-chat succeeds', async () => {
+    const snapshot = await loadSnapshot(raw)
+    const plan = buildOfflineResumePlan(snapshot, SAMPLE_STUDENT_RESUME.ru, 'ru', 'practice')
+    const fetchMock = vi.spyOn(globalThis, 'fetch').mockImplementation(async (input) => {
+      const url = String(input)
+      if (url.endsWith('/api/health')) {
+        return new Response(
+          JSON.stringify({
+            ok: true,
+            chatSupported: true,
+            provider: 'Lightning AI',
+            model: 'Qwen3-4B-Instruct-2507'
+          }),
+          { status: 200, headers: { 'Content-Type': 'application/json' } }
+        )
+      }
+      return new Response(
+        JSON.stringify({
+          provider: 'Lightning AI',
+          model: 'Qwen3-4B-Instruct-2507',
+          reply: 'Начните с проверки питания и нуля датчика на стенде.'
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      )
+    })
+
+    try {
+      const health = await checkStudentTutorHealth('http://127.0.0.1:8787/api/student-chat')
+      expect(health).toEqual({
+        available: true,
+        providerLabel: 'Lightning AI · Qwen3-4B-Instruct-2507'
+      })
+
+      const reply = await askStudentTutor({
+        question: 'С чего начать на стенде?',
+        history: [],
+        snapshot,
+        plan,
+        doneIds: [],
+        locale: 'ru',
+        contextModuleId: null,
+        endpoint: 'http://127.0.0.1:8787/api/student-chat'
+      })
+      expect(reply.mode).toBe('ai')
+      expect(reply.providerLabel).toBe('Lightning AI · Qwen3-4B-Instruct-2507')
+      expect(reply.text).toBe('Начните с проверки питания и нуля датчика на стенде.')
+    } finally {
+      fetchMock.mockRestore()
+    }
+  })
 })
