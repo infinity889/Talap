@@ -8,3 +8,7 @@ __pycache__/
 /output/curriculum-match/preview.json
 /output/employer-demand/preview.json
 /output/employer-demand/filtered.json
+node_modules/
+.env
+.env.local
+*.pem
