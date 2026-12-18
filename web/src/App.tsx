@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
+import { Sparkles } from 'lucide-react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { LandingView } from './components/landing/landing-view'
 import type { RegistrationPayload } from './components/landing/registration-card'
 import { AppShell } from './components/layout/app-shell'
@@ -7,6 +8,10 @@ import { SourceProvider } from './components/shared/source-dialog'
 import { CurriculumEditView } from './components/views/curriculum-edit-view'
 import { DemandView } from './components/views/demand-view'
 import { InstructorStandView } from './components/views/instructor-stand-view'
+import {
+  MethodologistAiAssistant,
+  type ExternalMethodologistPrompt
+} from './components/views/methodologist-ai-assistant'
 import { MethodologistOverview } from './components/views/methodologist-overview'
 import { WorkflowPlan } from './components/shared/workflow-plan'
 import { makePlan, restorePlan, samePlan, type Choice, type SavedPlan, type Step } from './lib/workflow'
@@ -111,14 +116,18 @@ function Workspace({
   const report = pack?.recommendation
   const limited = !report
   const role = userProfile.role
-  const canPlan = !limited && !userProfile.isDemo && role !== 'analyst' && role !== 'student'
+  const canPlan = !limited && (role === 'methodologist' || role === 'instructor')
   const saved = canPlan ? userProfile.plans?.[role] : undefined
   const plan = pack && canPlan ? restorePlan(pack,role,saved) : undefined
   const stale = Boolean(saved && !plan) || Boolean(userProfile.needsReview)
   const [editing, setEditing] = useState(false)
   const [browse, setBrowse] = useState(false)
   const [previewDemand, setPreviewDemand] = useState(false)
-  const needsOnboarding = canPlan && (editing || !userProfile.onboardingCompleted || stale)
+  const needsOnboarding =
+    canPlan && (editing || (!userProfile.isDemo && (!userProfile.onboardingCompleted || stale)))
+  const [methodologistAiOpen, setMethodologistAiOpen] = useState(false)
+  const [methodologistPrompt, setMethodologistPrompt] = useState<ExternalMethodologistPrompt | null>(null)
+  const methodologistPromptCounter = useRef(0)
 
   const [tab, setTab] = useState<NavTab>(
     limited ? 'sources' : DEFAULT_TAB_BY_ROLE[userProfile.role]
@@ -367,6 +376,33 @@ function Workspace({
     else setJump({target:`work-${step}`})
   }
 
+  const showMethodologistAiSlot =
+    !limited &&
+    role === 'methodologist' &&
+    !needsOnboarding &&
+    (tab === 'gaps' || tab === 'curriculum-edit')
+
+  useEffect(() => {
+    if (!methodologistAiOpen) return
+    function onKey(e: KeyboardEvent) {
+      if (e.key === 'Escape' && window.innerWidth < 1024) {
+        setMethodologistAiOpen(false)
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [methodologistAiOpen])
+
+  function triggerMethodologistAi(promptText: string, targetModId?: string | null) {
+    methodologistPromptCounter.current += 1
+    setMethodologistAiOpen(true)
+    setMethodologistPrompt({
+      id: methodologistPromptCounter.current,
+      text: promptText,
+      moduleId: targetModId
+    })
+  }
+
   return (
     <SourceProvider snapshot={snapshot}>
       <AppShell
@@ -409,121 +445,176 @@ function Workspace({
           />
         </div>}
         {(!needsOnboarding || previewDemand) && (
-          <>
-            {canPlan && !plan && !needsOnboarding && atHome &&
-              <Button variant="outline" size="sm" className="mb-4" onClick={handleChangeFocus}>{t.workflow.setup}</Button>}
-            {plan && (showingPlan ? (
-              <div id="workflow-home" className="mb-5 no-print">
-                <WorkflowPlan snapshot={snapshot} profile={userProfile} plan={plan}
-                  save={savePlan} open={visitStep}
-                  openStand={plan.concept ? () => openStandTask(plan.concept!, plan.mode) : undefined}
-                  configure={handleChangeFocus}
-                  browse={() => {
-                    setBrowse(true)
-                    if (!plan.concept) {
-                      select(report?.selection.conceptId ?? null)
-                      setMode('automatic')
-                    }
+          <div className={showMethodologistAiSlot && methodologistAiOpen ? 'flex items-start gap-5' : undefined}>
+            <div className="min-w-0 flex-1">
+              {((canPlan && !plan && !needsOnboarding && atHome) ||
+                (plan && !showingPlan && !previewDemand) ||
+                (showMethodologistAiSlot && !methodologistAiOpen)) && (
+                <div className="no-print mb-4 flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    {canPlan && !plan && !needsOnboarding && atHome && (
+                      <Button variant="outline" size="sm" onClick={handleChangeFocus}>
+                        {t.workflow.setup}
+                      </Button>
+                    )}
+                    {plan && !showingPlan && !previewDemand && (
+                      <Button variant="outline" size="sm" onClick={backToPlan}>
+                        {t.onboarding.backToPlan}
+                      </Button>
+                    )}
+                  </div>
+                  {showMethodologistAiSlot && !methodologistAiOpen && (
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      onClick={() => setMethodologistAiOpen(true)}
+                      aria-label={t.methodologistAi.toggleOpen}
+                    >
+                      <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{t.methodologistAi.toggleOpen}</span>
+                    </Button>
+                  )}
+                </div>
+              )}
+
+              {plan && showingPlan && (
+                <div id="workflow-home" className="mb-5 no-print">
+                  <WorkflowPlan snapshot={snapshot} profile={userProfile} plan={plan}
+                    save={savePlan} open={visitStep}
+                    openStand={plan.concept ? () => openStandTask(plan.concept!, plan.mode) : undefined}
+                    onAskAi={role === 'methodologist' ? triggerMethodologistAi : undefined}
+                    configure={handleChangeFocus}
+                    browse={() => {
+                      setBrowse(true)
+                      if (!plan.concept) {
+                        select(report?.selection.conceptId ?? null)
+                        setMode('automatic')
+                      }
+                      setJump(null)
+                    }} />
+                </div>
+              )}
+              {!limited && tab === 'gaps' && !showingPlan && (
+                <MethodologistOverview
+                  snapshot={snapshot}
+                  onOpenModule={openModule}
+                  onOpenCurriculumEdit={openCurriculumEdit}
+                  onOpenStandTask={openStandTask}
+                  onInspectInAnalyst={inspectInAnalyst}
+                  onOpenSources={openSources}
+                />
+              )}
+
+              {!limited && tab === 'curriculum-edit' && (
+                <CurriculumEditView
+                  snapshot={snapshot}
+                  selectedConceptId={id}
+                  mode={mode}
+                  moduleId={moduleId}
+                  author={userProfile}
+                  onSelectConcept={openCurriculumEdit}
+                  onOpenStandTask={openStandTask}
+                  onInspectInAnalyst={inspectInAnalyst}
+                  onAskAi={role === 'methodologist' ? triggerMethodologistAi : undefined}
+                  onBack={() => handleSelectTab('gaps')}
+                />
+              )}
+
+              {!limited && tab === 'stand-tasks' && (!showingPlan || plan?.concept) && (
+                <InstructorStandView
+                  snapshot={snapshot}
+                  selectedConceptId={id}
+                  mode={mode}
+                  onSelectConcept={(skill,route) => {
+                    if (plan && (skill !== plan.concept || route !== plan.mode)) setBrowse(true)
+                    openStandTask(skill,route)
+                  }}
+                />
+              )}
+
+              {!limited && tab === 'demand' && (
+                <DemandView
+                  snapshot={snapshot}
+                  selectedConceptId={id}
+                  filterState={filters}
+                  explicitSelection={jump?.target === 'skill-quotes' && Boolean(origin)}
+                  onSelectConcept={(skill) => {
+                    select(skill)
+                  }}
+                  onOpenRecommendation={previewDemand ? undefined : (skill) => openCurriculumEdit(skill)}
+                  onOpenSources={openSources}
+                  sourcesCount={sourcesCount}
+                />
+              )}
+
+              {!limited && tab === 'student-plan' && (
+                <StudentResumeView
+                  snapshot={snapshot}
+                  userProfile={userProfile}
+                  plan={studentPlan}
+                  doneIds={studentDoneIds}
+                  onPlanGenerated={handleStudentPlanGenerated}
+                  onToggleDone={handleToggleStudentStep}
+                  onGoToLearning={() => {
                     setJump(null)
-                  }} />
-              </div>
-            ) : !previewDemand && (
-              <Button variant="outline" size="sm" className="mb-4 no-print" onClick={backToPlan}>
-                {t.onboarding.backToPlan}
-              </Button>
-            ))}
-            {!limited && tab === 'gaps' && !showingPlan && (
-              <MethodologistOverview
-                snapshot={snapshot}
-                onOpenModule={openModule}
-                onOpenCurriculumEdit={openCurriculumEdit}
-                onOpenStandTask={openStandTask}
-                onInspectInAnalyst={inspectInAnalyst}
-                onOpenSources={openSources}
-              />
-            )}
+                    setTab('student-learning')
+                  }}
+                />
+              )}
 
-            {!limited && tab === 'curriculum-edit' && (
-              <CurriculumEditView
-                snapshot={snapshot}
-                selectedConceptId={id}
-                mode={mode}
-                moduleId={moduleId}
-                author={userProfile}
-                onSelectConcept={openCurriculumEdit}
-                onOpenStandTask={openStandTask}
-                onInspectInAnalyst={inspectInAnalyst}
-                onBack={() => handleSelectTab('gaps')}
-              />
-            )}
+              {!limited && tab === 'student-learning' && (
+                <StudentLearningView
+                  snapshot={snapshot}
+                  userProfile={userProfile}
+                  plan={studentPlan}
+                  doneStepIds={studentDoneIds}
+                  calendarEvents={studentCalendarEvents}
+                  onToggleStep={handleToggleStudentStep}
+                  onAddCalendarEvent={handleAddCalendarEvent}
+                  onToggleCustomCalendarEvent={handleToggleCustomCalendarEvent}
+                  onDeleteCalendarEvent={handleDeleteCalendarEvent}
+                  onGoToResumePlan={() => {
+                    setJump(null)
+                    setTab('student-plan')
+                  }}
+                />
+              )}
 
-            {!limited && tab === 'stand-tasks' && (!showingPlan || plan?.concept) && (
-              <InstructorStandView
-                snapshot={snapshot}
-                selectedConceptId={id}
-                mode={mode}
-                onSelectConcept={(skill,route) => {
-                  if (plan && (skill !== plan.concept || route !== plan.mode)) setBrowse(true)
-                  openStandTask(skill,route)
-                }}
-              />
-            )}
+              {tab === 'sources' && (
+                <SourcesView
+                  snapshot={snapshot}
+                  onBackToDemand={!limited ? () => setTab('demand') : undefined}
+                />
+              )}
+            </div>
 
-            {!limited && tab === 'demand' && (
-              <DemandView
-                snapshot={snapshot}
-                selectedConceptId={id}
-                filterState={filters}
-                explicitSelection={jump?.target === 'skill-quotes' && Boolean(origin)}
-                onSelectConcept={(skill) => {
-                  select(skill)
-                }}
-                onOpenRecommendation={previewDemand ? undefined : (skill) => openCurriculumEdit(skill)}
-                onOpenSources={openSources}
-                sourcesCount={sourcesCount}
-              />
+            {showMethodologistAiSlot && methodologistAiOpen && (
+              <>
+                <div
+                  className="no-print fixed inset-0 z-40 bg-black/45 lg:hidden"
+                  aria-hidden="true"
+                  onClick={() => setMethodologistAiOpen(false)}
+                />
+                <div className="no-print fixed inset-y-3 right-3 z-50 w-[min(92vw,376px)] lg:static lg:z-auto lg:w-[356px] xl:w-[380px] shrink-0 lg:sticky lg:top-[5.25rem]">
+                  <MethodologistAiAssistant
+                    snapshot={snapshot}
+                    userProfile={userProfile}
+                    plan={plan}
+                    open={methodologistAiOpen}
+                    onClose={() => setMethodologistAiOpen(false)}
+                    externalPrompt={methodologistPrompt}
+                    onInspectConcept={(conceptId) => {
+                      setMethodologistAiOpen(false)
+                      inspectInAnalyst(conceptId, 'methodologist-ai')
+                    }}
+                    onOpenEdit={(conceptId, editMode) => {
+                      openCurriculumEdit(conceptId, editMode)
+                    }}
+                  />
+                </div>
+              </>
             )}
-
-            {!limited && tab === 'student-plan' && (
-              <StudentResumeView
-                snapshot={snapshot}
-                userProfile={userProfile}
-                plan={studentPlan}
-                doneIds={studentDoneIds}
-                onPlanGenerated={handleStudentPlanGenerated}
-                onToggleDone={handleToggleStudentStep}
-                onGoToLearning={() => {
-                  setJump(null)
-                  setTab('student-learning')
-                }}
-              />
-            )}
-
-            {!limited && tab === 'student-learning' && (
-              <StudentLearningView
-                snapshot={snapshot}
-                userProfile={userProfile}
-                plan={studentPlan}
-                doneStepIds={studentDoneIds}
-                calendarEvents={studentCalendarEvents}
-                onToggleStep={handleToggleStudentStep}
-                onAddCalendarEvent={handleAddCalendarEvent}
-                onToggleCustomCalendarEvent={handleToggleCustomCalendarEvent}
-                onDeleteCalendarEvent={handleDeleteCalendarEvent}
-                onGoToResumePlan={() => {
-                  setJump(null)
-                  setTab('student-plan')
-                }}
-              />
-            )}
-
-            {tab === 'sources' && (
-              <SourcesView
-                snapshot={snapshot}
-                onBackToDemand={!limited ? () => setTab('demand') : undefined}
-              />
-            )}
-          </>
+          </div>
         )}
 
         {pack && tab === 'sources' && (
