@@ -5,6 +5,7 @@ import {
   createDemoProfile,
   loadStoredProfile,
   PROFILE_STORAGE_KEY,
+  profileInitials,
   saveStoredProfile
 } from '../lib/user-profile'
 import { makePlan } from '../lib/workflow'
@@ -85,6 +86,8 @@ describe('PF03 user-profile persistence, migration and isolation', () => {
     const demo = createDemoProfile('methodologist', 'ru')
     expect(saveStoredProfile(demo)).toBe(true)
     expect(loadStoredProfile()?.name).toBe('Данияр')
+    expect(profileInitials(demo.name)).toBe('М')
+    expect(profileInitials('Айгуль Нурланова')).toBe('АН')
   })
 
   it('PW-17 handles storage read, write and clear failures gracefully', () => {

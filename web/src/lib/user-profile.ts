@@ -135,13 +135,13 @@ export function createDemoProfile(role: UserRole, locale: UiLocale): UserProfile
 }
 
 export function profileInitials(name: string): string {
-  const clean = name.trim()
-  if (!clean) return 'T'
-  const parts = clean.split(/\s+/).filter(Boolean)
-  const first = parts[0]
-  const second = parts[1]
-  if (first && second) {
-    return `${first.charAt(0)}${second.charAt(0)}`.toUpperCase()
+  const withoutParens = name.replace(/\([^)]*\)/g, ' ').trim()
+  const source = withoutParens || name.trim()
+  if (!source) return 'T'
+  const words = source.match(/[\p{L}\p{N}]+/gu)
+  if (!words || words.length === 0) return 'T'
+  if (words.length >= 2) {
+    return `${words[0]!.charAt(0)}${words[1]!.charAt(0)}`.toUpperCase()
   }
-  return clean.charAt(0).toUpperCase() || 'T'
+  return words[0]!.charAt(0).toUpperCase() || 'T'
 }
