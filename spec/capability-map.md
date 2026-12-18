@@ -20,4 +20,10 @@
 
 `source-data` → `skill-evidence` → `employer-demand` и `curriculum-match` параллельно → `recommendation`.
 
+**Веб-интерфейс · интеграция выполнена.** [Исходный web-frontend](SPEC-web-frontend.md) подключён к результатам пяти модулей по [спецификации с критериями INT-01–INT-22](SPEC-web-frontend-integration.md). [Протокол приёмки](../docs/web-integration-acceptance.md) · [Технический план](../tasks/plan-web-frontend-integration.md) · [Задачи](../tasks/todo-web-frontend-integration.md).
+
+**Первое знакомство с Talap.** [Аудит ролевого интерфейса и критерии понятности](SPEC-web-frontend-usability.md) утверждены. [План улучшений](../tasks/plan-web-frontend-usability.md) и [задачи U01–U13](../tasks/todo-web-frontend-usability.md) утверждены. [Техническая приёмка](../docs/web-usability-acceptance.md) · [Пилот открыт](../docs/web-usability-pilot.md).
+
+**Персональный план · `personalized-workflow`.** [Спецификация PW-01–PW-20](SPEC-personalized-workflow.md) утверждена. [План](../tasks/plan-personalized-workflow.md) и [задачи](../tasks/todo-personalized-workflow.md) на согласовании. Расширяет настройку и кабинеты методиста и преподавателя, использует готовые отчёты и локальный профиль.
+
 **Сценарий защиты из ТЗ.** На примере диагностики промышленных контроллеров методист прослеживает путь от фрагментов вакансий нескольких работодателей до изменения модуля автоматизации и проверки навыка на учебном стенде. Спрос должен подтверждаться выборкой.
