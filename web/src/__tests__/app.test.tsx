@@ -62,11 +62,11 @@ describe('Talap integrated report',()=>{
   })
   it('UX-06 both entry points show the same proposed edit', async () => {
     const user = await start()
-    for (const position of [0, 1]) {
-      const links = screen.getAllByRole('button',{name:'Посмотреть правку модуля'})
-      expect(links).toHaveLength(2)
-      await user.click(links[position]!)
-      expect(screen.getByRole('heading',{name:'Регулировка приборов'})).toBeVisible()
+    const links = screen.getAllByRole('button', { name: 'Посмотреть правку модуля' })
+    expect(links).toHaveLength(1)
+    for (const open of [() => button(/^Посмотреть правку модуля$/), () => nav(/Правка модуля/)]) {
+      await user.click(open())
+      expect(screen.getByRole('heading', { name: 'Регулировка приборов' })).toBeVisible()
       expect(screen.getByText(/Проект для обсуждения/)).toBeVisible()
       await user.click(nav(/Обзор и пробелы/))
     }

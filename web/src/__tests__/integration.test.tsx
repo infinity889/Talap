@@ -97,6 +97,7 @@ describe('W15 end-to-end integration coverage INT-01..INT-22', () => {
     render(<App initial={raw} initialProfile={methodologist} />)
     await screen.findByRole('heading', { name: 'Регулировка приборов' })
 
+    await user.click(screen.getByText(/Сводка выборки/))
     expect(screen.getByText(/Активная 5 · Архив 15 · Приостановлена 1/)).toBeVisible()
     expect(screen.getByText(/Организации 9 · Прямые наниматели 4 \(из них активных 0\)/)).toBeVisible()
     expect(screen.getByText(/Сравнения · 123 · Только по отзывам 1/)).toBeVisible()
