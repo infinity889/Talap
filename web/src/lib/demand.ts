@@ -7,19 +7,12 @@ import type {
   UiLocale
 } from '../types/talap'
 
-const COVERAGE_PRIORITY: Record<CoverageStatus, number> = {
-  gap: 0,
-  partial: 1,
-  covered: 2,
-  unassessed: 3
-}
-
 export const DEFAULT_DEMAND_FILTERS: DemandFilters = {
   query: '',
   kind: 'action',
   statuses: ['active', 'archived', 'suspended'],
   roles: ['direct', 'agency', 'unknown'],
-  coverage: ['gap', 'partial', 'covered', 'unassessed']
+  coverage: ['gap', 'partial', 'covered', 'review', 'unassessed']
 }
 
 export function resolveConceptCoverage(
@@ -27,18 +20,16 @@ export function resolveConceptCoverage(
   conceptId: string
 ): { status: CoverageStatus; moduleIds: readonly string[] } {
   const rel = snapshot.matches.filter((m) => m.conceptId === conceptId)
-  if (rel.length === 0) {
-    return { status: 'unassessed', moduleIds: [] }
-  }
+  return {status:snapshot.analysis?.skills.get(conceptId)?.status ?? 'unassessed',
+    moduleIds:Array.from(new Set(rel.map(m=>m.moduleId)))}
+}
 
-  const moduleIds = Array.from(new Set(rel.map((m) => m.moduleId)))
-  if (rel.some((m) => m.status === 'covered')) {
-    return { status: 'covered', moduleIds }
+export function programSummary(rows: readonly Pick<ComputedSkillDemand, 'coverageStatus'>[]) {
+  const totals: Record<CoverageStatus, number> = {
+    covered: 0, partial: 0, gap: 0, review: 0, unassessed: 0
   }
-  if (rel.some((m) => m.status === 'partial')) {
-    return { status: 'partial', moduleIds }
-  }
-  return { status: 'gap', moduleIds }
+  for (const row of rows) totals[row.coverageStatus]++
+  return { ...totals, total: rows.length }
 }
 
 export function computeSkillDemandList(
@@ -50,11 +41,15 @@ export function computeSkillDemandList(
   const statusSet = new Set(filters.statuses)
   const roleSet = new Set(filters.roles)
   const coverageSet = new Set(filters.coverage)
-  const recConceptSet = new Set(snapshot.recommendations.map((r) => r.conceptId))
+  const rec=snapshot.analysis?.pack.recommendation
+  const recConceptSet=new Set([rec?.card?.conceptId,rec?.manual?.card?.conceptId,rec?.defense.card?.conceptId])
+  if(snapshot.schemaVersion==='talap-evidence-1') return []
 
   const rows: ComputedSkillDemand[] = []
 
   for (const concept of snapshot.concepts) {
+    const market=snapshot.analysis?.rows.get(concept.conceptId)
+    if(snapshot.analysis && filters.kind==='action' && !market) continue
     const allForConcept = snapshot.evidence.filter((ev) => ev.conceptId === concept.conceptId)
     const coverage = resolveConceptCoverage(snapshot, concept.conceptId)
 
@@ -62,9 +57,8 @@ export function computeSkillDemandList(
       continue
     }
 
-    const reviewEvidence = allForConcept.filter(
-      (ev) => ev.sourceType === 'review' && ev.decision === 'accepted'
-    )
+    const reviewEvidence = snapshot.evidence.filter(ev=>ev.sourceType==='review' && ev.decision==='accepted' &&
+      (ev.conceptId===concept.conceptId || (snapshot.analysis && ev.conceptId.split('/')[1]===concept.conceptId.split('/')[1])))
     const rejectedOrReviewQueue = allForConcept.filter((ev) => ev.decision !== 'accepted')
 
     const vacancyAccepted = allForConcept.filter((ev) => {
@@ -108,6 +102,7 @@ export function computeSkillDemandList(
     const archivedGroups = new Set<string>()
     const suspendedGroups = new Set<string>()
     const directEmployers = new Set<string>()
+    const activeEmployers = new Set<string>()
     const agencyEmployers = new Set<string>()
     const unknownEmployers = new Set<string>()
 
@@ -117,9 +112,12 @@ export function computeSkillDemandList(
 
       if (ev.employer_id) {
         uniqueEmployers.add(ev.employer_id)
-        if (ev.publisherRole === 'direct') directEmployers.add(ev.employer_id)
+        if (ev.publisherRole==='direct' && ev.sectorVerified && ev.verifiedEmployerId && ev.status!=='suspended' && ev.kind==='action') {
+          directEmployers.add(ev.verifiedEmployerId)
+          if(ev.status==='active') activeEmployers.add(ev.verifiedEmployerId)
+        }
         else if (ev.publisherRole === 'agency') agencyEmployers.add(ev.employer_id)
-        else unknownEmployers.add(ev.employer_id)
+        else if (ev.publisherRole === 'unknown') unknownEmployers.add(ev.employer_id)
       }
 
       if (ev.status === 'active') activeGroups.add(groupId)
@@ -128,7 +126,7 @@ export function computeSkillDemandList(
     }
 
     rows.push({
-      concept,
+      concept,rank:market?.rank??null,activeEmployers:activeEmployers.size,
       uniqueEmployers: Array.from(uniqueEmployers),
       uniqueVacancies: Array.from(uniqueVacancies),
       publicationCount: new Set(selectedKindEvidence.map((ev) => ev.sourceId)).size,
@@ -148,17 +146,7 @@ export function computeSkillDemandList(
     })
   }
 
-  return rows.sort((a, b) => {
-    if (b.uniqueEmployers.length !== a.uniqueEmployers.length) {
-      return b.uniqueEmployers.length - a.uniqueEmployers.length
-    }
-    if (b.uniqueVacancies.length !== a.uniqueVacancies.length) {
-      return b.uniqueVacancies.length - a.uniqueVacancies.length
-    }
-    const covDiff = COVERAGE_PRIORITY[a.coverageStatus] - COVERAGE_PRIORITY[b.coverageStatus]
-    if (covDiff !== 0) return covDiff
-    return a.concept.canonicalLabel.localeCompare(b.concept.canonicalLabel, 'ru')
-  })
+  return rows.sort((a,b)=>(a.rank??Infinity)-(b.rank??Infinity)||0)
 }
 
 export function getSnapshotKpis(snapshot: TalapSnapshot) {
@@ -185,12 +173,7 @@ export function getSnapshotKpis(snapshot: TalapSnapshot) {
 }
 
 export function pickPriorityRecommendation(snapshot: TalapSnapshot): string | null {
-  const demand = computeSkillDemandList(snapshot, DEFAULT_DEMAND_FILTERS)
-  const withRecAndGap = demand.find((row) => row.hasRecommendation && row.coverageStatus === 'gap')
-  if (withRecAndGap) return withRecAndGap.concept.conceptId
-  const anyWithRec = demand.find((row) => row.hasRecommendation)
-  if (anyWithRec) return anyWithRec.concept.conceptId
-  return snapshot.recommendations[0]?.conceptId ?? demand[0]?.concept.conceptId ?? null
+  return snapshot.analysis?.pack.recommendation.selection.conceptId??null
 }
 
 export function getEvidenceForSource(

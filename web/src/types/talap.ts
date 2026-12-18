@@ -1,13 +1,22 @@
+import type { AnalysisIndex } from '../lib/analysis-index'
 export type Origin = 'published' | 'example'
 export type VacancyStatus = 'active' | 'archived' | 'suspended'
 export type PublisherRole = 'direct' | 'agency' | 'unknown'
 export type EvidenceKind = 'action' | 'mention'
 export type EvidenceDecision = 'accepted' | 'review' | 'rejected'
 export type LanguageCode = 'ru' | 'en' | 'kk' | 'mixed' | 'und'
-export type CoverageStatus = 'covered' | 'partial' | 'gap' | 'unassessed'
+export type CoverageStatus = 'covered' | 'partial' | 'gap' | 'review' | 'unassessed'
 export type UiLocale = 'ru' | 'kk'
 export type ThemeMode = 'light' | 'dark'
-export type NavTab = 'overview' | 'demand' | 'curriculum' | 'recommendation' | 'sources'
+export type UserRole = 'methodologist' | 'instructor' | 'analyst' | 'student'
+export type NavTab =
+  | 'gaps'
+  | 'curriculum-edit'
+  | 'stand-tasks'
+  | 'demand'
+  | 'sources'
+  | 'student-plan'
+  | 'student-learning'
 
 export interface BilingualText {
   readonly ru: string
@@ -108,6 +117,7 @@ export interface SkillEvidenceRecord {
   readonly status: VacancyStatus | null
   readonly publisherRole: PublisherRole | null
   readonly verifiedEmployerId: string | null
+  readonly sectorVerified?: boolean
   readonly decision: EvidenceDecision
   readonly reason: string | null
   readonly extractionKey: string
@@ -171,6 +181,7 @@ export interface SnapshotProfile {
 }
 
 export interface TalapSnapshot {
+  readonly analysis?: AnalysisIndex
   readonly schemaVersion: string
   readonly profile: SnapshotProfile
   readonly employers: readonly EmployerRecord[]
@@ -193,6 +204,8 @@ export interface DemandFilters {
 }
 
 export interface ComputedSkillDemand {
+  readonly rank: number | null
+  readonly activeEmployers: number
   readonly concept: SkillConcept
   readonly uniqueEmployers: readonly string[]
   readonly uniqueVacancies: readonly string[]
@@ -210,4 +223,51 @@ export interface ComputedSkillDemand {
   readonly coverageStatus: CoverageStatus
   readonly matchedModuleIds: readonly string[]
   readonly hasRecommendation: boolean
+}
+
+export type UserGoal = 'close-gap' | 'update-module' | 'stand-defense'
+
+export interface UserPlanPreferences {
+  readonly moduleId: string
+  readonly goal: UserGoal
+}
+
+export interface UserProfile {
+  readonly plans?: Partial<Record<UserRole, import('../lib/workflow').SavedPlan>>
+  readonly needsReview?: boolean
+  readonly role: UserRole
+  readonly name: string
+  readonly organization?: string
+  readonly isDemo?: boolean
+  readonly onboardingCompleted?: boolean
+  readonly plan?: UserPlanPreferences
+  readonly createdAt: string
+}
+
+export interface LandingMetrics {
+  readonly publications: number
+  readonly organizations: number
+  readonly skills: number
+  readonly modules: number
+  readonly sourcesCount: number
+  readonly coveredSkills: number
+  readonly gapSkills: number
+  readonly reviewSkills: number
+  readonly partialSkills: number
+  readonly unassessedSkills: number
+  readonly specialtyCode: string
+  readonly specialtyName: string
+  readonly qualificationCode: string
+  readonly qualificationName: string
+  readonly regionName: string
+  readonly capturedOn: string
+  readonly prioritySkillLabel: string
+  readonly priorityModuleTitle: string
+  readonly hasAnalysis: boolean
+  readonly priorityStatus: VacancyStatus | null
+  readonly priorityPublishedOn: string | null
+  readonly priorityQuote: string
+  readonly priorityVacancyId: string
+  readonly priorityEmployer: string
+  readonly defenseSkillLabel: string
 }
