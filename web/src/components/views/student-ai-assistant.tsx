@@ -16,7 +16,9 @@ import { cn } from '../../lib/cn'
 import type { ResumePlanResult } from '../../lib/resume-plan'
 import {
   askStudentTutor,
+  checkStudentTutorHealth,
   DEFAULT_CHAT_ENDPOINT,
+  warmupStudentTutorAi,
   type TutorMessage
 } from '../../lib/student-tutor'
 import type { TalapSnapshot, UserProfile } from '../../types/talap'
@@ -68,6 +70,7 @@ export function StudentAiAssistant({
   const [messages, setMessages] = useState<TutorMessage[]>([])
   const [draft, setDraft] = useState('')
   const [sending, setSending] = useState(false)
+  const [streamingText, setStreamingText] = useState('')
   const [contextModuleId, setContextModuleId] = useState<string | null>(null)
   const [searchOpen, setSearchOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
@@ -81,6 +84,29 @@ export function StudentAiAssistant({
 
   const chatEndpoint =
     (import.meta.env.VITE_AI_CHAT_URL as string | undefined) ?? DEFAULT_CHAT_ENDPOINT
+
+  useEffect(() => {
+    if (!open || !chatEndpoint) return
+    let cancelled = false
+    void checkStudentTutorHealth(chatEndpoint).then((health) => {
+      if (cancelled) return
+      if (health.available) {
+        setLastMode('ai')
+        setLastProvider(health.providerLabel)
+        void warmupStudentTutorAi({
+          snapshot,
+          plan,
+          doneIds: doneStepIds,
+          locale,
+          contextModuleId,
+          endpoint: chatEndpoint
+        })
+      }
+    })
+    return () => {
+      cancelled = true
+    }
+  }, [open, chatEndpoint, snapshot, plan, doneStepIds, locale, contextModuleId])
 
   const quickSuggestions = useMemo(
     () => [
@@ -100,7 +126,7 @@ export function StudentAiAssistant({
 
   useEffect(() => {
     scrollEndRef.current?.scrollIntoView?.({ behavior: 'smooth', block: 'end' })
-  }, [messages.length, sending])
+  }, [messages.length, sending, streamingText])
 
   async function submitQuestion(text: string, overrideModuleId?: string | null) {
     const trimmed = text.trim()
@@ -118,6 +144,7 @@ export function StudentAiAssistant({
     setMessages(nextHistory)
     setDraft('')
     setQuickMenuOpen(false)
+    setStreamingText('')
     setSending(true)
 
     try {
@@ -129,7 +156,14 @@ export function StudentAiAssistant({
         doneIds: doneStepIds,
         locale,
         contextModuleId: activeModId,
-        endpoint: chatEndpoint
+        endpoint: chatEndpoint,
+        onDelta: (partial, provider) => {
+          setStreamingText(partial)
+          if (provider) {
+            setLastMode('ai')
+            setLastProvider(provider)
+          }
+        }
       })
       setLastMode(reply.mode)
       setLastProvider(reply.providerLabel)
@@ -146,6 +180,7 @@ export function StudentAiAssistant({
         }
       ])
     } finally {
+      setStreamingText('')
       setSending(false)
     }
   }
@@ -376,12 +411,25 @@ export function StudentAiAssistant({
               )
             })}
 
-            {sending && (
+            {sending && streamingText ? (
+              <div className="flex flex-col gap-1 items-start">
+                <div className="max-w-[92%] rounded-2xl rounded-bl-md border border-[var(--border-subtle)] bg-[var(--surface-canvas)] px-3.5 py-2.5 text-xs leading-relaxed whitespace-pre-line text-[var(--text-primary)]">
+                  {streamingText}
+                  <span
+                    aria-hidden="true"
+                    className="ml-0.5 inline-block h-3 w-1.5 align-middle rounded-xs bg-[var(--accent)] animate-pulse"
+                  />
+                </div>
+                <span className="px-1 text-[10px] font-mono-data text-[var(--text-muted)]">
+                  {lastProvider ?? sl.aiModeLive}
+                </span>
+              </div>
+            ) : sending ? (
               <div className="flex items-center gap-2 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-canvas)] px-3.5 py-2.5 text-xs text-[var(--text-muted)]">
                 <Sparkles className="h-3.5 w-3.5 animate-pulse shrink-0" aria-hidden="true" />
                 <span>{sl.aiThinking}</span>
               </div>
-            )}
+            ) : null}
             <div ref={scrollEndRef} />
           </div>
         )}
