@@ -1,3 +1,23 @@
+# Talap · Персональный план работы
+
+**Техническая реализация выполнена, ручная браузерная проверка и пилот открыты · 18 декабря 2026 года.** [Утверждённая спецификация](../spec/SPEC-personalized-workflow.md) · [Технический план](plan-personalized-workflow.md) · [Задачи PF01–PF15](todo-personalized-workflow.md) · [Протокол приёмки](../docs/personalized-workflow-acceptance.md)
+
+---
+
+# Talap · Понятность интерфейса при первом посещении
+
+**Техническая реализация выполнена, пилот открыт · 18 декабря 2026 года.** [Технический план](plan-web-frontend-usability.md) · [Единый список U01–U13 и пять контрольных точек](todo-web-frontend-usability.md) · [Критерии UX-01–UX-07](../spec/SPEC-web-frontend-usability.md)
+
+---
+
+# Talap · Интеграция веб-интерфейса с аналитикой · V1
+
+[План](plan-web-frontend-integration.md) · [Единый список W01–W15 и пять контрольных точек](todo-web-frontend-integration.md) · [Критерии INT-01–INT-22](../spec/SPEC-web-frontend-integration.md) · [Протокол приёмки](../docs/web-integration-acceptance.md)
+
+W01–W15 выполнены, автоматические проверки и браузерная приёмка обычной сборки (`http://localhost:4173/`) пройдены. Проверка прямого открытия автономного HTML по схеме `file://` (INT-21) остаётся открытой для ручного открытия с диска.
+
+---
+
 # Talap · Задачи recommendation · V1
 
 [План](plan-recommendation.md) · [Единый список задач и проверок R1–R12](todo-recommendation.md) · [Критерии REC-01–REC-18](../spec/SPEC-recommendation.md)
