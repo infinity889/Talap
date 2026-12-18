@@ -1,7 +1,7 @@
 import { AlertTriangle, FileJson, Upload } from 'lucide-react'
 import { useRef, useState, type ChangeEvent, type DragEvent } from 'react'
 import { useI18n } from '../../i18n/use-i18n'
-import { parseUploadedSnapshot } from '../../lib/snapshot-adapter'
+import { loadSnapshot } from '../../lib/analysis-index'
 import type { TalapSnapshot } from '../../types/talap'
 import {
   Dialog,
@@ -15,14 +15,12 @@ import { Button } from '../ui/primitives'
 interface SnapshotUploadDialogProps {
   readonly open: boolean
   readonly onOpenChange: (open: boolean) => void
-  readonly baseSnapshot: TalapSnapshot
   readonly onSnapshotLoaded: (snapshot: TalapSnapshot) => void
 }
 
 export function SnapshotUploadDialog({
   open,
   onOpenChange,
-  baseSnapshot,
   onSnapshotLoaded
 }: SnapshotUploadDialogProps) {
   const { t } = useI18n()
@@ -30,19 +28,17 @@ export function SnapshotUploadDialog({
   const [error, setError] = useState<string | null>(null)
   const [isDragging, setIsDragging] = useState(false)
 
+  const attempt=useRef(0)
   const processFile = async (file: File) => {
+    const ticket=++attempt.current
     setError(null)
     try {
-      const text = await file.text()
-      const result = parseUploadedSnapshot(text, file.name, baseSnapshot)
-      if (!result.ok) {
-        setError(result.error)
-        return
-      }
-      onSnapshotLoaded(result.snapshot)
+      const snapshot=await loadSnapshot(await file.text(),file.name)
+      if(ticket!==attempt.current)return
+      onSnapshotLoaded(snapshot)
       onOpenChange(false)
-    } catch {
-      setError('Не удалось прочитать выбранный файл.')
+    } catch(error) {
+      if(ticket===attempt.current)setError(t.integration.invalid+' · '+(error instanceof SyntaxError?'JSON':error instanceof Error?error.message:''))
     }
   }
 
@@ -67,7 +63,7 @@ export function SnapshotUploadDialog({
     <Dialog
       open={open}
       onOpenChange={(next) => {
-        if (!next) setError(null)
+        if (!next) {attempt.current++;setError(null)}
         onOpenChange(next)
       }}
     >
