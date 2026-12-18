@@ -5,8 +5,7 @@ import {
   CheckCircle2,
   ChevronRight,
   Clock,
-  HelpCircle,
-  Search
+  HelpCircle
 } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { useI18n } from '../../i18n/use-i18n'
@@ -18,7 +17,6 @@ import {
   programSummary,
   pickPriorityRecommendation
 } from '../../lib/demand'
-import { skippedReason } from '../../lib/materials'
 import type { Mode } from '../../types/analysis'
 import type { CoverageStatus, TalapSnapshot } from '../../types/talap'
 import { HatchedBar } from '../shared/hatched-bar'
@@ -142,10 +140,6 @@ export function MethodologistOverview({
   const archivedOnly = priorityDemand && priorityDemand.acceptedVacancyEvidence.length > 0 &&
     priorityDemand.acceptedVacancyEvidence.every(ev => ev.status === 'archived')
 
-  const skippedHigher = selection.considered.filter(
-    (x) => x.rank && priorityDemand?.rank && x.rank < priorityDemand.rank
-  )
-
   const [modalStatus, setModalStatus] = useState<CoverageStatus | null>(null)
   const [modalModuleId, setModalModuleId] = useState<string | null>(null)
   const [selectedModalSkillId, setSelectedModalSkillId] = useState<string | null>(null)
@@ -245,77 +239,72 @@ export function MethodologistOverview({
           </div>
 
           {/* 4 Honest Coverage Status Tiles (including Review) */}
-          <div className="grid grid-cols-2 gap-2.5 pt-1">
-            {statusTiles.map((tile) => {
-              const Icon = tile.icon
-              const tileInner = (
-                <>
-                  <span
-                    className={cn(
-                      'mx-auto inline-flex h-7 w-7 items-center justify-center rounded-full',
-                      tile.iconWrapClass
-                    )}
-                  >
-                    <Icon className="h-3.5 w-3.5" aria-hidden="true" />
-                  </span>
-                  <div className="text-lg font-bold font-mono-data text-[var(--text-primary)] leading-tight">
-                    {tile.count}
-                  </div>
-                  <div className="text-xs text-[var(--text-muted)]">{tile.label}</div>
-                </>
-              )
+          <div className="pt-1">
+            <div className="grid grid-cols-2 gap-2.5">
+              {statusTiles.map((tile) => {
+                const Icon = tile.icon
+                const tileInner = (
+                  <>
+                    <span
+                      className={cn(
+                        'mx-auto inline-flex h-7 w-7 items-center justify-center rounded-full',
+                        tile.iconWrapClass
+                      )}
+                    >
+                      <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+                    </span>
+                    <div className="text-lg font-bold font-mono-data text-[var(--text-primary)] leading-tight">
+                      {tile.count}
+                    </div>
+                    <div className="text-xs text-[var(--text-muted)]">{tile.label}</div>
+                  </>
+                )
 
-              if (tile.count === 0) {
+                if (tile.count === 0) {
+                  return (
+                    <div
+                      key={tile.status}
+                      className="rounded-xl border border-transparent bg-[var(--surface-canvas)] p-3 text-center space-y-1 opacity-55"
+                    >
+                      {tileInner}
+                    </div>
+                  )
+                }
+
                 return (
-                  <div
+                  <button
                     key={tile.status}
-                    className="rounded-xl bg-[var(--surface-canvas)] p-3 text-center space-y-1 opacity-65"
+                    id={`overview-status-${tile.status}`}
+                    type="button"
+                    onClick={() => openStatusModal(tile.status)}
+                    aria-label={`${tile.label}: ${tile.count}`}
+                    className="group relative rounded-xl border border-[var(--border-subtle)]/75 bg-[var(--surface-canvas)] p-3 text-center space-y-1 transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--surface-subtle)]/65 cursor-pointer"
                   >
                     {tileInner}
-                  </div>
+                  </button>
                 )
-              }
-
-              return (
-                <button
-                  key={tile.status}
-                  id={`overview-status-${tile.status}`}
-                  type="button"
-                  onClick={() => openStatusModal(tile.status)}
-                  aria-label={`${tile.label}: ${tile.count}`}
-                  className="rounded-xl border border-transparent bg-[var(--surface-canvas)] p-3 text-center space-y-1 transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--surface-subtle)]/55 cursor-pointer"
-                >
-                  {tileInner}
-                </button>
-              )
-            })}
+              })}
+            </div>
           </div>
           {unassessed > 0 && <p className="text-xs">{t.statuses.unassessed} · {unassessed}</p>}
         </Card>
 
-        {/* RIGHT COLUMN (8 cols): Teal Modules Panel + Route A & Route B */}
+        {/* RIGHT COLUMN (8 cols): Featured Modules Panel + Route A & Route B */}
         <div className="lg:col-span-8 space-y-5 min-w-0">
-          {/* Deep Teal Featured Modules Panel */}
+          {/* Featured Modules Panel */}
           <section className="rounded-[24px] bg-[var(--surface-featured)] p-5 sm:p-6 text-white [box-shadow:var(--shadow-card)] space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <div>
-                <h2 className="text-lg sm:text-xl font-semibold tracking-[-0.015em]">
-                  {t.roles.modulesHeading}
-                </h2>
-                <p className="text-xs text-white/80 mt-0.5">{t.integration.moduleCount} · {snapshot.modules.length}
-                  {snapshot.modules.some(m => m.origin === 'example') && ` · ${t.statuses.example}`}</p>
-              </div>
-              {priorityDemand && <button
-                type="button"
-                onClick={() => onOpenCurriculumEdit(priorityDemand.concept.conceptId, 'automatic')}
-                className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs sm:text-sm font-medium text-[#111827] hover:bg-white/90 transition-colors cursor-pointer shrink-0"
-              >
-                <span>{i.seeEdit}</span>
-                <ArrowRight className="h-3.5 w-3.5" />
-              </button>}
+            <div className="flex flex-wrap items-center justify-between gap-2.5">
+              <h2 className="text-lg sm:text-xl font-semibold tracking-[-0.015em]">
+                {t.roles.modulesHeading}
+              </h2>
+              {snapshot.modules.some((m) => m.origin === 'example') && (
+                <span className="inline-flex items-center rounded-full bg-white/10 px-2.5 py-0.5 text-[11px] font-medium text-white/80">
+                  {t.statuses.example}
+                </span>
+              )}
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,195px),1fr))] gap-3.5">
               {snapshot.modules.map((mod, idx) => {
                 const modMatches = report.curriculum.byModule.filter(
                   (m) => m.moduleId === mod.id && snapshot.analysis?.skills.get(m.conceptId)?.market
@@ -325,49 +314,48 @@ export function MethodologistOverview({
                 const modTotal = Math.max(1, modMatches.length)
 
                 return (
-                  <div
+                  <article
                     key={mod.id}
-                    className="relative rounded-2xl bg-[var(--surface-card)] text-[var(--text-primary)] p-4 flex flex-col justify-between gap-3 transition-colors hover:bg-[var(--surface-canvas)]"
+                    className="group relative min-w-0 rounded-2xl border border-transparent bg-[var(--surface-card)] text-[var(--text-primary)] p-4 flex flex-col justify-between gap-4 transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--surface-canvas)] has-[button:focus-visible]:outline-2 has-[button:focus-visible]:outline-[var(--accent)] has-[button:focus-visible]:outline-offset-2"
                   >
-                    <div className="space-y-2">
+                    <div className="space-y-1.5 min-w-0">
                       <div className="flex items-center justify-between gap-2">
-                        <CoverageBadge status={modGaps > 0 ? 'gap' : 'covered'} />
-                        <span className="font-mono-data text-[11px] text-[var(--text-muted)]">
+                        <span className="inline-block font-mono-data text-[11px] font-medium text-[var(--text-muted)]">
                           M{idx + 1}
                         </span>
+                        <button
+                          type="button"
+                          onClick={() => onOpenModule(mod.id)}
+                          className="inline-flex h-6 w-6 items-center justify-center rounded-full text-[var(--text-muted)] transition-colors group-hover:text-[var(--text-primary)] cursor-pointer focus-visible:outline-none after:absolute after:inset-0 after:rounded-2xl"
+                        >
+                          <span className="sr-only">{locale === 'kk' ? 'Ашу' : 'Открыть'}</span>
+                          <ArrowRight
+                            className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </button>
                       </div>
-                      <h3 className="text-sm font-semibold leading-snug text-[var(--text-primary)]">
+                      <h3 className="text-sm font-semibold leading-snug text-[var(--text-primary)] [overflow-wrap:anywhere]">
                         {mod.title}
                       </h3>
                     </div>
 
                     <div className="space-y-2">
-                      <div className="flex items-center justify-between text-xs">
-                        <span className="text-[var(--text-muted)]">{t.statuses.covered}</span>
-                        <span className="font-mono-data font-semibold text-[var(--text-primary)]">
-                          {modCovered} / {modMatches.length}
-                        </span>
-                      </div>
                       <HatchedBar
                         percent={(modCovered / modTotal) * 100}
                         height="sm"
                         fillClassName="bg-[var(--status-covered-dot)]"
                       />
-                      <div className="flex items-center justify-between pt-1 text-xs">
-                        <span className="text-[var(--status-gap-text)] font-medium">
+                      <div className="flex items-center justify-between gap-2 text-xs">
+                        <span className="text-[var(--status-gap-text)] font-medium whitespace-nowrap">
                           {formatGapsCount(modGaps, locale)}
                         </span>
-                        <button
-                          type="button"
-                          onClick={() => onOpenModule(mod.id)}
-                          className="inline-flex items-center gap-1 font-medium text-[var(--accent-text)] hover:underline cursor-pointer after:absolute after:inset-0 after:rounded-2xl"
-                        >
-                          <span>{locale === 'kk' ? 'Ашу' : 'Открыть'}</span>
-                          <ArrowRight className="h-3 w-3" />
-                        </button>
+                        <span className="font-mono-data font-medium text-[var(--text-secondary)] whitespace-nowrap">
+                          {modCovered} / {modMatches.length}
+                        </span>
                       </div>
                     </div>
-                  </div>
+                  </article>
                 )
               })}
             </div>
@@ -384,11 +372,13 @@ export function MethodologistOverview({
                     ? selection.reason : i.unavailableReason}</p>
               </Card>
             ) : (
-              <Card className="md:col-span-7 p-5 sm:p-6 flex flex-col justify-between gap-4">
-                <div className="space-y-3">
+              <Card className="md:col-span-7 p-5 sm:p-6 flex flex-col justify-between gap-5">
+                <div className="space-y-3.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <CoverageBadge status={priorityDemand.coverageStatus} />
+                      <span className="text-xs font-semibold text-[var(--accent-text)] mr-1">
+                        {t.methodologistAi.priorityEyebrow}
+                      </span>
                       {archivedOnly && (
                         <Badge tone="archive">{i.historical}</Badge>
                       )}
@@ -407,7 +397,7 @@ export function MethodologistOverview({
                         ? priorityDemand.concept.labelKk
                         : priorityDemand.concept.canonicalLabel}
                     </h2>
-                    <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)]">
+                    <p className="mt-1 text-sm leading-relaxed text-[var(--text-secondary)]">
                       {priorityRec?.excerpt ?? priorityRec?.reason}
                     </p>
                   </div>
@@ -430,18 +420,20 @@ export function MethodologistOverview({
                           {priorityDemand.directCount}
                         </span>{' '}
                         <span className="font-normal text-[var(--text-secondary)]">
-                          ({i.active} {priorityDemand.activeEmployers}) ·{' '}
+                          {priorityDemand.activeEmployers > 0 &&
+                            `(${i.active} ${priorityDemand.activeEmployers}) · `}
+                          {priorityDemand.activeEmployers === 0 && '· '}
                           {formatVacanciesCount(priorityDemand.uniqueVacancies.length, locale)}
                         </span>
                       </p>
                     </div>
                   </div>
                   {priorityDemand.activeEmployers === 0 && (
-                    <p className="text-xs text-[var(--text-secondary)]">{i.noActive}</p>
+                    <p className="text-xs text-[var(--text-muted)]">{i.noActive}</p>
                   )}
                 </div>
 
-                <div className="space-y-3 pt-1">
+                <div className="space-y-2.5 pt-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <Button
                       variant="ink"
@@ -449,7 +441,7 @@ export function MethodologistOverview({
                       onClick={() => onOpenCurriculumEdit(priorityDemand.concept.conceptId, 'automatic')}
                     >
                       {i.seeEdit}
-                      <ArrowRight className="h-3.5 w-3.5" />
+                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Button>
                     <Button
                       variant="outline"
@@ -460,57 +452,54 @@ export function MethodologistOverview({
                     >
                       <span>{t.overview.openRecommendation}</span>
                     </Button>
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      id="inspect-priority"
-                      onClick={() => onInspectInAnalyst(priorityDemand.concept.conceptId, 'inspect-priority')}
-                    >
-                      {t.overview.openEvidence}
-                    </Button>
                   </div>
 
-                  {skippedHigher.length > 0 && (
-                    <div className="pt-2.5 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)] space-y-1">
-                      {skippedHigher.map((x) => (
-                        <p key={x.conceptId}>
-                          {skippedReason(x, t)}
-                        </p>
-                      ))}
-                    </div>
-                  )}
+                  <div>
+                    <button
+                      type="button"
+                      id="inspect-priority"
+                      onClick={() => onInspectInAnalyst(priorityDemand.concept.conceptId, 'inspect-priority')}
+                      className="text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:underline cursor-pointer"
+                    >
+                      {t.overview.openEvidence}
+                    </button>
+                  </div>
                 </div>
               </Card>
             )}
 
-            {/* Route B: Separate Defense PLC Scenario (Mint Tinted Card) */}
+            {/* Route B: Separate Defense PLC Scenario */}
             <section
               aria-labelledby="defense-plc-heading"
-              className="md:col-span-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-sky)] p-5 sm:p-6 flex flex-col justify-between gap-4"
+              className="md:col-span-5 rounded-2xl border border-[var(--border-subtle)] bg-[var(--surface-sky)] p-5 sm:p-6 flex flex-col justify-between gap-5"
             >
-              <div className="space-y-2.5">
-                <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <span className="font-semibold text-[var(--accent-text)]">
-                    {locale === 'kk' ? 'Қорғау сценарийі' : 'Сценарий защиты'}
-                  </span>
-                  <span className="font-mono-data text-[var(--text-muted)]">
-                    {i.verified}: {defenseCounts?.verifiedEmployers ?? 0}
-                  </span>
+              <div className="space-y-3.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h2
+                    id="defense-plc-heading"
+                    className="text-lg font-semibold leading-snug tracking-[-0.015em] text-[var(--text-primary)]"
+                  >
+                    {defense.card?.label ?? i.defense}
+                  </h2>
                 </div>
 
-                <h2
-                  id="defense-plc-heading"
-                  className="text-lg font-semibold leading-snug text-[var(--text-primary)]"
-                >
-                  {defense.card?.label ?? i.defense}
-                </h2>
-                <p className="text-xs leading-relaxed text-[var(--text-secondary)]">
-                  {defenseCounts && <span className="block mb-1">{i.groups} · {defenseCounts.groups}</span>}
-                  {defenseState}
-                </p>
+                <div className="space-y-2 pt-3 border-t border-[var(--border-subtle)] text-xs">
+                  <div className="flex items-center justify-between gap-2 text-[var(--text-secondary)]">
+                    <span>{i.verified}</span>
+                    <span className="font-mono-data font-semibold text-[var(--text-primary)]">
+                      {defenseCounts?.verifiedEmployers ?? 0}
+                    </span>
+                  </div>
+                  {defenseCounts && (
+                    <p className="text-[var(--text-secondary)]">
+                      {i.groups} · {defenseCounts.groups}
+                    </p>
+                  )}
+                  <p className="leading-relaxed text-[var(--text-muted)]">{defenseState}</p>
+                </div>
               </div>
 
-              <div className="space-y-2 pt-1">
+              <div className="pt-1">
                 <Button
                   variant="surface"
                   size="sm"
@@ -518,34 +507,44 @@ export function MethodologistOverview({
                   onClick={() => onOpenStandTask(defense.conceptId, 'defense')}
                 >
                   <span>{i.defense}</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </Button>
-                <button
-                  type="button"
-                  id="inspect-defense"
-                  onClick={() => onInspectInAnalyst(defense.conceptId, 'inspect-defense')}
-                  className="w-full inline-flex items-center justify-center gap-1.5 py-1.5 text-xs font-medium text-[var(--accent-text)] hover:underline cursor-pointer"
-                >
-                  <Search className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>{t.roles.inspectInAnalyst}</span>
-                </button>
               </div>
             </section>
           </div>
         </div>
       </div>
 
-      {/* Quiet Compact Transparency Footer (INT-02 full corpus breakdown) */}
-      <footer className="pt-4 border-t border-[var(--border-subtle)] space-y-1.5 text-xs text-[var(--text-muted)] leading-relaxed">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
-          <p>
-            <span className="font-medium text-[var(--text-secondary)]">
-              {t.overview.kpiPublications} {kpis.publicationsCount}
-            </span>{' '}
-            ({t.statuses.active} {kpis.activeVacancies} · {t.statuses.archived}{' '}
-            {kpis.archivedVacancies} · {t.statuses.suspended} {all.byStatus.suspended}) ·{' '}
-            {t.overview.kpiEmployers} {kpis.employersCount} ({i.direct.toLowerCase()}: {all.direct})
-          </p>
+      {/* Quiet Compact Transparency Footer (INT-02 full corpus breakdown on demand) */}
+      <footer className="pt-3 border-t border-[var(--border-subtle)]/80 text-xs text-[var(--text-muted)]">
+        <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
+          <details className="group min-w-0 flex-1">
+            <summary className="inline-flex flex-wrap items-center gap-x-1.5 gap-y-0.5 cursor-pointer select-none text-[var(--text-secondary)] hover:text-[var(--text-primary)] list-none [&::-webkit-details-marker]:hidden">
+              <ChevronRight
+                className="h-3.5 w-3.5 shrink-0 transition-transform duration-150 group-open:rotate-90"
+                aria-hidden="true"
+              />
+              <span>{t.overview.corpusSummary}</span>
+              <span className="text-[var(--text-muted)]">
+                · {t.overview.kpiPublications} {kpis.publicationsCount} · {t.overview.kpiEmployers}{' '}
+                {kpis.employersCount}
+              </span>
+            </summary>
+            <div className="mt-2 space-y-1 pl-5 text-[11px] leading-relaxed text-[var(--text-muted)]">
+              <p>
+                {t.statuses.active} {kpis.activeVacancies} · {t.statuses.archived}{' '}
+                {kpis.archivedVacancies} · {t.statuses.suspended} {all.byStatus.suspended} ·{' '}
+                {i.direct}: {all.direct}
+              </p>
+              <p>
+                {i.actions}: {t.overview.kpiPublications} {selected.publications} ·{' '}
+                {t.overview.kpiEmployers} {selected.publishers} · {i.verified}{' '}
+                {selected.verifiedEmployers} ({i.active} {selected.activeEmployers}) · {i.pairs} ·{' '}
+                {report.curriculum.completed} · {i.pedagogy}{' '}
+                {report.curriculum.byConcept.filter((x) => !x.market).length}
+              </p>
+            </div>
+          </details>
           <button
             type="button"
             onClick={onOpenSources}
@@ -554,14 +553,6 @@ export function MethodologistOverview({
             {t.roles.tabSources} ({kpis.publicationsCount + kpis.reviewsCount}) →
           </button>
         </div>
-
-        <p>
-          {i.actions}: {t.overview.kpiPublications} {selected.publications} ·{' '}
-          {t.overview.kpiEmployers} {selected.publishers} · {i.verified}{' '}
-          {selected.verifiedEmployers} ({i.active} {selected.activeEmployers}) · {i.pairs} ·{' '}
-          {report.curriculum.completed} · {i.pedagogy}{' '}
-          {report.curriculum.byConcept.filter((x) => !x.market).length}
-        </p>
       </footer>
 
       <Dialog
