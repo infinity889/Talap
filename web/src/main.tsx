@@ -1,3 +1,4 @@
+import initial from '../.generated/talap-snapshot.json?raw'
 import '@fontsource/onest/400.css'
 import '@fontsource/onest/500.css'
 import '@fontsource/onest/600.css'
@@ -13,7 +14,7 @@ const rootElement = document.getElementById('root')
 if (rootElement) {
   createRoot(rootElement).render(
     <StrictMode>
-      <App />
+      <App initial={initial} />
     </StrictMode>
   )
 }

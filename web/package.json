@@ -4,7 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node prepare-snapshot.mjs",
+    "pretest": "node prepare-snapshot.mjs",
+    "prebuild": "node prepare-snapshot.mjs",
     "dev": "vite",
+    "ai-server": "node ../scripts/resume-ai-server.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
