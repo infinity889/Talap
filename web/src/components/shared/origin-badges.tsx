@@ -27,7 +27,7 @@ export function OriginBadge({ origin }: { readonly origin: Origin }) {
 
 export function CoverageBadge({ status }: { readonly status: CoverageStatus }) {
   const { t } = useI18n()
-  if (status === 'unassessed') return <Badge tone="neutral">{t.statuses[status]}</Badge>
+  if (status === 'unassessed' || status === 'review') return <Badge tone="neutral">{t.statuses[status]}</Badge>
   const dotColor =
     status === 'covered'
       ? 'bg-[var(--status-covered-dot)]'
